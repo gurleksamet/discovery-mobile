@@ -4,7 +4,7 @@ on:
   schedule:
     - cron: '55 * * * *'
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: discovery-preview
   cancel-in-progress: false
@@ -16,6 +16,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: discovery-v2
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -31,6 +32,32 @@ jobs:
       - run: python engine/coverage.py
       - run: python engine/official.py
       - run: python engine/health.py catalog
+      - name: Publish verified additions
+        run: |
+          git worktree add --detach /tmp/discovery-live origin/main
+          python - <<'PY'
+          import json, pathlib
+          p=pathlib.Path('/tmp/discovery-live/profiles.json')
+          existing=json.loads(p.read_text())
+          approved=json.loads(pathlib.Path('engine/proposed.json').read_text())
+          baseline=json.loads(pathlib.Path('profiles.json').read_text())
+          old={x[1].lower() for x in baseline}
+          seen={x[1].lower() for x in existing}
+          for row in approved:
+              h=row[1].lower()
+              if h not in old and h not in seen:
+                  existing.append(row)
+                  seen.add(h)
+          p.write_text(json.dumps(existing,ensure_ascii=False,indent=2)+'\n')
+          PY
+          cd /tmp/discovery-live
+          git config user.name 'discovery-bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add profiles.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish verified catalog additions'
+            git push origin HEAD:main
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: discovery-preview

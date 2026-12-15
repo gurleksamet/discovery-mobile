@@ -44,7 +44,7 @@ async function init(){
  try{await migrate().catch(()=>{});seen=new Set(await store('seen','readonly',s=>s.getAllKeys()).catch(()=>[]));manifest={total:0,shards:[]};const rows=await json(new URL('../profiles.json',location.href));manifest.total=rows.length;manifest.shards=[{local:rows}];remaining=[...manifest.shards];$('status').textContent=manifest.total+' katalog kaydı';$('next').disabled=false}
  catch(e){$('status').textContent='Katalog henüz hazır değil.'}
 }
-$('next').onclick=next;
+$('next').onclick=next; $('skip').onclick=next;
 init();
 
 

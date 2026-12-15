@@ -1,12 +1,13 @@
-"""Lightweight syntactic and deduplication checks; no profile verification gate."""
+"""Lightweight evidence, account-type and deduplication checks; never opens Instagram profiles."""
 import re
 def merge(existing,approved,candidates):
- evidence={(x[0].lower(),x[1]) for x in candidates}
- result={x[1].lower():x for x in existing}
+ evidence={(str(x[0]).lower(),str(x[1])) for x in candidates if len(x)>=2}
+ result={str(x[1]).lower():x for x in existing if len(x)>=2}
  for item in approved:
-  h=item['handle'].lower()
+  h=str(item.get('handle','')).lower()
   if not re.fullmatch(r'[a-z0-9_.]{1,30}',h): continue
-  if (h,item['source']) not in evidence: continue
+  if item.get('kind') in ('person','personal','individual'): continue
+  if (h,str(item.get('source',''))) not in evidence: continue
   result.setdefault(h,[item.get('name') or h,h])
  return list(result.values())
 if __name__=='__main__':
@@ -16,5 +17,5 @@ if __name__=='__main__':
  approved=json.loads((ROOT/'engine/approved.json').read_text())
  existing=json.loads((ROOT/'profiles.json').read_text())
  rows=merge(existing,approved,candidates)
- (ROOT/'engine/proposed.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\\n')
+ (ROOT/'engine/proposed.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
  print('Proposed records:',len(rows))

@@ -33,9 +33,9 @@ jobs:
           fi
       - name: Load current published catalog for health checks
         run: git show origin/main:profiles.json > engine/live-profiles.json
-      - run: python engine/profile_health.py
       - run: python engine/build.py
       - run: python -m unittest discover -s engine -p 'test_*.py'
+      - run: python engine/research_plan.py
       - run: python engine/discover.py
       - run: python engine/coverage.py
       - run: python engine/official.py
@@ -67,6 +67,8 @@ jobs:
           p=pathlib.Path('/tmp/discovery-live/preview/catalog-metadata.json')
           old=json.loads(p.read_text()) if p.exists() else {}
           new=json.loads(pathlib.Path('engine/catalog-metadata.json').read_text())
+          candidates=json.loads(pathlib.Path('engine/candidate-metadata.json').read_text()) if pathlib.Path('engine/candidate-metadata.json').exists() else {}
+          new.update(candidates)
           retired=set(json.loads(pathlib.Path('engine/retired-handles.json').read_text())) if pathlib.Path('engine/retired-handles.json').exists() else set()
           for h in retired: old.pop(h,None)
           for h,record in new.items():
@@ -97,4 +99,7 @@ jobs:
             engine/catalog-metadata.json
             engine/audit-queue.json
             engine/health-report.json
+            engine/active-research-queries.json
+            engine/research-plan-report.json
+            engine/candidate-metadata.json
           retention-days: 7

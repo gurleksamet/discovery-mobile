@@ -1,27 +1,7 @@
 [
   {
-    "url": "https://ogrencikayit.esenyurt.bel.tr/kurs-merkezleri",
-    "district": "Esenyurt",
-    "category": "Eğitim"
-  },
-  {
-    "url": "https://kultursanat.bcekmece.bel.tr/",
-    "district": "Büyükçekmece",
-    "category": "Sanat"
-  },
-  {
-    "url": "https://www.basaksehir.bel.tr/kultur-sanat-ve-sosyal-isler",
-    "district": "Başakşehir",
-    "category": "Sanat"
-  },
-  {
-    "url": "https://www.kucukcekmece.bel.tr/icerikler/merkezler",
-    "district": "Küçükçekmece",
-    "category": "Eğitim"
-  },
-  {
-    "url": "https://www.beylikduzu.istanbul/",
-    "district": "Beylikdüzü",
+    "url": "https://www.arnavutkoy.bel.tr/",
+    "district": "Arnavutköy",
     "category": "Belediye"
   },
   {
@@ -30,29 +10,29 @@
     "category": "Belediye"
   },
   {
-    "url": "https://ismek.ibb.gov.tr/portal/kursmerkezleri.aspx",
-    "district": "İstanbul geneli",
-    "category": "Eğitim"
+    "url": "https://www.bagcilar.bel.tr/",
+    "district": "Bağcılar",
+    "category": "Belediye"
   },
   {
-    "url": "https://www.iksv.org/",
-    "district": "Beyoğlu",
-    "category": "Kültür sanat"
+    "url": "https://www.bahcelievler.bel.tr/",
+    "district": "Bahçelievler",
+    "category": "Belediye"
   },
   {
-    "url": "https://spor.istanbul/",
-    "district": "İstanbul geneli",
-    "category": "Spor"
+    "url": "https://www.bakirkoy.bel.tr/",
+    "district": "Bakırköy",
+    "category": "Belediye"
   },
   {
-    "url": "https://www.istanbulmodern.org/",
-    "district": "Beyoğlu",
-    "category": "Müze"
+    "url": "https://www.basaksehir.bel.tr/kultur-sanat-ve-sosyal-isler",
+    "district": "Başakşehir",
+    "category": "Sanat"
   },
   {
-    "url": "https://www.sakipsabancimuzesi.org/",
-    "district": "Sarıyer",
-    "category": "Müze"
+    "url": "https://www.bayrampasa.bel.tr/",
+    "district": "Bayrampaşa",
+    "category": "Belediye"
   },
   {
     "url": "https://www.besiktas.bel.tr/",
@@ -60,8 +40,108 @@
     "category": "Belediye"
   },
   {
+    "url": "https://www.beylikduzu.istanbul/",
+    "district": "Beylikdüzü",
+    "category": "Belediye"
+  },
+  {
+    "url": "https://www.iksv.org/",
+    "district": "Beyoğlu",
+    "category": "Kültür sanat"
+  },
+  {
+    "url": "https://www.istanbulmodern.org/",
+    "district": "Beyoğlu",
+    "category": "Müze"
+  },
+  {
     "url": "https://www.peramuzesi.org.tr/",
     "district": "Beyoğlu",
     "category": "Müze"
+  },
+  {
+    "url": "https://kultursanat.bcekmece.bel.tr/",
+    "district": "Büyükçekmece",
+    "category": "Sanat"
+  },
+  {
+    "url": "https://www.catalca.bel.tr/",
+    "district": "Çatalca",
+    "category": "Belediye"
+  },
+  {
+    "url": "https://www.esenler.bel.tr/",
+    "district": "Esenler",
+    "category": "Belediye"
+  },
+  {
+    "url": "https://ogrencikayit.esenyurt.bel.tr/kurs-merkezleri",
+    "district": "Esenyurt",
+    "category": "Eğitim"
+  },
+  {
+    "url": "https://www.eyupsultan.bel.tr/",
+    "district": "Eyüpsultan",
+    "category": "Belediye"
+  },
+  {
+    "url": "https://www.fatih.bel.tr/",
+    "district": "Fatih",
+    "category": "Belediye"
+  },
+  {
+    "url": "https://www.gaziosmanpasa.bel.tr/",
+    "district": "Gaziosmanpaşa",
+    "category": "Belediye"
+  },
+  {
+    "url": "https://www.gungoren.bel.tr/",
+    "district": "Güngören",
+    "category": "Belediye"
+  },
+  {
+    "url": "https://ismek.ibb.gov.tr/portal/kursmerkezleri.aspx",
+    "district": "İstanbul geneli",
+    "category": "Eğitim"
+  },
+  {
+    "url": "https://spor.istanbul/",
+    "district": "İstanbul geneli",
+    "category": "Spor"
+  },
+  {
+    "url": "https://www.kagithane.bel.tr/",
+    "district": "Kağıthane",
+    "category": "Belediye"
+  },
+  {
+    "url": "https://www.kucukcekmece.bel.tr/icerikler/merkezler",
+    "district": "Küçükçekmece",
+    "category": "Eğitim"
+  },
+  {
+    "url": "https://www.sakipsabancimuzesi.org/",
+    "district": "Sarıyer",
+    "category": "Müze"
+  },
+  {
+    "url": "https://www.silivri.bel.tr/",
+    "district": "Silivri",
+    "category": "Belediye"
+  },
+  {
+    "url": "https://www.sultangazi.bel.tr/",
+    "district": "Sultangazi",
+    "category": "Belediye"
+  },
+  {
+    "url": "https://www.sisli.bel.tr/",
+    "district": "Şişli",
+    "category": "Belediye"
+  },
+  {
+    "url": "https://www.zeytinburnu.bel.tr/",
+    "district": "Zeytinburnu",
+    "category": "Belediye"
   }
 ]

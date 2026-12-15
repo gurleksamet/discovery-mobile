@@ -20,7 +20,7 @@ for(const district of order){
   const before=added;
   for(const row of rows){
    if(seen.has(row.username))continue;
-   const tags=Object.values(row.tags).join(' ').toLowerCase();
+   const tags=Object.entries(row.tags).filter(([k])=>! /^(contact:|addr:|website|instagram|phone|email)/.test(k)).map(([k,v])=>k+' '+v).join(' ').toLowerCase();
    const categories=rules.filter(([,re])=>re.test(tags)).map(([c])=>c);
    if(!categories.length)continue;
    profiles.push([row.name,row.username]);seen.add(row.username);
@@ -32,10 +32,12 @@ for(const district of order){
  }catch(e){errors.push({district,error:String(e)});continue;}
 }
 state.osmCursor=attempted ? (config.districts.indexOf(order[attempted-1])+1)%config.districts.length : start;
-state.retryDistricts=errors.map(e=>e.district);
+state.retryDistricts=[...new Set([...errors.map(e=>e.district),...(state.retryDistricts||[]).filter(d=>!order.slice(0,attempted).includes(d))])];
 state.totalAdded=(state.totalAdded||0)+added;
 state.lastRun={added,completed,attempted,target,targetMet:added>=target,errors,districtResults,at:new Date().toISOString()};
 if(completed)state.lastSuccessfulRun=state.lastRun.at;
+if(added>0)state.lastProductiveRun=state.lastRun.at;
+state.lastRun.outcome=added>=target?'target_met':added>0?'partial_yield':completed?'no_new_accounts':'source_failure';
 write('../profiles.json',profiles);write('../preview/catalog-metadata.json',metadata);write('./state.json',state);
 console.log(JSON.stringify(state.lastRun));
 if(!completed)process.exitCode=1;

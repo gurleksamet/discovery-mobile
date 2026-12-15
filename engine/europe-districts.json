@@ -1,0 +1,31 @@
+{
+  "region": "Avrupa Yakası",
+  "districts": [
+    "Arnavutköy",
+    "Avcılar",
+    "Bağcılar",
+    "Bahçelievler",
+    "Bakırköy",
+    "Başakşehir",
+    "Bayrampaşa",
+    "Beşiktaş",
+    "Beylikdüzü",
+    "Beyoğlu",
+    "Büyükçekmece",
+    "Çatalca",
+    "Esenler",
+    "Esenyurt",
+    "Eyüpsultan",
+    "Fatih",
+    "Gaziosmanpaşa",
+    "Güngören",
+    "Kağıthane",
+    "Küçükçekmece",
+    "Sarıyer",
+    "Silivri",
+    "Sultangazi",
+    "Şişli",
+    "Zeytinburnu"
+  ],
+  "source": "user-defined scope; administrative boundaries validated against Istanbul district geography"
+}

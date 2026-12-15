@@ -2551,5 +2551,348 @@
       "scope": "district_candidate",
       "category_assigned": true
     }
+  },
+  "hair.cnc": {
+    "district": "Bakırköy",
+    "categories": [
+      "Güzellik",
+      "Sanat"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/11036725061"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "ozgursahaf": {
+    "district": "Bakırköy",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/13617786662"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "ihsanschools": {
+    "district": "Başakşehir",
+    "categories": [
+      "Eğitim"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/13707212901"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "liberoayakkabi": {
+    "district": "Başakşehir",
+    "categories": [
+      "Spor",
+      "Moda"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/14174889269"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "berberimbayram": {
+    "district": "Başakşehir",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/14362429001"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "by.arnavutkofte": {
+    "district": "Bayrampaşa",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/8403443816"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "doubletreeistanbultopkapi": {
+    "district": "Bayrampaşa",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/way/559463777"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "b_osmangaziilkokulu": {
+    "district": "Bayrampaşa",
+    "categories": [
+      "Eğitim"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/way/724706788"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "ergezeragency": {
+    "district": "Bayrampaşa",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/way/1235017211"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "israelinistanbul": {
+    "district": "Beşiktaş",
+    "categories": [
+      "Etkinlik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/3325434370"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "cevrepastanesi_gayrettepe": {
+    "district": "Beşiktaş",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/6893539443"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "yallafalafel_istanbul": {
+    "district": "Beşiktaş",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/9624624955"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "tacodelreyess": {
+    "district": "Beşiktaş",
+    "categories": [
+      "Güzellik",
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/10031793020"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "conestambul": {
+    "district": "Beşiktaş",
+    "categories": [
+      "Etkinlik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/12543280907"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "alexcoffeeist": {
+    "district": "Beşiktaş",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/12747217669"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "no46.hairstudio": {
+    "district": "Beşiktaş",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/12778661226"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "viravirabalikarnavutkoy": {
+    "district": "Beşiktaş",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/13039875538"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "elisepidelahmacun": {
+    "district": "Beşiktaş",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/13174149472"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "cantinery": {
+    "district": "Beşiktaş",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/14228962496"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "itu1773": {
+    "district": "Beşiktaş",
+    "categories": [
+      "Eğitim"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/relation/21896662"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   }
 }

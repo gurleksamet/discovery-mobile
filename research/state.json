@@ -1,13 +1,45 @@
 {
   "cursor": 0,
   "completedQueries": 0,
-  "lastSuccessfulRun": "2026-12-15T17:13:38.619Z",
-  "totalAdded": 5,
-  "osmCursor": 3,
+  "lastSuccessfulRun": "2026-12-15T17:21:54.125Z",
+  "totalAdded": 25,
+  "osmCursor": 9,
   "lastRun": {
-    "added": 5,
-    "completed": 3,
-    "errors": [],
-    "at": "2026-12-15T17:13:38.619Z"
+    "added": 20,
+    "completed": 5,
+    "errors": [
+      {
+        "district": "Bahçelievler",
+        "error": "Error: https://overpass-api.de/api/interpreter: Error: HTTP 502 # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+      }
+    ],
+    "districtResults": [
+      {
+        "district": "Bakırköy",
+        "found": 12,
+        "added": 2
+      },
+      {
+        "district": "Başakşehir",
+        "found": 8,
+        "added": 3
+      },
+      {
+        "district": "Bayrampaşa",
+        "found": 4,
+        "added": 4
+      },
+      {
+        "district": "Beşiktaş",
+        "found": 20,
+        "added": 11
+      },
+      {
+        "district": "Beylikdüzü",
+        "found": 2,
+        "added": 0
+      }
+    ],
+    "at": "2026-12-15T17:21:54.125Z"
   }
 }

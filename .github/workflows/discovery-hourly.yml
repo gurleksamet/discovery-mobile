@@ -96,4 +96,5 @@ jobs:
             engine/proposed.json
             engine/catalog-metadata.json
             engine/audit-queue.json
+            engine/health-report.json
           retention-days: 7

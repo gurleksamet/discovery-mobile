@@ -3,38 +3,49 @@
   "completedQueries": 0,
   "lastSuccessfulRun": "2026-12-15T17:36:34.695Z",
   "totalAdded": 70,
-  "osmCursor": 14,
+  "osmCursor": 19,
   "lastRun": {
     "added": 0,
     "completed": 0,
-    "attempted": 3,
+    "attempted": 5,
     "stopReason": "source_cooldown",
     "target": 50,
     "targetMet": false,
     "errors": [
       {
-        "district": "Büyükçekmece",
-        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+        "district": "Eyüpsultan",
+        "error": "Error: [{\"source\":\"overpass\",\"status\":\"rejected\",\"found\":0,\"error\":\"Error: https://overpass-api.de/api/interpreter: TimeoutError: The operation was aborted due to timeout; https://overpass.private.coffee/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON\"},{\"source\":\"wikidata\",\"status\":\"fulfilled\",\"found\":0}]"
       },
       {
-        "district": "Çatalca",
-        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+        "district": "Fatih",
+        "error": "Error: [{\"source\":\"overpass\",\"status\":\"rejected\",\"found\":0,\"error\":\"Error: https://overpass-api.de/api/interpreter: TimeoutError: The operation was aborted due to timeout; https://overpass.private.coffee/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON\"},{\"source\":\"wikidata\",\"status\":\"fulfilled\",\"found\":0}]"
       },
       {
-        "district": "Esenyurt",
-        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+        "district": "Gaziosmanpaşa",
+        "error": "Error: [{\"source\":\"overpass\",\"status\":\"rejected\",\"found\":0,\"error\":\"Error: https://overpass-api.de/api/interpreter: TimeoutError: The operation was aborted due to timeout; https://overpass.private.coffee/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON\"},{\"source\":\"wikidata\",\"status\":\"fulfilled\",\"found\":0}]"
+      },
+      {
+        "district": "Güngören",
+        "error": "Error: [{\"source\":\"overpass\",\"status\":\"rejected\",\"found\":0,\"error\":\"Error: https://overpass-api.de/api/interpreter: Error: HTTP 502 # 502 Gateway Timeout\\n\\nThis Overpass API server is currently at capacity. All query workers are busy\\nand the request queue is full.\\n\\n## What to do\\n\\nRetry your request using exponential backoff: wait a; https://overpass.private.coffee/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON\"},{\"source\":\"wikidata\",\"status\":\"fulfilled\",\"found\":0}]"
+      },
+      {
+        "district": "Kağıthane",
+        "error": "Error: [{\"source\":\"overpass\",\"status\":\"rejected\",\"found\":0,\"error\":\"Error: https://overpass-api.de/api/interpreter: Error: HTTP 502 # 502 Gateway Timeout\\n\\nThis Overpass API server is currently at capacity. All query workers are busy\\nand the request queue is full.\\n\\n## What to do\\n\\nRetry your request using exponential backoff: wait a; https://overpass.private.coffee/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON\"},{\"source\":\"wikidata\",\"status\":\"fulfilled\",\"found\":0}]"
       }
     ],
     "districtResults": [],
-    "at": "2026-12-15T18:41:15.318Z",
+    "at": "2026-12-15T18:49:54.762Z",
     "outcome": "source_failure"
   },
   "retryDistricts": [
+    "Eyüpsultan",
+    "Fatih",
+    "Gaziosmanpaşa",
+    "Güngören",
+    "Kağıthane",
     "Büyükçekmece",
     "Çatalca",
     "Esenyurt",
-    "Eyüpsultan",
-    "Güngören",
     "Küçükçekmece",
     "Sarıyer",
     "Şişli",

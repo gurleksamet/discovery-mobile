@@ -5,7 +5,8 @@ import json, pathlib, sqlite3, time, urllib.request, urllib.error
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 DB=ROOT/'engine/state.sqlite'
 def run(limit=120):
-    rows=json.loads((ROOT/'profiles.json').read_text(encoding='utf-8'))
+    source=ROOT/'engine/live-profiles.json'
+    rows=json.loads((source if source.exists() else ROOT/'profiles.json').read_text(encoding='utf-8'))
     db=sqlite3.connect(DB)
     db.execute('create table if not exists profile_health(handle text primary key, misses integer not null default 0, first_miss integer, last_checked integer, last_status text)')
     now=int(time.time())
@@ -18,14 +19,17 @@ def run(limit=120):
         req=urllib.request.Request('https://www.instagram.com/'+handle+'/',headers={'User-Agent':'Mozilla/5.0 (compatible; DiscoveryCatalog/2.0)'})
         status='unknown'
         try:
-            with urllib.request.urlopen(req,timeout=10) as response:
+            with urllib.request.urlopen(req,timeout=15) as response:
+                body=response.read(800000).decode('utf-8','ignore').lower()
                 status=str(response.status)
+                unavailable=any(marker in body for marker in ('sorry, this page isn\'t available','the link may be broken','page may have been removed','this page isn\'t available'))
+                if status=='200' and unavailable: status='profile_unavailable'
         except urllib.error.HTTPError as e:
             status=str(e.code)
         except Exception:
             status='network_error'
         checked+=1
-        if status in ('404','410'):
+        if status in ('404','410','profile_unavailable'):
             old=db.execute('select misses,first_miss from profile_health where handle=?',(handle,)).fetchone()
             misses,first=old if old else (0,None)
             misses+=1
@@ -40,15 +44,15 @@ def run(limit=120):
             inconclusive+=1
             db.execute('update profile_health set last_checked=?,last_status=? where handle=?',(now,status,handle))
         time.sleep(0.5)
-    (ROOT/'engine/retired-handles.json').write_text(json.dumps(sorted(retired),ensure_ascii=False,indent=2)+'\\n',encoding='utf-8')
+    (ROOT/'engine/retired-handles.json').write_text(json.dumps(sorted(retired),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     if retired:
         rows=[row for row in rows if row[1].lower() not in retired]
-        (ROOT/'profiles.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\\n',encoding='utf-8')
+        (ROOT/'profiles.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
         meta=ROOT/'preview/catalog-metadata.json'
         if meta.exists():
             data=json.loads(meta.read_text())
             for h in retired: data.pop(h,None)
-            meta.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\\n',encoding='utf-8')
+            meta.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     db.commit()
     print(json.dumps({'checked':checked,'retired':len(retired),'inconclusive':inconclusive,'remaining':len(rows)}))
 if __name__=='__main__': run()

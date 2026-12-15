@@ -2466,5 +2466,90 @@
       "scope": "district_candidate",
       "category_assigned": true
     }
+  },
+  "sefercafebistro": {
+    "district": "Arnavutköy",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/9256541118"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "sark.sofrasi_": {
+    "district": "Arnavutköy",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/12800083304"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "memnuniskender": {
+    "district": "Avcılar",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/7592436118"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "mehmetniyazialtuganadolulisesi": {
+    "district": "Bağcılar",
+    "categories": [
+      "Eğitim"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/4958159977"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "bagcilarbagkafe": {
+    "district": "Bağcılar",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/13913102701"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   }
 }

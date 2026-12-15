@@ -1,6 +1,13 @@
 {
   "cursor": 0,
   "completedQueries": 0,
-  "lastSuccessfulRun": null,
-  "totalAdded": 0
+  "lastSuccessfulRun": "2026-12-15T17:13:38.619Z",
+  "totalAdded": 5,
+  "osmCursor": 3,
+  "lastRun": {
+    "added": 5,
+    "completed": 3,
+    "errors": [],
+    "at": "2026-12-15T17:13:38.619Z"
+  }
 }

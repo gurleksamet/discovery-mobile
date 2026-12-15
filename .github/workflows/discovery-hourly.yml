@@ -1,0 +1,39 @@
+name: Discovery hourly research
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+permissions:
+  contents: read
+concurrency:
+  group: discovery-preview
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: discovery-v2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/cache@v4
+        with:
+          path: engine/state.sqlite
+          key: discovery-state-${{ github.run_id }}
+          restore-keys: |
+            discovery-state-
+      - run: python engine/build.py
+      - run: python -m unittest discover -s engine -p 'test_*.py'
+      - run: python engine/discover.py
+      - run: python engine/coverage.py
+      - run: python engine/health.py catalog
+      - uses: actions/upload-artifact@v4
+        with:
+          name: discovery-preview
+          path: |
+            engine/candidates.json
+            engine/coverage.json
+          retention-days: 7

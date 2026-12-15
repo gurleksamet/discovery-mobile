@@ -13,7 +13,7 @@ const rotated=config.districts.map((_,i)=>config.districts[(start+i)%config.dist
 const order=[...new Set([...rotated.slice(0,3),...(state.retryDistricts||[]).slice(0,2),...rotated])].filter(d=>config.districts.includes(d));
 let attempted=0;
 for(const district of order){
- if(added>=target || Date.now()>deadline-160000)break;
+ if(added>=target || Date.now()>deadline-110000)break;
  attempted++;
  await new Promise(resolve=>setTimeout(resolve,1500));
  try{
@@ -32,11 +32,14 @@ for(const district of order){
   completed++;
  }catch(e){errors.push({district,error:String(e)});continue;}
 }
-state.osmCursor=attempted ? (start+Math.max(1,order.slice(0,attempted).filter(d=>rotated.slice(0,3).includes(d)).length))%config.districts.length : start;
+const attemptedSet=new Set(order.slice(0,attempted));
+const next=rotated.findIndex(d=>!attemptedSet.has(d));
+state.osmCursor=attempted ? (start+(next<0?1:next))%config.districts.length : start;
 state.retryDistricts=[...new Set([...errors.map(e=>e.district),...(state.retryDistricts||[]).filter(d=>!order.slice(0,attempted).includes(d))])];
 state.totalAdded=(state.totalAdded||0)+added;
 state.lastRun={added,completed,attempted,target,targetMet:added>=target,errors,districtResults,at:new Date().toISOString()};
-if(completed)state.lastSuccessfulRun=state.lastRun.at;
+if(completed)state.lastSourceSuccess=state.lastRun.at;
+if(added>0)state.lastSuccessfulRun=state.lastRun.at;
 if(added>0)state.lastProductiveRun=state.lastRun.at;
 state.lastRun.outcome=added>=target?'target_met':added>0?'partial_yield':completed?'no_new_accounts':'source_failure';
 write('../profiles.json',profiles);write('../preview/catalog-metadata.json',metadata);write('./state.json',state);

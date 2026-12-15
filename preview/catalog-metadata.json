@@ -3697,5 +3697,39 @@
       "scope": "district_candidate",
       "category_assigned": true
     }
+  },
+  "penguenmuzik": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Müzik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://hobile.co/isletme/penguen-muzik-beylikduzu"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "mtdanceacademy": {
+    "district": "Bakırköy",
+    "categories": [
+      "Müzik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://imginn.com/p/DbxyU6DtPqK/"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   }
 }

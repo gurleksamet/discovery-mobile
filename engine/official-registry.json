@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "handle": "iksv",
+    "url": "https://www.iksv.org/",
+    "name": "İstanbul Kültür Sanat Vakfı"
+  },
+  {
+    "handle": "sporistanbul",
+    "url": "https://spor.istanbul/",
+    "name": "Spor İstanbul"
+  },
+  {
+    "handle": "istanbulmodern",
+    "url": "https://www.istanbulmodern.org/",
+    "name": "İstanbul Modern"
+  },
+  {
+    "handle": "sakipsabancimuzesi",
+    "url": "https://www.sakipsabancimuzesi.org/",
+    "name": "Sakıp Sabancı Müzesi"
+  },
+  {
+    "handle": "peramuzesi",
+    "url": "https://www.peramuzesi.org.tr/",
+    "name": "Pera Müzesi"
+  }
+]

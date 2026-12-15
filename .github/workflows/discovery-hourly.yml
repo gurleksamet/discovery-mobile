@@ -111,3 +111,5 @@ jobs:
             engine/candidate-metadata.json
             engine/search-report.json
           retention-days: 7
+
+# Enable production run of district website frontier expansion.

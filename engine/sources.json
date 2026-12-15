@@ -18,5 +18,25 @@
     "url": "https://www.sakipsabancimuzesi.org/",
     "district": "Sarıyer",
     "category": "Müze"
+  },
+  {
+    "url": "https://www.kadikoy.bel.tr/",
+    "district": "Kadıköy",
+    "category": "Belediye"
+  },
+  {
+    "url": "https://www.besiktas.bel.tr/",
+    "district": "Beşiktaş",
+    "category": "Belediye"
+  },
+  {
+    "url": "https://www.peramuzesi.org.tr/",
+    "district": "Beyoğlu",
+    "category": "Müze"
+  },
+  {
+    "url": "https://www.uskudar.bel.tr/",
+    "district": "Üsküdar",
+    "category": "Belediye"
   }
 ]

@@ -37,6 +37,6 @@ if __name__=='__main__':
  approved=approve(candidates,registry)
  existing=json.loads((ROOT/'profiles.json').read_text())
  proposed=merge(existing,approved,candidates)
- (engine/'proposed.json').write_text(json.dumps(proposed,ensure_ascii=False,indent=2)+'\\n')
- (engine/'candidate-metadata.json').write_text(json.dumps({x['handle']:dict(status='candidate',categories=x['categories'],district=x['district'],source=x['source']) for x in approved},ensure_ascii=False,indent=2)+'\\n')
+ (engine/'proposed.json').write_text(json.dumps(proposed,ensure_ascii=False,indent=2)+'\n')
+ (engine/'candidate-metadata.json').write_text(json.dumps({x['handle']:dict(status='candidate',categories=x['categories'],district=x['district'],source=x['source']) for x in approved},ensure_ascii=False,indent=2)+'\n')
  print('Candidates admitted:',len(approved),'Net additions:',len(proposed)-len(existing))

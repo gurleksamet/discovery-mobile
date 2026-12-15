@@ -1,7 +1,5 @@
 name: Discovery hourly research
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
   schedule:
     - cron: '50 * * * *'
@@ -38,6 +36,7 @@ jobs:
       - run: python engine/research_plan.py
       - run: python engine/search_discover.py
       - run: python engine/discover.py
+      - run: python engine/merge_candidates.py
       - run: python engine/coverage.py
       - run: python engine/official.py
       - run: python engine/enrich.py

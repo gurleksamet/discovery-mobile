@@ -3663,5 +3663,39 @@
       "scope": "district_candidate",
       "category_assigned": true
     }
+  },
+  "gizliorkestra": {
+    "district": "Beşiktaş",
+    "categories": [
+      "Müzik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://gizliorkestra.com/contact"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "bm_enstitu": {
+    "district": "Bakırköy",
+    "categories": [
+      "Müzik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://firmafihristi.com.tr/firma/167239-bakirkoy-muzik-enstitusu"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   }
 }

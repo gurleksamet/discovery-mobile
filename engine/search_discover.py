@@ -3,7 +3,7 @@ import json,pathlib,sqlite3,urllib.request,urllib.parse,xml.etree.ElementTree as
 ROOT=pathlib.Path(__file__).resolve().parent
 HANDLE=re.compile(r'(?:https?://)?(?:www\\.)?instagram\\.com/([A-Za-z0-9_.]{1,30})/?',re.I)
 BLOCK={'p','reel','reels','stories','explore','accounts','direct','about','legal','developer','tv'}
-def run(limit=12):
+def run(limit=25):
  plan=json.loads((ROOT/'active-research-queries.json').read_text(encoding='utf-8'))[:limit]
  db=sqlite3.connect(ROOT/'state.sqlite')
  db.execute('create table if not exists search_evidence(query_id text,handle text,title text,snippet text,result_url text,checked_at integer,primary key(query_id,handle))')

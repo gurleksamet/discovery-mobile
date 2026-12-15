@@ -40,6 +40,7 @@ def run(limit=120):
             inconclusive+=1
             db.execute('update profile_health set last_checked=?,last_status=? where handle=?',(now,status,handle))
         time.sleep(0.5)
+    (ROOT/'engine/retired-handles.json').write_text(json.dumps(sorted(retired),ensure_ascii=False,indent=2)+'\\n',encoding='utf-8')
     if retired:
         rows=[row for row in rows if row[1].lower() not in retired]
         (ROOT/'profiles.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\\n',encoding='utf-8')

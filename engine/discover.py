@@ -34,32 +34,56 @@ def run():
     for s in sources:
         db.execute('insert or ignore into jobs values(?,0,0)',(s['url'],))
     db.commit()
-    processed=0
-    due_by_url={url:due for url,due in db.execute('select url,next_run from jobs')}
-    sources.sort(key=lambda s:(due_by_url.get(s['url'],0),s['district'],s['url']))
+    from concurrent.futures import ThreadPoolExecutor
+    due_by_url={url:(due,fail) for url,due,fail in db.execute('select url,next_run,failures from jobs')}
+    sources.sort(key=lambda s:(due_by_url[s['url']][0],s['district'],s['url']))
+    pending={}
     for s in sources:
-        if processed>=30: break
-        url=s['url']; due,fail=db.execute('select next_run,failures from jobs where url=?',(url,)).fetchone()
-        if due>now: continue
-        processed+=1
-        try:
-            p=urllib.parse.urlsplit(url)
-            if p.scheme!='https': raise ValueError('HTTPS required')
-            rp=urllib.robotparser.RobotFileParser(p.scheme+'://'+p.netloc+'/robots.txt')
-            rp.read()
-            if not rp.can_fetch(AGENT,url): raise ValueError('robots denied')
-            parser=Links(); parser.feed(fetch(url))
-            for child in expand(url,parser.links):
-                db.execute('insert or ignore into frontier values(?,?,?)',(child,s['district'],s['category']))
-            for link in parser.links:
-                h=handle(urllib.parse.urljoin(url,link))
-                if h: db.execute('insert or ignore into candidates values(?,?,?,?)',(h,url,s['district'],s['category']))
-            db.execute('update jobs set next_run=?,failures=0 where url=?',(now+86400,url))
-        except Exception as e:
-            print(url,type(e).__name__)
-            db.execute('update jobs set next_run=?,failures=? where url=?',(now+min(86400,300*2**min(fail,8)),fail+1,url))
-        db.commit()
-        time.sleep(2)
+        if due_by_url[s['url']][0]>now: continue
+        host=urllib.parse.urlsplit(s['url']).hostname
+        pending.setdefault(host,[]).append(s)
+    batch=[]
+    while pending and len(batch)<30:
+        for host in list(pending):
+            if len(batch)>=30: break
+            batch.append(pending[host].pop(0))
+            if not pending[host]: del pending[host]
+    def scan_group(group):
+        results=[]
+        for s in group:
+            url=s['url']
+            try:
+                p=urllib.parse.urlsplit(url)
+                if p.scheme!='https': raise ValueError('HTTPS required')
+                rp=urllib.robotparser.RobotFileParser()
+                req=urllib.request.Request(p.scheme+'://'+p.netloc+'/robots.txt',headers={'User-Agent':AGENT})
+                try:
+                    with urllib.request.urlopen(req,timeout=12) as res: rp.parse(res.read(200000).decode('utf-8','replace').splitlines())
+                except urllib.error.HTTPError as e:
+                    if e.code!=404: raise
+                    rp.parse([])
+                if not rp.can_fetch(AGENT,url): raise ValueError('robots denied')
+                parser=Links();parser.feed(fetch(url))
+                results.append((s,parser.links,None))
+            except Exception as e: results.append((s,[],type(e).__name__))
+            time.sleep(2)
+        return results
+    groups={}
+    for s in batch: groups.setdefault(urllib.parse.urlsplit(s['url']).hostname,[]).append(s)
+    with ThreadPoolExecutor(max_workers=4) as executor:
+        for results in executor.map(scan_group,groups.values()):
+            for s,links,error in results:
+                url=s['url'];fail=due_by_url[url][1]
+                if error:
+                    print(url,error)
+                    db.execute('update jobs set next_run=?,failures=? where url=?',(now+min(86400,300*2**min(fail,8)),fail+1,url))
+                else:
+                    for child in expand(url,links): db.execute('insert or ignore into frontier values(?,?,?)',(child,s['district'],s['category']))
+                    for link in links:
+                        h=handle(urllib.parse.urljoin(url,link))
+                        if h: db.execute('insert or ignore into candidates values(?,?,?,?)',(h,url,s['district'],s['category']))
+                    db.execute('update jobs set next_run=?,failures=0 where url=?',(now+86400,url))
+                db.commit()
     rows=db.execute('select handle,source,district,category from candidates order by handle,source').fetchall()
     (ROOT/'engine/candidates.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
     print('Candidates:',len(rows))

@@ -47,5 +47,9 @@ export async function discoverDistrict(district) {
   const results=await Promise.allSettled([discoverOSM(district),discoverWikidata(district)]);
   const successful=results.filter(r=>r.status==='fulfilled');
   if(!successful.length)throw Error(results.map(r=>String(r.reason)).join('; '));
-  return successful.flatMap(r=>r.value);
+  const diagnostics=results.map((r,i)=>({source:['overpass','wikidata'][i],status:r.status,found:r.status==='fulfilled'?r.value.length:0,...(r.status==='rejected'?{error:String(r.reason)}:{})}));
+  const rows=successful.flatMap(r=>r.value);
+  Object.defineProperty(rows,'diagnostics',{value:diagnostics});
+  if(!rows.length && results.some(r=>r.status==='rejected'))throw Error(JSON.stringify(diagnostics));
+  return rows;
 }

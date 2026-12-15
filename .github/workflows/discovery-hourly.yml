@@ -5,11 +5,13 @@ name: Discovery hourly research
 on:
   push:
     branches: [main]
+    paths: ['.github/workflows/discovery-hourly.yml']
   workflow_dispatch:
   schedule:
     - cron: '50 * * * *'
 permissions:
   contents: write
+  pages: write
 concurrency:
   group: discovery-preview
   cancel-in-progress: false
@@ -90,6 +92,10 @@ jobs:
             git commit -m 'Publish lightly filtered public discovery candidates'
             git push origin HEAD:main
           fi
+      - name: Request Pages rebuild after catalog publication
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST repos/${{ github.repository }}/pages/builds
       - uses: actions/upload-artifact@v4
         with:
           name: discovery-preview

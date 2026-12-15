@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://www.iksv.org/",
+    "district": "Beyoğlu",
+    "category": "Kültür sanat"
+  },
+  {
+    "url": "https://spor.istanbul/",
+    "district": "İstanbul geneli",
+    "category": "Spor"
+  },
+  {
+    "url": "https://www.istanbulmodern.org/",
+    "district": "Beyoğlu",
+    "category": "Müze"
+  },
+  {
+    "url": "https://www.sakipsabancimuzesi.org/",
+    "district": "Sarıyer",
+    "category": "Müze"
+  }
+]

@@ -65,6 +65,8 @@ jobs:
           p=pathlib.Path('/tmp/discovery-live/preview/catalog-metadata.json')
           old=json.loads(p.read_text()) if p.exists() else {}
           new=json.loads(pathlib.Path('engine/catalog-metadata.json').read_text())
+          retired=set(json.loads(pathlib.Path('engine/retired-handles.json').read_text())) if pathlib.Path('engine/retired-handles.json').exists() else set()
+          for h in retired: old.pop(h,None)
           for h,record in new.items():
               if h not in old: old[h]=record
           p.write_text(json.dumps(old,ensure_ascii=False,indent=2)+'\n')

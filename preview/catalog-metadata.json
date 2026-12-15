@@ -2116,5 +2116,355 @@
     ],
     "district": null,
     "source": "https://cocukatolyesi.arnavutkoy.bel.tr/"
+  },
+  "hknailstudiobeykent": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "beylikduzuproteztirnak_": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "seramikcibayan": {
+    "district": "Kadıköy",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "outside_europe",
+      "category_assigned": true
+    }
+  },
+  "ebruergunguzellikmerkezi": {
+    "district": "Esenyurt",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "akersanat": {
+    "district": "Kadıköy",
+    "categories": [
+      "Müzik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "outside_europe",
+      "category_assigned": true
+    }
+  },
+  "akortakademi": {
+    "district": "Kadıköy",
+    "categories": [
+      "Müzik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "outside_europe",
+      "category_assigned": true
+    }
+  },
+  "museo_moda": {
+    "district": "Kadıköy",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "outside_europe",
+      "category_assigned": true
+    }
+  },
+  "yeldaislekel": {
+    "district": "Bakırköy",
+    "categories": [
+      "Moda"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "eliapilatesstudio": {
+    "district": "Avcılar",
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "marinfitpilates.avcilar": {
+    "district": "Avcılar",
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "lilapilatesbahcelievler": {
+    "district": "Bahçelievler",
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "nilayyavuzpilates": {
+    "district": "Bahçelievler",
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "juststudyo": {
+    "district": "Şişli",
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "ubapilates": {
+    "district": "Sarıyer",
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "oksijen_dance": {
+    "district": "Şişli",
+    "categories": [
+      "Dans"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "nympilatesbakirkoy": {
+    "district": "Bakırköy",
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "sanyoga_san": {
+    "district": "Şişli",
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "21pilatess": {
+    "district": "Bakırköy",
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "balancefitpilates": {
+    "district": "Şişli",
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "picholates_": {
+    "district": "Bakırköy",
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "kenanustasazevi": {
+    "district": "Şişli",
+    "categories": [
+      "Müzik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "nk_beautybar": {
+    "district": "Avcılar",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "merveozlemnailhouse": {
+    "district": "Bahçelievler",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "neznaillounge": {
+    "district": "Bahçelievler",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "bakkent_akademi": {
+    "district": "Bakırköy",
+    "categories": [
+      "Müzik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   }
 }

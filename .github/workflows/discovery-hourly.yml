@@ -31,6 +31,8 @@ jobs:
           if git cat-file -e origin/main:research/state.sqlite 2>/dev/null; then
             git show origin/main:research/state.sqlite > engine/state.sqlite
           fi
+      - name: Load current published catalog for health checks
+        run: git show origin/main:profiles.json > engine/live-profiles.json
       - run: python engine/profile_health.py
       - run: python engine/build.py
       - run: python -m unittest discover -s engine -p 'test_*.py'

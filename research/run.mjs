@@ -7,11 +7,13 @@ const profiles=read('../profiles.json'), metadata=read('../preview/catalog-metad
 const seen=new Set(profiles.map(p=>p[1].toLowerCase()));
 const rules=[['Güzellik',/hairdresser|beauty|massage|spa|cosmetics|nail|barber/],['Dans',/dance|ballet/],['Müzik',/music|musical/],['Spor',/fitness|sport|swimming|tennis|gym|yoga/],['Sanat',/art|gallery|museum|theatre|ceramic|craft/],['Kahve',/cafe|coffee|bakery|restaurant/],['Eğitim',/school|college|university|kindergarten|language/],['Moda',/clothes|fashion|shoes|jewelry|tailor/],['Etkinlik',/event|community_centre|conference|cinema/]];
 const start=state.osmCursor||0;
-let added=0, completed=0, errors=[];
-for(let i=0;i<3;i++){
+let added=0, completed=0, errors=[], districtResults=[];
+const batch=6;
+for(let i=0;i<batch;i++){
  const district=config.districts[(start+i)%config.districts.length];
  try{
   const rows=await discoverDistrict(district);
+  const before=added;
   for(const row of rows){
    if(seen.has(row.username))continue;
    const tags=Object.values(row.tags).join(' ').toLowerCase();
@@ -21,12 +23,13 @@ for(let i=0;i<3;i++){
    metadata[row.username]={district,categories,status:'public_source_candidate',link_verified:false,evidence:[row.source],checked_at:new Date().toISOString().slice(0,10),light_review:{format_valid:true,scope:'district_candidate',category_assigned:true}};
    added++;
   }
+  districtResults.push({district,found:rows.length,added:added-before});
   completed++;
  }catch(e){errors.push({district,error:String(e)});continue;}
 }
-state.osmCursor=(start+3)%config.districts.length;
+state.osmCursor=(start+batch)%config.districts.length;
 state.totalAdded=(state.totalAdded||0)+added;
-state.lastRun={added,completed,errors,at:new Date().toISOString()};
+state.lastRun={added,completed,errors,districtResults,at:new Date().toISOString()};
 if(completed)state.lastSuccessfulRun=state.lastRun.at;
 write('../profiles.json',profiles);write('../preview/catalog-metadata.json',metadata);write('./state.json',state);
 console.log(JSON.stringify(state.lastRun));

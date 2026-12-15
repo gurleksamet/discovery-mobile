@@ -2084,13 +2084,5 @@
     ],
     "district": "Küçükçekmece",
     "source": "https://www.kucukcekmece.bel.tr/icerikler/merkezler"
-  },
-  "yasinkartoglu": {
-    "status": "candidate",
-    "categories": [
-      "Sanat"
-    ],
-    "district": "Başakşehir",
-    "source": "https://www.basaksehir.bel.tr/kultur-sanat-ve-sosyal-isler"
   }
 }

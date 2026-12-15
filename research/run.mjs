@@ -41,7 +41,7 @@ state.lastRun={added,completed,attempted,target,targetMet:added>=target,errors,d
 if(completed)state.lastSourceSuccess=state.lastRun.at;
 if(added>0)state.lastSuccessfulRun=state.lastRun.at;
 if(added>0)state.lastProductiveRun=state.lastRun.at;
-state.lastRun.outcome=added>=target?'target_met':added>0?'partial_yield':completed?'no_new_accounts':'source_failure';
+state.lastRun.outcome=added>=target?'target_met':added>0?'partial_yield':completed?(errors.length?'partial_source_failure':'no_new_accounts'):'source_failure';
 write('../profiles.json',profiles);write('../preview/catalog-metadata.json',metadata);write('./state.json',state);
 console.log(JSON.stringify(state.lastRun));
-if(!completed)process.exitCode=1;
+if(!added && errors.length)process.exitCode=1;

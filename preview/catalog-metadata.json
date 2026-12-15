@@ -2108,5 +2108,13 @@
     ],
     "district": "Fatih",
     "source": "https://www.fatih.bel.tr/tr/main/kultursanat"
+  },
+  "arnavutkoycocukatolyesi": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": null,
+    "source": "https://cocukatolyesi.arnavutkoy.bel.tr/"
   }
 }

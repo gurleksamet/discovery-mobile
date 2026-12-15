@@ -14,3 +14,16 @@ def expand(base,links,limit=20):
         url=urlunsplit((p.scheme,p.netloc,p.path.rstrip('/') or '/','',''))
         if url!=base.rstrip('/'):found.add(url)
     return sorted(found)[:limit]
+
+def expand_institutions(base,links,limit=12):
+    """Discover linked institutional domains, not arbitrary social or personal sites."""
+    origin=urlsplit(base)
+    found=set()
+    for link in links:
+        p=urlsplit(urljoin(base,link))
+        host=p.hostname or ''
+        if p.scheme!='https' or p.username or p.password or p.port not in (None,443): continue
+        if host==origin.hostname: continue
+        if not host.endswith(('.bel.tr','.edu.tr','.gov.tr')): continue
+        found.add(urlunsplit(('https',host,'/','','')))
+    return sorted(found)[:limit]

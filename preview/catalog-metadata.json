@@ -10,7 +10,12 @@
     "evidence": [
       "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin"
     ],
-    "checked_at": "2026-12-15"
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "saloniksv": {
     "district": "Beyoğlu",
@@ -24,7 +29,12 @@
       "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin",
       "https://bizimcaz.com/venue/SalonIksv"
     ],
-    "checked_at": "2026-12-15"
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "istanbulfilmfestivali_": {
     "district": null,
@@ -37,7 +47,12 @@
     "evidence": [
       "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin"
     ],
-    "checked_at": "2026-12-15"
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "istanbulcazfestivali": {
     "district": null,
@@ -50,7 +65,12 @@
     "evidence": [
       "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin"
     ],
-    "checked_at": "2026-12-15"
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "istanbulmuzikfestivali": {
     "district": null,
@@ -63,7 +83,12 @@
     "evidence": [
       "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin"
     ],
-    "checked_at": "2026-12-15"
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "istanbultiyatrofestivali": {
     "district": null,
@@ -76,7 +101,12 @@
     "evidence": [
       "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin"
     ],
-    "checked_at": "2026-12-15"
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "istanbulbienali": {
     "district": null,
@@ -89,7 +119,12 @@
     "evidence": [
       "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin"
     ],
-    "checked_at": "2026-12-15"
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "filmekimi": {
     "district": null,
@@ -102,7 +137,12 @@
     "evidence": [
       "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin"
     ],
-    "checked_at": "2026-12-15"
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "kopru_bridge": {
     "district": null,
@@ -116,21 +156,40 @@
     "evidence": [
       "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin"
     ],
-    "checked_at": "2026-12-15"
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "kultur_istanbul": {
     "district": null,
-    "categories": [],
+    "categories": [
+      "Etkinlik"
+    ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "istkitapcisi": {
     "district": null,
-    "categories": [],
+    "categories": [
+      "Sanat"
+    ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "ibbtaksimsanat": {
     "district": null,
@@ -139,14 +198,27 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "harbiyeacikhava": {
     "district": null,
-    "categories": [],
+    "categories": [
+      "Etkinlik",
+      "Müzik"
+    ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "ibbfestivalpark": {
     "district": null,
@@ -155,7 +227,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "ibbsporistanbul": {
     "district": null,
@@ -164,7 +241,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "salt_online": {
     "district": null,
@@ -173,7 +255,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "sinemateksinemaevi": {
     "district": null,
@@ -182,7 +269,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "zezuworkshop": {
     "district": null,
@@ -191,7 +283,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "tirnakland": {
     "district": null,
@@ -200,7 +297,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "mozaikstudioistanbul": {
     "district": null,
@@ -209,7 +311,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "zenhobisanat": {
     "district": null,
@@ -218,7 +325,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "tirnaksanatibesiktas": {
     "district": "Beşiktaş",
@@ -228,7 +340,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "nailuxece": {
     "district": null,
@@ -237,7 +354,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "su.beauty.nail": {
     "district": null,
@@ -246,7 +368,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "nailnissbar": {
     "district": null,
@@ -255,7 +382,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "deryabeautyyy": {
     "district": null,
@@ -264,7 +396,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "cerenail.studio": {
     "district": null,
@@ -273,7 +410,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "senailstudio_": {
     "district": null,
@@ -282,7 +424,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "istanbul.sanatatolyesi": {
     "district": null,
@@ -291,7 +438,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "todayrunclub": {
     "district": null,
@@ -300,7 +452,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "kadir.way": {
     "district": null,
@@ -309,14 +466,26 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "runmorclub": {
     "district": null,
-    "categories": [],
+    "categories": [
+      "Spor"
+    ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "ottorunclub": {
     "district": null,
@@ -325,7 +494,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "creafitsportscenter": {
     "district": null,
@@ -334,7 +508,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "buntrainingclub": {
     "district": null,
@@ -343,7 +522,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "istanbulmodern": {
     "district": "Beyoğlu",
@@ -354,7 +538,12 @@
     "link_verified": false,
     "evidence": [
       "https://www.istanbulmodern.org/iletisim"
-    ]
+    ],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "sakipsabancimuzesi": {
     "district": "Sarıyer",
@@ -365,7 +554,12 @@
     "link_verified": false,
     "evidence": [
       "https://sakipsabancimuzesi.org/about-ssm/contact"
-    ]
+    ],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "arteristanbul": {
     "district": "Beyoğlu",
@@ -376,7 +570,12 @@
     "link_verified": false,
     "evidence": [
       "https://research.isikun.edu.tr//bitstreams/5ed02f6a-947c-406c-89bb-0461cf8b0ea1/download#page=108"
-    ]
+    ],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "peramuzesi": {
     "district": "Beyoğlu",
@@ -387,14 +586,24 @@
     "link_verified": false,
     "evidence": [
       "https://research.isikun.edu.tr//bitstreams/5ed02f6a-947c-406c-89bb-0461cf8b0ea1/download#page=108"
-    ]
+    ],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "yerebatansarnici": {
     "district": null,
     "categories": [],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": false
+    }
   },
   "miniaturkmuzesi": {
     "district": null,
@@ -403,21 +612,36 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "serefiyesarnici": {
     "district": null,
     "categories": [],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": false
+    }
   },
   "panorama1453": {
     "district": null,
     "categories": [],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": false
+    }
   },
   "dijitaldeneyimmuzesi": {
     "district": null,
@@ -426,14 +650,24 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "topkapiturkdunyasi": {
     "district": null,
     "categories": [],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": false
+    }
   },
   "avrasyagexpocenter": {
     "district": null,
@@ -442,7 +676,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "artia_atelier": {
     "district": null,
@@ -451,7 +690,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "kokluseramik": {
     "district": null,
@@ -460,7 +704,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "carkvekil": {
     "district": null,
@@ -469,7 +718,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "ressam.anne": {
     "district": null,
@@ -479,7 +733,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "kitkaatelier": {
     "district": null,
@@ -488,7 +747,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "dag.org.tr": {
     "district": null,
@@ -497,7 +761,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "bilgidanskulubu": {
     "district": null,
@@ -506,7 +775,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "bilgiespor": {
     "district": null,
@@ -515,7 +789,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "bilgiunifitness": {
     "district": null,
@@ -524,7 +803,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "bilgi.tiyatro": {
     "district": null,
@@ -533,7 +817,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "bilgiyelken": {
     "district": null,
@@ -542,16 +831,26 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "usbipsk": {
     "district": "Üsküdar",
     "categories": [
       "Spor"
     ],
-    "status": "pending",
+    "status": "removed",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "outside",
+      "category_assigned": true
+    }
   },
   "dansadres": {
     "district": null,
@@ -560,7 +859,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "iusanatkulubu": {
     "district": null,
@@ -569,7 +873,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "ikudanskulubu": {
     "district": null,
@@ -578,7 +887,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "kentsailing": {
     "district": null,
@@ -587,7 +901,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "kentargekulubu": {
     "district": null,
@@ -596,7 +915,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "kent.diplomasi": {
     "district": null,
@@ -605,14 +929,26 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "bigezet": {
     "district": null,
-    "categories": [],
+    "categories": [
+      "Etkinlik"
+    ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "bilgimeditationclub": {
     "district": null,
@@ -621,65 +957,125 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "bilgi_worldwide": {
     "district": null,
-    "categories": [],
+    "categories": [
+      "Eğitim"
+    ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "wardersofbilgi": {
     "district": null,
-    "categories": [],
+    "categories": [
+      "Eğitim"
+    ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "ateliersociall": {
     "district": null,
     "categories": [
-      "Sanat"
+      "Sanat",
+      "Etkinlik"
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "bilgili.patiler": {
     "district": null,
     "categories": [],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": false
+    }
   },
   "bilgisosyalsorumluluk": {
     "district": null,
-    "categories": [],
+    "categories": [
+      "Etkinlik"
+    ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "bilgibilum": {
     "district": null,
-    "categories": [],
+    "categories": [
+      "Eğitim",
+      "Etkinlik"
+    ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "bilgiconnect": {
     "district": null,
-    "categories": [],
+    "categories": [
+      "Eğitim",
+      "Etkinlik"
+    ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "sabanciuniclubs": {
     "district": null,
-    "categories": [],
-    "status": "pending",
+    "categories": [
+      "Eğitim"
+    ],
+    "status": "removed",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "outside",
+      "category_assigned": true
+    }
   },
   "bilgisosyoloji": {
     "district": null,
@@ -688,14 +1084,26 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "itfgastronomi": {
     "district": null,
-    "categories": [],
+    "categories": [
+      "Eğitim"
+    ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "bilgiedebiyat": {
     "district": null,
@@ -704,14 +1112,26 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "flyersofbilgiofficial": {
     "district": null,
-    "categories": [],
+    "categories": [
+      "Eğitim"
+    ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "bilgirobotics": {
     "district": null,
@@ -720,14 +1140,26 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "medco.bilgi": {
     "district": null,
-    "categories": [],
+    "categories": [
+      "Eğitim"
+    ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "bilgibusiness": {
     "district": null,
@@ -736,7 +1168,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "bilgienergyclub": {
     "district": null,
@@ -745,7 +1182,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "bilgiuni.ai": {
     "district": null,
@@ -754,7 +1196,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "bilgiligirisimciler": {
     "district": null,
@@ -763,28 +1210,54 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "bilgiunibjk": {
     "district": null,
-    "categories": [],
+    "categories": [
+      "Spor"
+    ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "bilgi.unigfb": {
     "district": null,
-    "categories": [],
+    "categories": [
+      "Spor"
+    ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "uaunibilgi": {
     "district": null,
-    "categories": [],
+    "categories": [
+      "Spor"
+    ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "metaacademypilates": {
     "district": null,
@@ -794,7 +1267,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "metarun.club": {
     "district": null,
@@ -803,14 +1281,24 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "ptstudioea": {
     "district": null,
     "categories": [],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": false
+    }
   },
   "flowpilatesacademy": {
     "district": null,
@@ -820,7 +1308,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "sancenail": {
     "district": null,
@@ -829,16 +1322,26 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "nailyuba": {
     "district": "Ataşehir",
     "categories": [
       "Güzellik"
     ],
-    "status": "pending",
+    "status": "removed",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "outside",
+      "category_assigned": true
+    }
   },
   "etilersanatmerkezi": {
     "district": null,
@@ -847,7 +1350,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "danceorder": {
     "district": null,
@@ -856,7 +1364,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "artem.sanat.akademisi": {
     "district": null,
@@ -866,7 +1379,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "pilatesocialclubtr": {
     "district": null,
@@ -875,23 +1393,38 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "pendiktirnak_kirpik": {
     "district": "Pendik",
     "categories": [
       "Güzellik"
     ],
-    "status": "pending",
+    "status": "removed",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "outside",
+      "category_assigned": true
+    }
   },
   "besiktasstudyo": {
     "district": "Beşiktaş",
     "categories": [],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": false
+    }
   },
   "beyazreformer": {
     "district": null,
@@ -900,14 +1433,24 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "studio.marve": {
     "district": null,
     "categories": [],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": false
+    }
   },
   "mavidansbaleokulu": {
     "district": null,
@@ -917,7 +1460,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "atolyekerpic": {
     "district": null,
@@ -926,7 +1474,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "ciftliktekiatolye": {
     "district": null,
@@ -935,7 +1488,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "eceminatolyesi_seramikkoyu": {
     "district": null,
@@ -944,7 +1502,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "pigment.atelier": {
     "district": null,
@@ -953,21 +1516,38 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "atmo_studi": {
     "district": null,
     "categories": [],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": false
+    }
   },
   "studio.pomodoro": {
     "district": null,
-    "categories": [],
+    "categories": [
+      "Sanat"
+    ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "sadecetenis": {
     "district": null,
@@ -976,7 +1556,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "iksd.binicilik.kulubu": {
     "district": null,
@@ -985,7 +1570,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "petracoffee": {
     "district": null,
@@ -994,7 +1584,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "montagcoffee": {
     "district": null,
@@ -1003,7 +1598,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "coffeedepartment": {
     "district": null,
@@ -1012,7 +1612,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "beylikduzulotuspilatesstudio": {
     "district": "Beylikdüzü",
@@ -1021,7 +1626,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "gunespilatesstudio": {
     "district": "Beylikdüzü",
@@ -1030,7 +1640,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "feminhouse": {
     "district": "Beylikdüzü",
@@ -1039,7 +1654,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "pameliapilates": {
     "district": "Beylikdüzü",
@@ -1048,7 +1668,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "atagympilates": {
     "district": "Beylikdüzü",
@@ -1057,7 +1682,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "movastudiopilates": {
     "district": "Beylikdüzü",
@@ -1066,7 +1696,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "fitbalance.tr": {
     "district": null,
@@ -1075,7 +1710,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "simplepilates.studyo": {
     "district": null,
@@ -1084,7 +1724,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "unknown",
+      "category_assigned": true
+    }
   },
   "sdrdance": {
     "district": "Esenyurt",
@@ -1093,7 +1738,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "bam.danceacademy": {
     "district": "Beylikdüzü",
@@ -1103,7 +1753,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "ewet_dans_kursu_beylikduzu": {
     "district": "Beylikdüzü",
@@ -1113,7 +1768,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "mydreamdancetr": {
     "district": "Şişli",
@@ -1122,7 +1782,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "danspoint": {
     "district": "Bakırköy",
@@ -1131,7 +1796,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "mimarobamuzikakademi": {
     "district": "Büyükçekmece",
@@ -1141,7 +1811,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "sandoria.avcilar": {
     "district": "Avcılar",
@@ -1150,7 +1825,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "kahvederyasibeylikdzu": {
     "district": "Esenyurt",
@@ -1159,7 +1839,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "danibutikpasta": {
     "district": "Beylikdüzü",
@@ -1169,7 +1854,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "modaipekce": {
     "district": "Beylikdüzü",
@@ -1178,7 +1868,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "moda_mixx": {
     "district": "Avcılar",
@@ -1187,7 +1882,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "bymehmetmodaevii": {
     "district": "Beylikdüzü",
@@ -1196,7 +1896,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "nesss_butik": {
     "district": "Beylikdüzü",
@@ -1205,7 +1910,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "tepecikbaranmagazalari": {
     "district": "Esenyurt",
@@ -1214,7 +1924,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "noirpitcoffeeco": {
     "district": "Beyoğlu",
@@ -1223,7 +1938,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "davidpeoplecoffeebalat": {
     "district": "Fatih",
@@ -1232,7 +1952,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "faw.coffee": {
     "district": "Beyoğlu",
@@ -1241,14 +1966,26 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "kronotrop": {
     "district": "Beyoğlu",
-    "categories": [],
+    "categories": [
+      "Kahve"
+    ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "coffeesapiens": {
     "district": "Beyoğlu",
@@ -1257,7 +1994,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "normcoffee": {
     "district": "Beyoğlu",
@@ -1266,7 +2008,12 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   },
   "rawsters": {
     "district": "Sarıyer",
@@ -1275,6 +2022,11 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": []
+    "evidence": [],
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   }
 }

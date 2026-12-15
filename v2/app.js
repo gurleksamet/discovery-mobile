@@ -1,6 +1,9 @@
 const $=id=>document.getElementById(id);
 const base=new URL('../catalog/',location.href);
-let manifest,remaining=[],pool=[],busy=false;
+let manifest,remaining=[],pool=[],busy=false,current;
+const dbp=new Promise((resolve,reject)=>{const q=indexedDB.open('discovery-v2',1);q.onupgradeneeded=()=>{q.result.createObjectStore('seen');q.result.createObjectStore('saved')};q.onsuccess=()=>resolve(q.result);q.onerror=()=>reject(q.error)});
+async function store(name,mode,fn){const db=await dbp;return new Promise((resolve,reject)=>{const tx=db.transaction(name,mode);const req=fn(tx.objectStore(name));tx.oncomplete=()=>resolve(req.result);tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error)})}
+let seen=new Set();
 async function json(url){const r=await fetch(url);if(!r.ok)throw Error('HTTP '+r.status);return r.json()}
 async function shard(s){
  const r=await fetch(new URL(s.path,base));if(!r.ok)throw Error('Shard unavailable');
@@ -15,9 +18,9 @@ function take(a){const i=Math.floor(Math.random()*a.length);const x=a[i];a[i]=a[
 async function next(){
  if(busy)return;busy=true;$('next').disabled=true;
  try{
- if(!pool.length&&remaining.length){const s=take(remaining);try{pool=await shard(s)}catch(e){remaining.push(s);throw e}}
+ while(!pool.length&&remaining.length){const s=take(remaining);try{pool=(await shard(s)).filter(x=>!seen.has(x[1].toLowerCase()))}catch(e){remaining.push(s);throw e}}
  if(!pool.length){$('status').textContent='Bu oturumdaki katalog tamamlandı.';return}
- const [name,handle]=take(pool);
+ const [name,handle]=take(pool);current=[name,handle];seen.add(handle.toLowerCase());store('seen','readwrite',s=>s.put(true,handle.toLowerCase())).catch(()=>{});
  $('name').textContent=name;$('handle').textContent='@'+handle;
  $('profile').href='https://www.instagram.com/'+encodeURIComponent(handle)+'/';
  $('card').hidden=false;
@@ -25,9 +28,12 @@ async function next(){
  finally{busy=false;$('next').disabled=false}
 }
 async function init(){
- try{manifest=await json(new URL('manifest.json',base));remaining=[...manifest.shards];$('status').textContent=manifest.total+' katalog kaydı';$('next').disabled=false}
+ try{seen=new Set(await store('seen','readonly',s=>s.getAllKeys()).catch(()=>[]));manifest=await json(new URL('manifest.json',base));remaining=[...manifest.shards];$('status').textContent=manifest.total+' katalog kaydı';$('next').disabled=false}
  catch(e){$('status').textContent='Katalog henüz hazır değil.'}
 }
 $('next').onclick=next;
 init();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});
+
+$('save').onclick=async()=>{if(!current)return;try{await store('saved','readwrite',s=>s.put(current,current[1].toLowerCase()));$('status').textContent='Kaydedildi'}catch{$('status').textContent='Kayıt başarısız'}};
+$('saved').onclick=async()=>{const list=$('list');list.replaceChildren();try{for(const [name,h] of await store('saved','readonly',s=>s.getAll())){const a=document.createElement('a');a.textContent=name;a.href='https://www.instagram.com/'+encodeURIComponent(h)+'/';a.target='_blank';a.rel='noopener noreferrer';list.append(a)}}catch{list.textContent='Kayıtlar okunamadı'}};

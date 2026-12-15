@@ -7,7 +7,6 @@ def merge(existing,approved,candidates):
   h=item['handle'].lower()
   if not re.fullmatch(r'[a-z0-9_.]{1,30}',h): continue
   if (h,item['source']) not in evidence: continue
-  if not item.get('categories'): continue
   result.setdefault(h,[item.get('name') or h,h])
  return list(result.values())
 if __name__=='__main__':

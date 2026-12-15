@@ -14,6 +14,14 @@ def classify(record):
 def run():
  p=Path('engine/catalog-audit.json')
  records=json.loads(p.read_text())
+ live=Path('engine/live-profiles.json')
+ catalog=json.loads((live if live.exists() else Path('profiles.json')).read_text())
+ known={row['handle'].lower() for row in records}
+ for name,handle in catalog:
+  if handle.lower() not in known:
+   records.append({'name':name,'handle':handle,'status':'pending','district':None,'categories':[],'bio':None,'hashtags':[],'evidence':[],'link_verified':False})
+   known.add(handle.lower())
+ Path('engine/audit-queue.json').write_text(json.dumps(records,ensure_ascii=False,indent=2))
  result={}
  for row in records:
   if row.get('status')!='verified' or not row.get('evidence'): continue

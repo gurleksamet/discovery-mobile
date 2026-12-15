@@ -1,7 +1,7 @@
 """Rate-limited public Bing RSS search. Results are candidate mentions, not verified profiles."""
 import json,pathlib,sqlite3,urllib.request,urllib.parse,xml.etree.ElementTree as ET,re,time,html
 ROOT=pathlib.Path(__file__).resolve().parent
-PROFILE=re.compile(r'(?:https?://)?(?:www\\.)?instagram\\.com/([A-Za-z0-9_.]{1,30})/?',re.I)
+PROFILE=re.compile(r'(?:https?://)?(?:www\.)?instagram\.com/([A-Za-z0-9_.]{1,30})/?',re.I)
 AT_HANDLE=re.compile(r'@([A-Za-z0-9_.]{1,30})')
 BLOCK={'p','reel','reels','stories','explore','accounts','direct','about','legal','developer','tv'}
 def extract(item):

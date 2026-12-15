@@ -1,6 +1,8 @@
 name: Discovery research
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '12 * * * *'
 permissions:
   contents: write
 concurrency:
@@ -12,15 +14,18 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v5
         with:
           node-version: '22'
       - name: Validate research planner
         run: node --test research/query-planner.test.mjs
       - name: Research
+        id: research
         run: node research/run.mjs
       - name: Save catalog
-        if: always()
+        if: ${{ !cancelled() && steps.research.outcome != 'skipped' && steps.research.outcome != '' }}
         run: |
           git config user.name "discovery-bot"
           git config user.email "discovery-bot@users.noreply.github.com"

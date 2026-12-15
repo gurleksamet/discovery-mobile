@@ -14,11 +14,13 @@ CATEGORIES={
 'Etkinlik':r'festival|etkinlik|event|bilet|sahne|community'}
 def norm(s):
  return ''.join(c for c in unicodedata.normalize('NFKD',s.lower().replace('ı','i')) if not unicodedata.combining(c))
+EXCLUDED_HANDLES={'yasinkartoglu'}  # Personal account discovered via a municipal page; catalog is for organizations.
 def approve(candidates,registry=()):
  known={x['handle'].lower() for x in registry}
  approved=[]
  for h,url,district,source_category in candidates:
   h=h.lower()
+  if h in EXCLUDED_HANDLES: continue
   if h in known or not re.fullmatch(r'[a-z0-9_.]{1,30}',h): continue
   # Lightweight relevance only: source context or public handle wording.
   text=norm(h+' '+source_category)

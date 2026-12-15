@@ -1,0 +1,1249 @@
+{
+  "iksv_istanbul": {
+    "district": null,
+    "categories": [
+      "Etkinlik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "saloniksv": {
+    "district": null,
+    "categories": [
+      "Müzik",
+      "Etkinlik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "istanbulfilmfestivali_": {
+    "district": null,
+    "categories": [
+      "Sanat",
+      "Etkinlik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "istanbulcazfestivali": {
+    "district": null,
+    "categories": [
+      "Müzik",
+      "Etkinlik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "istanbulmuzikfestivali": {
+    "district": null,
+    "categories": [
+      "Müzik",
+      "Etkinlik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "istanbultiyatrofestivali": {
+    "district": null,
+    "categories": [
+      "Sanat",
+      "Etkinlik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "istanbulbienali": {
+    "district": null,
+    "categories": [
+      "Sanat",
+      "Etkinlik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "filmekimi": {
+    "district": null,
+    "categories": [
+      "Sanat",
+      "Etkinlik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "kopru_bridge": {
+    "district": null,
+    "categories": [
+      "Etkinlik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "kultur_istanbul": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "istkitapcisi": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "ibbtaksimsanat": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "harbiyeacikhava": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "ibbfestivalpark": {
+    "district": null,
+    "categories": [
+      "Etkinlik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "ibbsporistanbul": {
+    "district": null,
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "salt_online": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "sinemateksinemaevi": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "zezuworkshop": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "tirnakland": {
+    "district": null,
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "mozaikstudioistanbul": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "zenhobisanat": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "tirnaksanatibesiktas": {
+    "district": "Beşiktaş",
+    "categories": [
+      "Güzellik",
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "nailuxece": {
+    "district": null,
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "su.beauty.nail": {
+    "district": null,
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "nailnissbar": {
+    "district": null,
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "deryabeautyyy": {
+    "district": null,
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "cerenail.studio": {
+    "district": null,
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "senailstudio_": {
+    "district": null,
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "istanbul.sanatatolyesi": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "todayrunclub": {
+    "district": null,
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "kadir.way": {
+    "district": null,
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "runmorclub": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "ottorunclub": {
+    "district": null,
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "creafitsportscenter": {
+    "district": null,
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "buntrainingclub": {
+    "district": null,
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "istanbulmodern": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "source_matched",
+    "link_verified": false,
+    "evidence": [
+      "https://research.isikun.edu.tr//bitstreams/5ed02f6a-947c-406c-89bb-0461cf8b0ea1/download#page=108"
+    ]
+  },
+  "sakipsabancimuzesi": {
+    "district": "Sarıyer",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "source_matched",
+    "link_verified": false,
+    "evidence": [
+      "https://research.isikun.edu.tr//bitstreams/5ed02f6a-947c-406c-89bb-0461cf8b0ea1/download#page=108"
+    ]
+  },
+  "arteristanbul": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "source_matched",
+    "link_verified": false,
+    "evidence": [
+      "https://research.isikun.edu.tr//bitstreams/5ed02f6a-947c-406c-89bb-0461cf8b0ea1/download#page=108"
+    ]
+  },
+  "peramuzesi": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "source_matched",
+    "link_verified": false,
+    "evidence": [
+      "https://research.isikun.edu.tr//bitstreams/5ed02f6a-947c-406c-89bb-0461cf8b0ea1/download#page=108"
+    ]
+  },
+  "yerebatansarnici": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "miniaturkmuzesi": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "serefiyesarnici": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "panorama1453": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "dijitaldeneyimmuzesi": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "topkapiturkdunyasi": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "avrasyagexpocenter": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "artia_atelier": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "kokluseramik": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "carkvekil": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "ressam.anne": {
+    "district": null,
+    "categories": [
+      "Sanat",
+      "Eğitim"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "kitkaatelier": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "dag.org.tr": {
+    "district": null,
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgidanskulubu": {
+    "district": null,
+    "categories": [
+      "Dans"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgiespor": {
+    "district": null,
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgiunifitness": {
+    "district": null,
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgi.tiyatro": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgiyelken": {
+    "district": null,
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "usbipsk": {
+    "district": "Üsküdar",
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "dansadres": {
+    "district": null,
+    "categories": [
+      "Dans"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "iusanatkulubu": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "ikudanskulubu": {
+    "district": null,
+    "categories": [
+      "Dans"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "kentsailing": {
+    "district": null,
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "kentargekulubu": {
+    "district": null,
+    "categories": [
+      "Eğitim"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "kent.diplomasi": {
+    "district": null,
+    "categories": [
+      "Eğitim"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bigezet": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgimeditationclub": {
+    "district": null,
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgi_worldwide": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "wardersofbilgi": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "ateliersociall": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgili.patiler": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgisosyalsorumluluk": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgibilum": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgiconnect": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "sabanciuniclubs": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgisosyoloji": {
+    "district": null,
+    "categories": [
+      "Eğitim"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "itfgastronomi": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgiedebiyat": {
+    "district": null,
+    "categories": [
+      "Eğitim"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "flyersofbilgiofficial": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgirobotics": {
+    "district": null,
+    "categories": [
+      "Eğitim"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "medco.bilgi": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgibusiness": {
+    "district": null,
+    "categories": [
+      "Eğitim"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgienergyclub": {
+    "district": null,
+    "categories": [
+      "Eğitim"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgiuni.ai": {
+    "district": null,
+    "categories": [
+      "Eğitim"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgiligirisimciler": {
+    "district": null,
+    "categories": [
+      "Eğitim"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgiunibjk": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bilgi.unigfb": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "uaunibilgi": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "metaacademypilates": {
+    "district": null,
+    "categories": [
+      "Spor",
+      "Eğitim"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "metarun.club": {
+    "district": null,
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "ptstudioea": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "flowpilatesacademy": {
+    "district": null,
+    "categories": [
+      "Spor",
+      "Eğitim"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "sancenail": {
+    "district": null,
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "nailyuba": {
+    "district": "Ataşehir",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "etilersanatmerkezi": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "danceorder": {
+    "district": null,
+    "categories": [
+      "Dans"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "artem.sanat.akademisi": {
+    "district": null,
+    "categories": [
+      "Sanat",
+      "Eğitim"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "pilatesocialclubtr": {
+    "district": null,
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "pendiktirnak_kirpik": {
+    "district": "Pendik",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "besiktasstudyo": {
+    "district": "Beşiktaş",
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "beyazreformer": {
+    "district": null,
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "studio.marve": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "mavidansbaleokulu": {
+    "district": null,
+    "categories": [
+      "Dans",
+      "Eğitim"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "atolyekerpic": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "ciftliktekiatolye": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "eceminatolyesi_seramikkoyu": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "pigment.atelier": {
+    "district": null,
+    "categories": [
+      "Sanat"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "atmo_studi": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "studio.pomodoro": {
+    "district": null,
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "sadecetenis": {
+    "district": null,
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "iksd.binicilik.kulubu": {
+    "district": null,
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "petracoffee": {
+    "district": null,
+    "categories": [
+      "Kahve"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "montagcoffee": {
+    "district": null,
+    "categories": [
+      "Kahve"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "coffeedepartment": {
+    "district": null,
+    "categories": [
+      "Kahve"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "beylikduzulotuspilatesstudio": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "gunespilatesstudio": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "feminhouse": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "pameliapilates": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "atagympilates": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "movastudiopilates": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "fitbalance.tr": {
+    "district": null,
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "simplepilates.studyo": {
+    "district": null,
+    "categories": [
+      "Spor"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "sdrdance": {
+    "district": "Esenyurt",
+    "categories": [
+      "Dans"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bam.danceacademy": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Dans",
+      "Eğitim"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "ewet_dans_kursu_beylikduzu": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Dans",
+      "Eğitim"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "mydreamdancetr": {
+    "district": "Şişli",
+    "categories": [
+      "Dans"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "danspoint": {
+    "district": "Bakırköy",
+    "categories": [
+      "Dans"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "mimarobamuzikakademi": {
+    "district": "Büyükçekmece",
+    "categories": [
+      "Müzik",
+      "Eğitim"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "sandoria.avcilar": {
+    "district": "Avcılar",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "kahvederyasibeylikdzu": {
+    "district": "Esenyurt",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "danibutikpasta": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Kahve",
+      "Moda"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "modaipekce": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Moda"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "moda_mixx": {
+    "district": "Avcılar",
+    "categories": [
+      "Moda"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "bymehmetmodaevii": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Moda"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "nesss_butik": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Moda"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "tepecikbaranmagazalari": {
+    "district": "Esenyurt",
+    "categories": [
+      "Moda"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "noirpitcoffeeco": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "davidpeoplecoffeebalat": {
+    "district": "Fatih",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "faw.coffee": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "kronotrop": {
+    "district": "Beyoğlu",
+    "categories": [],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "coffeesapiens": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "normcoffee": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  },
+  "rawsters": {
+    "district": "Sarıyer",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "pending",
+    "link_verified": false,
+    "evidence": []
+  }
+}

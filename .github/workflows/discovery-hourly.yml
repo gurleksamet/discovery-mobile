@@ -1,4 +1,5 @@
 name: Discovery hourly research
+# Research engine tuning trigger: district/category-balanced 50-query batches.
 on:
   push:
     branches: [main]

@@ -2894,5 +2894,774 @@
       "scope": "district_candidate",
       "category_assigned": true
     }
+  },
+  "ficcin": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/1665037883"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "casius_antioch_kitchen": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/3878343272"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "lebiderya_ist": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/5894690486"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "setasilvergold": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Moda"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/6185772362"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "asmalimescitdurumcusu": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/9950496918"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "yigitsofram": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/10156169117"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "poltory_com": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/10265731980"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "cafedagiovanni": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/10677618377"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "octoistanbul": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/11025255305"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "marlon_hotel_istanbul": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/12209532701"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "pandankarakoy": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/12512834770"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "bendenkarakoy": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/12512834781"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "postaneistanbul": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/13050297710"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "muuscoffee": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/13183324502"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "pasha.artgallery": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/13785315001"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "arslanmangalkomuru": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/13914082464"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "tekniktesisatcim": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/13935725495"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "adilemansion": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/14106428479"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "tonalmuzik": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Müzik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/14195719801"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "agaocakbasibeyoglu": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/14211760201"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "yabangee": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Sanat",
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/14314175901"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "brivagalata": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Moda"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/14470267012"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "swedeninistanbul": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Spor"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/way/42934728"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "dilnihatozyeginlisesi": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Eğitim"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/way/569562268"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "balikcisabahattin": {
+    "district": "Fatih",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/4159236194"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "massa__bistro": {
+    "district": "Fatih",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/4990485221"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "fasulilokantasi": {
+    "district": "Fatih",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/5111215770"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "olden1772": {
+    "district": "Fatih",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/12301074673"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "art_cafebistro": {
+    "district": "Fatih",
+    "categories": [
+      "Sanat",
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/12319472060"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "caffeneroturkiye": {
+    "district": "Fatih",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/12325453048"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "artlocalist": {
+    "district": "Fatih",
+    "categories": [
+      "Sanat",
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/13208436902"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "cafesabor.tr": {
+    "district": "Fatih",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/14162726879"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "lastottomancafee": {
+    "district": "Fatih",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/14272608801"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "prenses_textile": {
+    "district": "Fatih",
+    "categories": [
+      "Moda"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/14455331629"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "hagiasofiamansionsistanbul": {
+    "district": "Fatih",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/way/330501049"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "istanbulisitmasistemleri": {
+    "district": "Gaziosmanpaşa",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/12444946612"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "zeytndali": {
+    "district": "Silivri",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/11112235505"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "esthetichairturkey": {
+    "district": "Zeytinburnu",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/13339001001"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "izzetacarrenault": {
+    "district": "Arnavutköy",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/13060929802"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "haznedarcigercisi": {
+    "district": "Bahçelievler",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/13276503802"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "bitasevyemekleri": {
+    "district": "Bahçelievler",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/13276506301"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "samsa_land": {
+    "district": "Bahçelievler",
+    "categories": [
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/13569577801"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "emredijitalbaski": {
+    "district": "Bahçelievler",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/14266986131"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "serdencagkebabi": {
+    "district": "Bahçelievler",
+    "categories": [
+      "Sanat",
+      "Kahve"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/node/14287688443"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "halilbekmezcial": {
+    "district": "Bahçelievler",
+    "categories": [
+      "Eğitim"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.openstreetmap.org/way/737852223"
+    ],
+    "checked_at": "2026-12-15",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   }
 }

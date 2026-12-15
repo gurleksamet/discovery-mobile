@@ -866,7 +866,8 @@
       "format_valid": true,
       "scope": "outside",
       "category_assigned": true
-    }
+    },
+    "exclusion_reason": "outside_europe"
   },
   "dansadres": {
     "district": null,
@@ -1091,7 +1092,8 @@
       "format_valid": true,
       "scope": "outside",
       "category_assigned": true
-    }
+    },
+    "exclusion_reason": "outside_europe"
   },
   "bilgisosyoloji": {
     "district": null,
@@ -1361,7 +1363,8 @@
       "format_valid": true,
       "scope": "outside",
       "category_assigned": true
-    }
+    },
+    "exclusion_reason": "outside_europe"
   },
   "etilersanatmerkezi": {
     "district": null,
@@ -1432,7 +1435,8 @@
       "format_valid": true,
       "scope": "outside",
       "category_assigned": true
-    }
+    },
+    "exclusion_reason": "outside_europe"
   },
   "besiktasstudyo": {
     "district": "Beşiktaş",
@@ -2150,14 +2154,15 @@
     "categories": [
       "Sanat"
     ],
-    "status": "pending",
+    "status": "removed",
     "link_verified": false,
     "evidence": [],
     "light_review": {
       "format_valid": true,
       "scope": "outside_europe",
       "category_assigned": true
-    }
+    },
+    "exclusion_reason": "outside_europe"
   },
   "ebruergunguzellikmerkezi": {
     "district": "Esenyurt",
@@ -2178,42 +2183,45 @@
     "categories": [
       "Müzik"
     ],
-    "status": "pending",
+    "status": "removed",
     "link_verified": false,
     "evidence": [],
     "light_review": {
       "format_valid": true,
       "scope": "outside_europe",
       "category_assigned": true
-    }
+    },
+    "exclusion_reason": "outside_europe"
   },
   "akortakademi": {
     "district": "Kadıköy",
     "categories": [
       "Müzik"
     ],
-    "status": "pending",
+    "status": "removed",
     "link_verified": false,
     "evidence": [],
     "light_review": {
       "format_valid": true,
       "scope": "outside_europe",
       "category_assigned": true
-    }
+    },
+    "exclusion_reason": "outside_europe"
   },
   "museo_moda": {
     "district": "Kadıköy",
     "categories": [
       "Sanat"
     ],
-    "status": "pending",
+    "status": "removed",
     "link_verified": false,
     "evidence": [],
     "light_review": {
       "format_valid": true,
       "scope": "outside_europe",
       "category_assigned": true
-    }
+    },
+    "exclusion_reason": "outside_europe"
   },
   "yeldaislekel": {
     "district": "Bakırköy",

@@ -2,7 +2,7 @@ name: Discovery hourly research
 on:
   workflow_dispatch:
   schedule:
-    - cron: '55 * * * *'
+    - cron: '50 * * * *'
 permissions:
   contents: write
 concurrency:
@@ -31,6 +31,7 @@ jobs:
           if git cat-file -e origin/main:research/state.sqlite 2>/dev/null; then
             git show origin/main:research/state.sqlite > engine/state.sqlite
           fi
+      - run: python engine/profile_health.py
       - run: python engine/build.py
       - run: python -m unittest discover -s engine -p 'test_*.py'
       - run: python engine/discover.py
@@ -47,6 +48,8 @@ jobs:
           p=pathlib.Path('/tmp/discovery-live/profiles.json')
           existing=json.loads(p.read_text())
           approved=json.loads(pathlib.Path('engine/proposed.json').read_text())
+          retired=set(json.loads(pathlib.Path('engine/retired-handles.json').read_text())) if pathlib.Path('engine/retired-handles.json').exists() else set()
+          existing=[row for row in existing if row[1].lower() not in retired]
           baseline=json.loads(pathlib.Path('profiles.json').read_text())
           old={x[1].lower() for x in baseline}
           seen={x[1].lower() for x in existing}

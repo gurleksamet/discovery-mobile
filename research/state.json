@@ -3,109 +3,31 @@
   "completedQueries": 0,
   "lastSuccessfulRun": "2026-12-15T17:36:34.695Z",
   "totalAdded": 70,
-  "osmCursor": 4,
+  "osmCursor": 14,
   "lastRun": {
-    "added": 45,
-    "completed": 10,
-    "attempted": 20,
+    "added": 0,
+    "completed": 0,
+    "attempted": 3,
+    "stopReason": "source_cooldown",
     "target": 50,
     "targetMet": false,
     "errors": [
       {
         "district": "Büyükçekmece",
-        "error": "Error: https://overpass-api.de/api/interpreter: Error: HTTP 502 # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
       },
       {
         "district": "Çatalca",
-        "error": "Error: https://overpass-api.de/api/interpreter: Error: HTTP 502 # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
       },
       {
         "district": "Esenyurt",
-        "error": "Error: https://overpass-api.de/api/interpreter: Error: HTTP 502 # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-      },
-      {
-        "district": "Eyüpsultan",
-        "error": "Error: https://overpass-api.de/api/interpreter: Error: HTTP 502 # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-      },
-      {
-        "district": "Güngören",
-        "error": "Error: https://overpass-api.de/api/interpreter: Error: HTTP 502 # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-      },
-      {
-        "district": "Küçükçekmece",
-        "error": "Error: https://overpass-api.de/api/interpreter: Error: HTTP 502 # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-      },
-      {
-        "district": "Sarıyer",
-        "error": "Error: https://overpass-api.de/api/interpreter: Error: HTTP 502 # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-      },
-      {
-        "district": "Şişli",
-        "error": "Error: https://overpass-api.de/api/interpreter: Error: HTTP 502 # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-      },
-      {
-        "district": "Avcılar",
-        "error": "Error: https://overpass-api.de/api/interpreter: Error: HTTP 502 # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
-      },
-      {
-        "district": "Bağcılar",
-        "error": "Error: https://overpass-api.de/api/interpreter: Error: HTTP 502 # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \"<?xml vers\"... is not valid JSON"
       }
     ],
-    "districtResults": [
-      {
-        "district": "Beyoğlu",
-        "found": 37,
-        "added": 24
-      },
-      {
-        "district": "Esenler",
-        "found": 0,
-        "added": 0
-      },
-      {
-        "district": "Fatih",
-        "found": 27,
-        "added": 11
-      },
-      {
-        "district": "Gaziosmanpaşa",
-        "found": 1,
-        "added": 1
-      },
-      {
-        "district": "Kağıthane",
-        "found": 0,
-        "added": 0
-      },
-      {
-        "district": "Silivri",
-        "found": 3,
-        "added": 1
-      },
-      {
-        "district": "Sultangazi",
-        "found": 0,
-        "added": 0
-      },
-      {
-        "district": "Zeytinburnu",
-        "found": 4,
-        "added": 1
-      },
-      {
-        "district": "Arnavutköy",
-        "found": 10,
-        "added": 1
-      },
-      {
-        "district": "Bahçelievler",
-        "found": 7,
-        "added": 6
-      }
-    ],
-    "at": "2026-12-15T17:36:34.695Z",
-    "outcome": "partial_yield"
+    "districtResults": [],
+    "at": "2026-12-15T18:41:15.318Z",
+    "outcome": "source_failure"
   },
   "retryDistricts": [
     "Büyükçekmece",

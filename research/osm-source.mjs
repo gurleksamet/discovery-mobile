@@ -5,7 +5,7 @@ async function discoverOverpass(district) {
   const query = '[out:json][timeout:25];area["name"="İstanbul"]["boundary"="administrative"]->.city;area(area.city)["name"="'+district+'"]["boundary"="administrative"]->.district;(nwr(area.district)["contact:instagram"];nwr(area.district)["instagram"];);out tags;';
   let data;
   const errors=[];
-  const endpoints=['https://overpass-api.de/api/interpreter','https://overpass.private.coffee/api/interpreter','https://overpass.kumi.systems/api/interpreter'];
+  const endpoints=['https://overpass-api.de/api/interpreter','https://overpass.private.coffee/api/interpreter'];
   if(preferred) endpoints.sort((a,b)=>Number(b===preferred)-Number(a===preferred));
   for(const endpoint of endpoints){
     if((cooldown.get(endpoint)||0)>Date.now()){errors.push(endpoint+': temporary cooldown');continue;}
@@ -58,7 +58,7 @@ export async function discoverDistrict(district){
   const results=await Promise.allSettled([discoverOverpass(district),discoverWikidata(district)]);
   const rows=results.flatMap(r=>r.status==='fulfilled'?r.value:[]);
   const failures=results.flatMap((r,i)=>r.status==='rejected'?[['overpass','wikidata'][i]+': '+String(r.reason)]:[]);
-  if(failures.length && !rows.length)throw new Error(failures.join('; '));
+  if(results.every(r=>r.status==='rejected'))throw new Error(failures.join('; '));
   if(failures.length)console.warn(district,failures.join('; '));
   Object.defineProperty(rows,'sourceFailures',{value:failures,enumerable:false});
   return rows;

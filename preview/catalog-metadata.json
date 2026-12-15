@@ -2,21 +2,29 @@
   "iksv_istanbul": {
     "district": null,
     "categories": [
+      "Sanat",
       "Etkinlik"
     ],
-    "status": "pending",
+    "status": "official_handle_confirmed",
     "link_verified": false,
-    "evidence": []
+    "evidence": [
+      "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin"
+    ],
+    "checked_at": "2026-12-15"
   },
   "saloniksv": {
-    "district": null,
+    "district": "Beyoğlu",
     "categories": [
       "Müzik",
       "Etkinlik"
     ],
-    "status": "pending",
+    "status": "official_handle_confirmed",
     "link_verified": false,
-    "evidence": []
+    "evidence": [
+      "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin",
+      "https://bizimcaz.com/venue/SalonIksv"
+    ],
+    "checked_at": "2026-12-15"
   },
   "istanbulfilmfestivali_": {
     "district": null,
@@ -24,9 +32,12 @@
       "Sanat",
       "Etkinlik"
     ],
-    "status": "pending",
+    "status": "official_handle_confirmed",
     "link_verified": false,
-    "evidence": []
+    "evidence": [
+      "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin"
+    ],
+    "checked_at": "2026-12-15"
   },
   "istanbulcazfestivali": {
     "district": null,
@@ -34,9 +45,12 @@
       "Müzik",
       "Etkinlik"
     ],
-    "status": "pending",
+    "status": "official_handle_confirmed",
     "link_verified": false,
-    "evidence": []
+    "evidence": [
+      "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin"
+    ],
+    "checked_at": "2026-12-15"
   },
   "istanbulmuzikfestivali": {
     "district": null,
@@ -44,9 +58,12 @@
       "Müzik",
       "Etkinlik"
     ],
-    "status": "pending",
+    "status": "official_handle_confirmed",
     "link_verified": false,
-    "evidence": []
+    "evidence": [
+      "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin"
+    ],
+    "checked_at": "2026-12-15"
   },
   "istanbultiyatrofestivali": {
     "district": null,
@@ -54,9 +71,12 @@
       "Sanat",
       "Etkinlik"
     ],
-    "status": "pending",
+    "status": "official_handle_confirmed",
     "link_verified": false,
-    "evidence": []
+    "evidence": [
+      "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin"
+    ],
+    "checked_at": "2026-12-15"
   },
   "istanbulbienali": {
     "district": null,
@@ -64,9 +84,12 @@
       "Sanat",
       "Etkinlik"
     ],
-    "status": "pending",
+    "status": "official_handle_confirmed",
     "link_verified": false,
-    "evidence": []
+    "evidence": [
+      "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin"
+    ],
+    "checked_at": "2026-12-15"
   },
   "filmekimi": {
     "district": null,
@@ -74,18 +97,26 @@
       "Sanat",
       "Etkinlik"
     ],
-    "status": "pending",
+    "status": "official_handle_confirmed",
     "link_verified": false,
-    "evidence": []
+    "evidence": [
+      "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin"
+    ],
+    "checked_at": "2026-12-15"
   },
   "kopru_bridge": {
     "district": null,
     "categories": [
-      "Etkinlik"
+      "Sanat",
+      "Etkinlik",
+      "Eğitim"
     ],
-    "status": "pending",
+    "status": "official_handle_confirmed",
     "link_verified": false,
-    "evidence": []
+    "evidence": [
+      "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin"
+    ],
+    "checked_at": "2026-12-15"
   },
   "kultur_istanbul": {
     "district": null,
@@ -319,10 +350,10 @@
     "categories": [
       "Sanat"
     ],
-    "status": "source_matched",
+    "status": "location_confirmed",
     "link_verified": false,
     "evidence": [
-      "https://research.isikun.edu.tr//bitstreams/5ed02f6a-947c-406c-89bb-0461cf8b0ea1/download#page=108"
+      "https://www.istanbulmodern.org/iletisim"
     ]
   },
   "sakipsabancimuzesi": {
@@ -330,10 +361,10 @@
     "categories": [
       "Sanat"
     ],
-    "status": "source_matched",
+    "status": "location_confirmed",
     "link_verified": false,
     "evidence": [
-      "https://research.isikun.edu.tr//bitstreams/5ed02f6a-947c-406c-89bb-0461cf8b0ea1/download#page=108"
+      "https://sakipsabancimuzesi.org/about-ssm/contact"
     ]
   },
   "arteristanbul": {

@@ -1,10 +1,9 @@
 import unittest
-from research_plan import CATEGORIES,INTENTS
-class ResearchPlanTest(unittest.TestCase):
-    def test_all_required_categories(self):
-        self.assertEqual(set(CATEGORIES),{'Güzellik','Spor','Sanat','Müzik','Dans','Kahve','Eğitim','Moda','Etkinlik'})
-    def test_subcategory_depth(self):
-        self.assertGreaterEqual(len(CATEGORIES['Güzellik']),7)
-        self.assertIn('reformer pilates',CATEGORIES['Spor'])
-        self.assertIn('seramik atölyesi',CATEGORIES['Sanat'])
-        self.assertGreaterEqual(len(INTENTS),4)
+from research_plan import DISTRICTS,CATEGORIES,TEMPLATES,build_queries
+class ResearchPlanTests(unittest.TestCase):
+ def test_all_25_districts(self): self.assertEqual((len(DISTRICTS),len(set(DISTRICTS))),(25,25))
+ def test_query_depth(self): self.assertGreater(len(build_queries()),1000)
+ def test_district_and_service_present(self):
+  for row in build_queries()[:100]:
+   self.assertIn(row['district'],row['query']);self.assertIn(row['service'],row['query'])
+ def test_templates(self): self.assertTrue(all('{district}' in t and '{service}' in t for t in TEMPLATES))

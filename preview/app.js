@@ -32,7 +32,7 @@ async function next(){
  if(busy)return;busy=true;$('next').disabled=true;$('search').disabled=true;
  try{
  while(!pool.length&&remaining.length){const s=take(remaining);try{pool=(await shard(s)).filter(x=>!seen.has(x[1].toLowerCase())&&matches(x))}catch(e){remaining.push(s);throw e}}
- if(!pool.length){$('card').hidden=true;$('status').textContent='Bu filtrelerde görülmemiş kaynak kalmadı. Filtreleri değiştirerek devam edebilirsin.';return}
+ if(!pool.length){current=null;$('card').hidden=true;$('status').textContent='Bu filtrelerde görülmemiş kaynak kalmadı. Filtreleri değiştirerek devam edebilirsin.';return}
  const [name,handle]=take(pool);current=[name,handle];seen.add(handle.toLowerCase());store('seen','readwrite',s=>s.put(true,handle.toLowerCase())).catch(()=>{});
  $('name').textContent=name;$('handle').textContent='@'+handle;
  $('profile').href='https://www.instagram.com/'+encodeURIComponent(handle)+'/';
@@ -65,4 +65,4 @@ $('all').onclick=()=>{if(busy)return;selected.clear();district='';$('all').textC
 $('fresh').onclick=()=>{reset();next()};
 $('home').onclick=reset;
 $('districts').onclick=()=>{if(busy)return;const list=$('list');list.replaceChildren();const note=document.createElement('p');note.textContent='İlçe filtresi şu anda yalnızca kaynak adındaki açık ilçe bilgisine dayanır.';list.append(note);for(const d of ['',...districts]){const b=document.createElement('button');b.textContent=d||'Tüm İstanbul';b.onclick=()=>{district=d;$('all').textContent=d||'Tüm İstanbul';reset()};list.append(b)}};
-$('settings').onclick=()=>{$('list').textContent='Keşif geçmişi ve favoriler bu cihazda saklanır.'};
+$('settings').onclick=()=>{if(busy)return;const list=$('list');list.replaceChildren();const p=document.createElement('p');p.textContent='Bu cihazda '+seen.size+' kaynak keşfedildi. Favoriler ayrı saklanır.';const b=document.createElement('button');b.textContent='Keşif geçmişini sıfırla';b.onclick=async()=>{if(!confirm('Keşif geçmişi silinsin mi? Favoriler korunacak.'))return;try{await store('seen','readwrite',s=>s.clear());seen.clear();reset()}catch{$('status').textContent='Geçmiş sıfırlanamadı'}};list.append(p,b)};

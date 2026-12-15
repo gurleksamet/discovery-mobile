@@ -31,6 +31,7 @@ jobs:
       - run: python engine/discover.py
       - run: python engine/coverage.py
       - run: python engine/official.py
+          python engine/enrich.py
       - run: python engine/health.py catalog
       - name: Publish verified additions
         run: |

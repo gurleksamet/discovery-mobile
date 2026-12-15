@@ -1,7 +1,7 @@
 """Conservative discovery from explicitly configured public organization sites."""
 import json, pathlib, re, time, urllib.request, urllib.parse, urllib.robotparser, sqlite3
 from html.parser import HTMLParser
-from frontier import expand
+from frontier import expand, expand_institutions
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 AGENT='DiscoveryCatalog/2.0'
 class Links(HTMLParser):
@@ -78,6 +78,7 @@ def run():
                     print(url,error)
                     db.execute('update jobs set next_run=?,failures=? where url=?',(now+min(86400,300*2**min(fail,8)),fail+1,url))
                 else:
+                    for child in expand_institutions(url,links): db.execute('insert or ignore into frontier values(?,?,?)',(child,'İstanbul geneli','Kurum'))
                     for child in expand(url,links): db.execute('insert or ignore into frontier values(?,?,?)',(child,s['district'],s['category']))
                     for link in links:
                         h=handle(urllib.parse.urljoin(url,link))

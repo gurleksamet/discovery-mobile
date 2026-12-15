@@ -28,7 +28,8 @@ for(const district of order){
    metadata[row.username]={district,categories,status:'public_source_candidate',link_verified:false,evidence:[row.source],checked_at:new Date().toISOString().slice(0,10),light_review:{format_valid:true,scope:'district_candidate',category_assigned:true}};
    added++;
   }
-  districtResults.push({district,found:rows.length,added:added-before});
+  districtResults.push({district,found:rows.length,added:added-before,sourceFailures:rows.sourceFailures||[]});
+  if(rows.sourceFailures?.length)errors.push({district,error:rows.sourceFailures.join('; '),partial:true});
   completed++;
  }catch(e){errors.push({district,error:String(e)});continue;}
 }

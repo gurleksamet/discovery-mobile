@@ -33,6 +33,7 @@ jobs:
           if git cat-file -e origin/main:research/state.sqlite 2>/dev/null; then
             git show origin/main:research/state.sqlite > engine/state.sqlite
           fi
+      - run: python -m compileall -q engine
       - run: python engine/build.py
       - run: python -m unittest discover -s engine -p 'test_*.py'
       - run: python engine/research_plan.py

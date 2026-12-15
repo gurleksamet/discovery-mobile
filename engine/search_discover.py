@@ -2,7 +2,7 @@
 import json, pathlib, sqlite3, urllib.request, urllib.parse, xml.etree.ElementTree as ET
 import re, time, html
 ROOT=pathlib.Path(__file__).resolve().parent
-PROFILE=re.compile(r'(?:https?://)?(?:www\\.)?instagram\\.com/([A-Za-z0-9_.]{1,30})/?',re.I)
+PROFILE=re.compile(r'(?:https?://)?(?:www\.)?instagram\.com/([A-Za-z0-9_.]{1,30})/?',re.I)
 AT_HANDLE=re.compile(r'@([A-Za-z0-9_.]{1,30})')
 BLOCK={'p','reel','reels','stories','explore','accounts','direct','about','legal','developer','tv'}
 
@@ -54,9 +54,9 @@ def run(limit=50):
         db.commit()
         time.sleep(1.1)
     rows=db.execute('select handle,source,district,category from candidates order by handle').fetchall()
-    (ROOT/'search-candidates.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\\n',encoding='utf-8')
+    (ROOT/'search-candidates.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     report={'queries_attempted':len(plan),'queries_succeeded':completed,'empty_feeds':empty,'errors':errors,
       'new_evidence_rows':found,'candidate_rows':len(rows),'sample_candidates':samples,'checked_at':now}
-    (ROOT/'search-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\\n',encoding='utf-8')
+    (ROOT/'search-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print('SEARCH_REPORT',json.dumps({k:v for k,v in report.items() if k!='errors'},ensure_ascii=False))
 if __name__=='__main__': run()

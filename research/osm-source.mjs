@@ -1,6 +1,6 @@
 const cooldown=new Map();
 let preferred=null;
-export async function discoverDistrict(district) {
+async function discoverOverpass(district) {
   if (!/^[\p{L}]+$/u.test(district)) throw new Error('Invalid district');
   const query = '[out:json][timeout:25];area["name"="İstanbul"]["boundary"="administrative"]->.city;area(area.city)["name"="'+district+'"]["boundary"="administrative"]->.district;(nwr(area.district)["contact:instagram"];nwr(area.district)["instagram"];);out tags;';
   let data;
@@ -31,4 +31,34 @@ export async function discoverDistrict(district) {
     if (!match || /^(p|reel|stories|explore|accounts)$/i.test(match[1])) return [];
     return [{name:t.name,username:match[1].toLowerCase(),district,tags:t,source:'https://www.openstreetmap.org/'+e.type+'/'+e.id}];
   });
+}
+
+async function discoverWikidata(district){
+  const literal=JSON.stringify(district);
+  const query=`SELECT DISTINCT ?item ?name ?handle ?kind WHERE {
+    ?district rdfs:label ${literal}@tr; wdt:P131* wd:Q406.
+    ?item wdt:P131+ ?district; wdt:P2003 ?handle; wdt:P31 ?type.
+    ?type wdt:P279* ?root.
+    VALUES ?root { wd:Q43229 wd:Q4830453 }
+    ?item rdfs:label ?name. FILTER(LANG(?name)="tr" || LANG(?name)="en")
+    OPTIONAL { ?type rdfs:label ?kind. FILTER(LANG(?kind)="en") }
+  } LIMIT 250`;
+  const response=await fetch('https://query.wikidata.org/sparql?'+new URLSearchParams({query,format:'json'}),{headers:{Accept:'application/sparql-results+json','User-Agent':'DiscoveryCatalog/1.0 (github.com/gurleksamet/discovery-mobile)'},signal:AbortSignal.timeout(20000)});
+  if(!response.ok)throw new Error('Wikidata HTTP '+response.status);
+  const data=await response.json();
+  if(!Array.isArray(data.results?.bindings))throw new Error('Invalid Wikidata response');
+  return data.results.bindings.flatMap(b=>{
+    const username=b.handle?.value?.toLowerCase();
+    if(!username || !/^[a-z0-9._]{1,30}$/.test(username) || !b.name?.value || !b.item?.value) return [];
+    return [{name:b.name.value,username,district,tags:{office:'organization',kind:b.kind?.value||'',name:b.name.value},source:b.item.value}];
+  });
+}
+export async function discoverDistrict(district){
+  if(!/^[\p{L}]+$/u.test(district))throw new Error('Invalid district');
+  const results=await Promise.allSettled([discoverOverpass(district),discoverWikidata(district)]);
+  const rows=results.flatMap(r=>r.status==='fulfilled'?r.value:[]);
+  const failures=results.flatMap((r,i)=>r.status==='rejected'?[['overpass','wikidata'][i]+': '+String(r.reason)]:[]);
+  if(failures.length && !rows.length)throw new Error(failures.join('; '));
+  if(failures.length)console.warn(district,failures.join('; '));
+  return rows;
 }

@@ -6,8 +6,10 @@ def merge(existing,approved,candidates):
  for item in approved:
   h=str(item.get('handle','')).lower()
   if not re.fullmatch(r'[a-z0-9_.]{1,30}',h): continue
-  if item.get('kind') in ('person','personal','individual'): continue
-  if (h,str(item.get('source',''))) not in evidence: continue
+  if item.get('kind') in ('person','personal','individual'):
+   raise ValueError('Personal accounts are outside the catalog scope')
+  if (h,str(item.get('source',''))) not in evidence:
+   raise ValueError('Candidate has no public source evidence')
   result.setdefault(h,[item.get('name') or h,h])
  return list(result.values())
 if __name__=='__main__':

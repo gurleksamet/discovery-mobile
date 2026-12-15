@@ -28,16 +28,16 @@ async function shard(s){
 }
 function take(a){const i=Math.floor(Math.random()*a.length);const x=a[i];a[i]=a[a.length-1];a.pop();return x}
 async function next(){
- if(busy)return;busy=true;$('next').disabled=true;
+ if(busy)return;busy=true;$('next').disabled=true;$('search').disabled=true;
  try{
  while(!pool.length&&remaining.length){const s=take(remaining);try{pool=(await shard(s)).filter(x=>!seen.has(x[1].toLowerCase())&&matches(x))}catch(e){remaining.push(s);throw e}}
- if(!pool.length){$('status').textContent='Bu oturumdaki katalog tamamlandı.';return}
+ if(!pool.length){$('card').hidden=true;$('status').textContent='Bu filtrelerde görülmemiş kaynak kalmadı. Filtreleri değiştirerek devam edebilirsin.';return}
  const [name,handle]=take(pool);current=[name,handle];seen.add(handle.toLowerCase());store('seen','readwrite',s=>s.put(true,handle.toLowerCase())).catch(()=>{});
  $('name').textContent=name;$('handle').textContent='@'+handle;
  $('profile').href='https://www.instagram.com/'+encodeURIComponent(handle)+'/';
  $('card').hidden=false;
  }catch(e){$('status').textContent='Katalog parçası yüklenemedi. Tekrar deneyin.'}
- finally{busy=false;$('next').disabled=false}
+ finally{busy=false;$('next').disabled=false;$('search').disabled=false}
 }
 async function init(){
  try{await migrate().catch(()=>{});seen=new Set(await store('seen','readonly',s=>s.getAllKeys()).catch(()=>[]));manifest=await json(new URL('manifest.json',base));remaining=[...manifest.shards];$('status').textContent=manifest.total+' katalog kaydı';$('next').disabled=false}
@@ -54,7 +54,7 @@ const groups=[['Güzellik','✧','güzellik tırnak nail manikür pedikür beaut
 const selected=new Set();
 const norm=x=>x.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i');
 function matches(row){const s=norm(row.join(' '));const q=norm($('search').value.trim());return (!q||q.split(/\s+/).every(w=>s.includes(w)))&&(!selected.size||groups.some(([name,icon,words])=>selected.has(name)&&norm(words).split(' ').some(w=>s.includes(w))))}
-function reset(){if(!manifest||busy)return;remaining=[...manifest.shards];pool=[];$('card').hidden=true;$('list').replaceChildren();$('status').textContent='Keşfetmeye hazır';}
+function reset(){if(!manifest||busy)return;current=null;remaining=[...manifest.shards];pool=[];$('card').hidden=true;$('list').replaceChildren();$('status').textContent='Keşfetmeye hazır';}
 for(const [name,icon] of groups){const b=document.createElement('button');const i=document.createElement('span');i.textContent=icon;b.append(i,document.createTextNode(name));b.setAttribute('aria-pressed','false');b.onclick=()=>{if(busy)return;selected.has(name)?selected.delete(name):selected.add(name);b.setAttribute('aria-pressed',String(selected.has(name)));reset()};$('categories').append(b)}
 $('search').oninput=reset;
 $('all').onclick=()=>{if(busy)return;selected.clear();$('search').value='';for(const b of $('categories').children)b.setAttribute('aria-pressed','false');reset()};

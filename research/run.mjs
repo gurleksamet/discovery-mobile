@@ -9,7 +9,8 @@ const rules=[['Güzellik',/hairdresser|beauty|massage|spa|cosmetics|nail|barber/
 const start=state.osmCursor||0;
 let added=0, completed=0, errors=[], districtResults=[];
 const target=50, deadline=Date.now()+10*60*1000;
-const order=[...new Set([...(state.retryDistricts||[]),...config.districts.map((_,i)=>config.districts[(start+i)%config.districts.length])])].filter(d=>config.districts.includes(d));
+const rotated=config.districts.map((_,i)=>config.districts[(start+i)%config.districts.length]);
+const order=[...new Set([...rotated.slice(0,3),...(state.retryDistricts||[]).slice(0,2),...rotated])].filter(d=>config.districts.includes(d));
 let attempted=0;
 for(const district of order){
  if(added>=target || Date.now()>deadline-160000)break;
@@ -31,7 +32,7 @@ for(const district of order){
   completed++;
  }catch(e){errors.push({district,error:String(e)});continue;}
 }
-state.osmCursor=attempted ? (config.districts.indexOf(order[attempted-1])+1)%config.districts.length : start;
+state.osmCursor=attempted ? (start+Math.max(1,order.slice(0,attempted).filter(d=>rotated.slice(0,3).includes(d)).length))%config.districts.length : start;
 state.retryDistricts=[...new Set([...errors.map(e=>e.district),...(state.retryDistricts||[]).filter(d=>!order.slice(0,attempted).includes(d))])];
 state.totalAdded=(state.totalAdded||0)+added;
 state.lastRun={added,completed,attempted,target,targetMet:added>=target,errors,districtResults,at:new Date().toISOString()};

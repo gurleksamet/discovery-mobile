@@ -8,9 +8,13 @@ const seen=new Set(profiles.map(p=>p[1].toLowerCase()));
 const rules=[['Güzellik',/hairdresser|beauty|massage|spa|cosmetics|nail|barber/],['Dans',/dance|ballet/],['Müzik',/music|musical/],['Spor',/fitness|sport|swimming|tennis|gym|yoga/],['Sanat',/art|gallery|museum|theatre|ceramic|craft/],['Kahve',/cafe|coffee|bakery|restaurant/],['Eğitim',/school|college|university|kindergarten|language/],['Moda',/clothes|fashion|shoes|jewelry|tailor/],['Etkinlik',/event|community_centre|conference|cinema/]];
 const start=state.osmCursor||0;
 let added=0, completed=0, errors=[], districtResults=[];
-const batch=6;
-for(let i=0;i<batch;i++){
- const district=config.districts[(start+i)%config.districts.length];
+const target=50, deadline=Date.now()+10*60*1000;
+const order=[...new Set([...(state.retryDistricts||[]),...config.districts.map((_,i)=>config.districts[(start+i)%config.districts.length])])].filter(d=>config.districts.includes(d));
+let attempted=0;
+for(const district of order){
+ if(added>=target || Date.now()>deadline-160000)break;
+ attempted++;
+ await new Promise(resolve=>setTimeout(resolve,1500));
  try{
   const rows=await discoverDistrict(district);
   const before=added;
@@ -27,9 +31,10 @@ for(let i=0;i<batch;i++){
   completed++;
  }catch(e){errors.push({district,error:String(e)});continue;}
 }
-state.osmCursor=(start+batch)%config.districts.length;
+state.osmCursor=attempted ? (config.districts.indexOf(order[attempted-1])+1)%config.districts.length : start;
+state.retryDistricts=errors.map(e=>e.district);
 state.totalAdded=(state.totalAdded||0)+added;
-state.lastRun={added,completed,errors,districtResults,at:new Date().toISOString()};
+state.lastRun={added,completed,attempted,target,targetMet:added>=target,errors,districtResults,at:new Date().toISOString()};
 if(completed)state.lastSuccessfulRun=state.lastRun.at;
 write('../profiles.json',profiles);write('../preview/catalog-metadata.json',metadata);write('./state.json',state);
 console.log(JSON.stringify(state.lastRun));

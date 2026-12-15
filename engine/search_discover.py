@@ -1,16 +1,31 @@
 """Rate-limited public Bing RSS discovery; search mentions are candidates, never verified profiles."""
 import json, pathlib, sqlite3, urllib.request, urllib.parse, xml.etree.ElementTree as ET
-import re, time, html
+import re, time, html, base64
 ROOT=pathlib.Path(__file__).resolve().parent
 PROFILE=re.compile(r'(?:https?://)?(?:www\.)?instagram\.com/([A-Za-z0-9_.]{1,30})/?',re.I)
 AT_HANDLE=re.compile(r'@([A-Za-z0-9_.]{1,30})')
 BLOCK={'p','reel','reels','stories','explore','accounts','direct','about','legal','developer','tv'}
 
+def decode_redirects(text):
+    """Decode Bing base64-wrapped destination URLs before profile extraction."""
+    values=[text]
+    for match in re.findall(r'[?&]u=(a1[A-Za-z0-9_=-]+)',text):
+        token=match[2:]
+        try:
+            raw=base64.urlsafe_b64decode(token+'='*((4-len(token)%4)%4)).decode('utf-8','ignore')
+            if raw.startswith(('http://','https://')): values.append(raw)
+        except Exception:
+            pass
+    return ' '.join(values)
+
 def extract(item):
     title=html.unescape(item.findtext('title') or '')
     link=html.unescape(item.findtext('link') or '')
     snippet=html.unescape(item.findtext('description') or '')
-    decoded=urllib.parse.unquote(link+' '+title+' '+snippet)
+    raw=' '.join((link,title,snippet))
+    decoded=urllib.parse.unquote(decode_redirects(raw))
+    hrefs=re.findall(r'''href=["']([^"']+)["']''',decoded,re.I)
+    decoded+=' '+' '.join(urllib.parse.unquote(decode_redirects(h)) for h in hrefs)
     found={m.group(1).lower() for m in PROFILE.finditer(decoded)}
     if 'instagram' in decoded.lower():
         found.update(m.group(1).lower() for m in AT_HANDLE.finditer(title+' '+snippet))

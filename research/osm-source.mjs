@@ -1,6 +1,6 @@
 export async function discoverDistrict(district) {
   if (!/^[\p{L}]+$/u.test(district)) throw new Error('Invalid district');
-  const query = '[out:json][timeout:25];area["name"="İstanbul"]["boundary"="administrative"]->.city;area(area.city)["name"="'+district+'"]["boundary"="administrative"]->.district;nwr(area.district)[~"^(contact:instagram|instagram)$"~"."];out tags;';
+  const query = '[out:json][timeout:25];area["name"="İstanbul"]["boundary"="administrative"]->.city;area(area.city)["name"="'+district+'"]["boundary"="administrative"]->.district;(nwr(area.district)["contact:instagram"];nwr(area.district)["instagram"];);out tags;';
   let data;
   const errors=[];
   for(const endpoint of ['https://overpass-api.de/api/interpreter','https://overpass.private.coffee/api/interpreter','https://overpass.kumi.systems/api/interpreter']){
@@ -8,7 +8,7 @@ export async function discoverDistrict(district) {
       const response=await fetch(endpoint,{method:'POST',body:new URLSearchParams({data:query}),headers:{'Accept':'application/json','User-Agent':'DiscoveryCatalog/1.0 (github.com/gurleksamet/discovery-mobile)'},signal:AbortSignal.timeout(32000)});
       if(!response.ok) throw new Error('HTTP '+response.status+' '+(await response.text()).slice(0,200));
       const body=await response.text();
-      if(!body.trimStart().startsWith('{')) throw new Error('Non-JSON response: '+body.slice(0,120));
+      if(!body.trimStart().startsWith('{')) throw new Error('Non-JSON response: '+body.replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim().slice(0,350));
       const candidate=JSON.parse(body);
       if(!Array.isArray(candidate.elements)||candidate.remark)throw new Error(candidate.remark||'Invalid response');
       data=candidate;

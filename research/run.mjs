@@ -1,0 +1,33 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import {discoverDistrict} from './osm-source.mjs';
+const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),'utf8'));
+const write=(p,v)=>writeFileSync(new URL(p,import.meta.url),JSON.stringify(v,null,2)+'\n');
+const config=read('./query-config.json'), state=read('./state.json');
+const profiles=read('../profiles.json'), metadata=read('../preview/catalog-metadata.json');
+const seen=new Set(profiles.map(p=>p[1].toLowerCase()));
+const rules=[['Güzellik',/hairdresser|beauty|massage|spa|cosmetics|nail|barber/],['Dans',/dance|ballet/],['Müzik',/music|musical/],['Spor',/fitness|sport|swimming|tennis|gym|yoga/],['Sanat',/art|gallery|museum|theatre|ceramic|craft/],['Kahve',/cafe|coffee|bakery|restaurant/],['Eğitim',/school|college|university|kindergarten|language/],['Moda',/clothes|fashion|shoes|jewelry|tailor/],['Etkinlik',/event|community_centre|conference|cinema/]];
+const start=state.osmCursor||0;
+let added=0, completed=0, errors=[];
+for(let i=0;i<3;i++){
+ const district=config.districts[(start+i)%config.districts.length];
+ try{
+  const rows=await discoverDistrict(district);
+  for(const row of rows){
+   if(seen.has(row.username))continue;
+   const tags=Object.values(row.tags).join(' ').toLowerCase();
+   const categories=rules.filter(([,re])=>re.test(tags)).map(([c])=>c);
+   if(!categories.length)continue;
+   profiles.push([row.name,row.username]);seen.add(row.username);
+   metadata[row.username]={district,categories,status:'public_source_candidate',link_verified:false,evidence:[row.source],checked_at:new Date().toISOString().slice(0,10),light_review:{format_valid:true,scope:'district_candidate',category_assigned:true}};
+   added++;
+  }
+  completed++;
+ }catch(e){errors.push({district,error:String(e)});break;}
+}
+state.osmCursor=(start+completed)%config.districts.length;
+state.totalAdded=(state.totalAdded||0)+added;
+state.lastRun={added,completed,errors,at:new Date().toISOString()};
+if(completed)state.lastSuccessfulRun=state.lastRun.at;
+write('../profiles.json',profiles);write('../preview/catalog-metadata.json',metadata);write('./state.json',state);
+console.log(JSON.stringify(state.lastRun));
+if(!completed)process.exitCode=1;

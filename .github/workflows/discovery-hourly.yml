@@ -31,7 +31,7 @@ jobs:
       - run: python engine/discover.py
       - run: python engine/coverage.py
       - run: python engine/official.py
-          python engine/enrich.py
+      - run: python engine/enrich.py
       - run: python engine/health.py catalog
       - name: Publish verified additions
         run: |
@@ -51,10 +51,11 @@ jobs:
                   seen.add(h)
           p.write_text(json.dumps(existing,ensure_ascii=False,indent=2)+'\n')
           PY
+          cp engine/catalog-metadata.json /tmp/discovery-live/preview/catalog-metadata.json
           cd /tmp/discovery-live
           git config user.name 'discovery-bot'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add profiles.json
+          git add profiles.json preview/catalog-metadata.json
           if ! git diff --cached --quiet; then
             git commit -m 'Publish verified catalog additions'
             git push origin HEAD:main
@@ -66,4 +67,5 @@ jobs:
             engine/candidates.json
             engine/coverage.json
             engine/proposed.json
+            engine/catalog-metadata.json
           retention-days: 7

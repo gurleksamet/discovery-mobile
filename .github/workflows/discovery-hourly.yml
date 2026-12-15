@@ -1,5 +1,6 @@
 name: Discovery hourly research
 # Research engine tuning trigger: district/category-balanced 50-query batches.
+# Catalog scope: public organizations and communities, not personal profiles.
 on:
   push:
     branches: [main]

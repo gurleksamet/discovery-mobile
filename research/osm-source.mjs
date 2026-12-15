@@ -60,5 +60,6 @@ export async function discoverDistrict(district){
   const failures=results.flatMap((r,i)=>r.status==='rejected'?[['overpass','wikidata'][i]+': '+String(r.reason)]:[]);
   if(failures.length && !rows.length)throw new Error(failures.join('; '));
   if(failures.length)console.warn(district,failures.join('; '));
+  Object.defineProperty(rows,'sourceFailures',{value:failures,enumerable:false});
   return rows;
 }

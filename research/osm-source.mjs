@@ -1,18 +1,19 @@
 export async function discoverDistrict(district) {
   if (!/^[\p{L}]+$/u.test(district)) throw new Error('Invalid district');
-  const query = '[out:json][timeout:90];area["name"="İstanbul"]["boundary"="administrative"]->.city;area(area.city)["name"="'+district+'"]["boundary"="administrative"]->.district;nwr(area.district)[~"^(contact:instagram|instagram)$"~"."];out tags;';
+  const query = '[out:json][timeout:55];area["name"="İstanbul"]["boundary"="administrative"]->.city;area(area.city)["name"="'+district+'"]["boundary"="administrative"]->.district;nwr(area.district)[~"^(contact:instagram|instagram)$"~"."];out tags;';
   let data;
   const errors=[];
   for(const endpoint of ['https://overpass-api.de/api/interpreter','https://overpass.kumi.systems/api/interpreter']){
     try{
       const response=await fetch(endpoint+'?'+new URLSearchParams({data:query}),{headers:{'Accept':'application/json','User-Agent':'DiscoveryCatalog/1.0 (github.com/gurleksamet/discovery-mobile)'},signal:AbortSignal.timeout(75000)});
       if(!response.ok) throw new Error('HTTP '+response.status+' '+(await response.text()).slice(0,200));
-      data=await response.json();
-      if(!Array.isArray(data.elements)||data.remark)throw new Error(data.remark||'Invalid response');
+      const candidate=await response.json();
+      if(!Array.isArray(candidate.elements)||candidate.remark)throw new Error(candidate.remark||'Invalid response');
+      data=candidate;
       break;
-    }catch(e){errors.push(endpoint+': '+String(e));}
+    }catch(e){errors.push(endpoint+': '+String(e)); await new Promise(resolve=>setTimeout(resolve,3000));}
   }
-  if(!data || errors.length===2)throw new Error(errors.join('; '));
+  if(!data)throw new Error(errors.join('; '));
   return (data.elements || []).flatMap(e => {
     const t=e.tags || {};
     if (!t.name || !(t.shop || t.amenity || t.leisure || t.office || t.craft || t.sport || t.tourism || t.healthcare)) return [];

@@ -1,5 +1,13 @@
 const cooldown=new Map();
 let preferred=null;
+function retryDelay(value, now=Date.now()){
+  if(value==null || !String(value).trim())return 60000;
+  const seconds=Number(value);
+  const delay=Number.isFinite(seconds)?seconds*1000:Date.parse(value)-now;
+  return Number.isFinite(delay)?Math.max(60000,delay):60000;
+}
+let wikidataUntil=0;
+
 async function discoverOverpass(district) {
   if (!/^[\p{L}]+$/u.test(district)) throw new Error('Invalid district');
   const query = '[out:json][timeout:25];area["name"="İstanbul"]["boundary"="administrative"]->.city;area(area.city)["name"="'+district+'"]["boundary"="administrative"]->.district;(nwr(area.district)["contact:instagram"];nwr(area.district)["instagram"];);out tags;';
@@ -11,7 +19,10 @@ async function discoverOverpass(district) {
     if((cooldown.get(endpoint)||0)>Date.now()){errors.push(endpoint+': temporary cooldown');continue;}
     try{
       const response=await fetch(endpoint,{method:'POST',body:new URLSearchParams({data:query}),headers:{'Accept':'application/json','User-Agent':'DiscoveryCatalog/1.0 (github.com/gurleksamet/discovery-mobile)'},signal:AbortSignal.timeout(32000)});
-      if(!response.ok) throw new Error('HTTP '+response.status+' '+(await response.text()).slice(0,200));
+      if(!response.ok){
+        cooldown.set(endpoint,Date.now()+(response.status===403?24*60*60*1000:retryDelay(response.headers.get('Retry-After'))));
+        throw new Error('HTTP '+response.status+' '+(await response.text()).slice(0,200));
+      }
       const body=await response.text();
       if(!body.trimStart().startsWith('{')) throw new Error('Non-JSON response: '+body.replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim().slice(0,350));
       const candidate=JSON.parse(body);
@@ -20,7 +31,7 @@ async function discoverOverpass(district) {
       preferred=endpoint;
       cooldown.delete(endpoint);
       break;
-    }catch(e){errors.push(endpoint+': '+String(e)); cooldown.set(endpoint,Date.now()+60000); if(preferred===endpoint)preferred=null; await new Promise(resolve=>setTimeout(resolve,3000));}
+    }catch(e){errors.push(endpoint+': '+String(e)); cooldown.set(endpoint,Math.max(cooldown.get(endpoint)||0,Date.now()+60000)); if(preferred===endpoint)preferred=null; await new Promise(resolve=>setTimeout(resolve,3000));}
   }
   if(!data)throw new Error(errors.join('; '));
   return (data.elements || []).flatMap(e => {
@@ -34,6 +45,7 @@ async function discoverOverpass(district) {
 }
 
 async function discoverWikidata(district){
+  if(Date.now()<wikidataUntil)throw new Error('Wikidata temporary cooldown');
   const literal=JSON.stringify(district);
   const query=`SELECT DISTINCT ?item ?name ?handle ?kind WHERE {
     ?district rdfs:label ${literal}@tr; wdt:P131* wd:Q406.
@@ -44,7 +56,10 @@ async function discoverWikidata(district){
     OPTIONAL { ?type rdfs:label ?kind. FILTER(LANG(?kind)="en") }
   } LIMIT 250`;
   const response=await fetch('https://query.wikidata.org/sparql?'+new URLSearchParams({query,format:'json'}),{headers:{Accept:'application/sparql-results+json','User-Agent':'DiscoveryCatalog/1.0 (github.com/gurleksamet/discovery-mobile)'},signal:AbortSignal.timeout(20000)});
-  if(!response.ok)throw new Error('Wikidata HTTP '+response.status);
+  if(!response.ok){
+    wikidataUntil=Date.now()+(response.status===403?24*60*60*1000:retryDelay(response.headers.get('Retry-After')));
+    throw new Error('Wikidata HTTP '+response.status);
+  }
   const data=await response.json();
   if(!Array.isArray(data.results?.bindings))throw new Error('Invalid Wikidata response');
   return data.results.bindings.flatMap(b=>{

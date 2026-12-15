@@ -22,9 +22,9 @@ for(let i=0;i<3;i++){
    added++;
   }
   completed++;
- }catch(e){errors.push({district,error:String(e)});break;}
+ }catch(e){errors.push({district,error:String(e)});continue;}
 }
-state.osmCursor=(start+completed)%config.districts.length;
+state.osmCursor=(start+3)%config.districts.length;
 state.totalAdded=(state.totalAdded||0)+added;
 state.lastRun={added,completed,errors,at:new Date().toISOString()};
 if(completed)state.lastSuccessfulRun=state.lastRun.at;

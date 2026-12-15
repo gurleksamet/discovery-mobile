@@ -2084,5 +2084,29 @@
     ],
     "district": "Küçükçekmece",
     "source": "https://www.kucukcekmece.bel.tr/icerikler/merkezler"
+  },
+  "angra_experience": {
+    "status": "candidate",
+    "categories": [
+      "Etkinlik"
+    ],
+    "district": "Silivri",
+    "source": "https://www.instagram.com/angra_experience/"
+  },
+  "angraexperience": {
+    "status": "candidate",
+    "categories": [
+      "Etkinlik"
+    ],
+    "district": "Silivri",
+    "source": "https://www.instagram.com/angraexperience/"
+  },
+  "fatihkultursanat": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Fatih",
+    "source": "https://www.fatih.bel.tr/tr/main/kultursanat"
   }
 }

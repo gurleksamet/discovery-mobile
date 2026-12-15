@@ -53,14 +53,16 @@ $('saved').onclick=async()=>{const list=$('list');list.replaceChildren();try{for
 
 const groups=[['Güzellik','✧','güzellik tırnak nail manikür pedikür beauty kuaför'],['Spor','◇','spor fitness pilates yoga gym tenis'],['Sanat','◉','sanat art resim müze atölye'],['Müzik','♫','müzik music konser'],['Dans','♧','dans dance bale ballet'],['Kahve','☕','kahve coffee cafe kafe'],['Eğitim','▱','eğitim kurs akademi okul'],['Moda','♢','moda fashion butik'],['Etkinlik','▦','etkinlik festival event']];
 const selected=new Set();
+let district='';
+const districts=["Adalar","Arnavutköy","Ataşehir","Avcılar","Bağcılar","Bahçelievler","Bakırköy","Başakşehir","Bayrampaşa","Beşiktaş","Beykoz","Beylikdüzü","Beyoğlu","Büyükçekmece","Çatalca","Çekmeköy","Esenler","Esenyurt","Eyüpsultan","Fatih","Gaziosmanpaşa","Güngören","Kadıköy","Kağıthane","Kartal","Küçükçekmece","Maltepe","Pendik","Sancaktepe","Sarıyer","Silivri","Sultanbeyli","Sultangazi","Şile","Şişli","Tuzla","Ümraniye","Üsküdar","Zeytinburnu"];
 const norm=x=>x.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i');
 function near(a,b){if(a===b)return true;if(a.length<4||Math.abs(a.length-b.length)>1)return false;let i=0,j=0,e=0;while(i<a.length&&j<b.length){if(a[i]===b[j]){i++;j++;continue}if(++e>1)return false;if(a.length>=b.length)i++;if(b.length>=a.length)j++}return e+(a.length-i)+(b.length-j)<=1}
-function matches(row){const s=norm(row.join(' '));const q=norm($('search').value.trim());return (!q||q.split(/\s+/).every(w=>(s.includes(w)||s.split(/[^a-z0-9]+/).some(t=>near(w,t)))))&&(!selected.size||groups.some(([name,icon,words])=>selected.has(name)&&norm(words).split(' ').some(w=>s.includes(w))))}
+function matches(row){const s=norm(row.join(' '));const q=norm($('search').value.trim());return (!district||s.includes(norm(district)))&&(!q||q.split(/\s+/).every(w=>(s.includes(w)||s.split(/[^a-z0-9]+/).some(t=>near(w,t)))))&&(!selected.size||groups.some(([name,icon,words])=>selected.has(name)&&norm(words).split(' ').some(w=>s.includes(w))))}
 function reset(){if(!manifest||busy)return;current=null;remaining=[...manifest.shards];pool=[];$('card').hidden=true;$('list').replaceChildren();$('status').textContent='Keşfetmeye hazır';}
 for(const [name,icon] of groups){const b=document.createElement('button');const i=document.createElement('span');i.textContent=icon;b.append(i,document.createTextNode(name));b.setAttribute('aria-pressed','false');b.onclick=()=>{if(busy)return;selected.has(name)?selected.delete(name):selected.add(name);b.setAttribute('aria-pressed',String(selected.has(name)));reset()};$('categories').append(b)}
 $('search').oninput=reset;
-$('all').onclick=()=>{if(busy)return;selected.clear();$('search').value='';for(const b of $('categories').children)b.setAttribute('aria-pressed','false');reset()};
+$('all').onclick=()=>{if(busy)return;selected.clear();district='';$('all').textContent='Tüm İstanbul';$('search').value='';for(const b of $('categories').children)b.setAttribute('aria-pressed','false');reset()};
 $('fresh').onclick=()=>{reset();next()};
 $('home').onclick=reset;
-$('districts').onclick=()=>{$('list').textContent='İlçe verileri katalogla eşleştirildiğinde burada gösterilecek.'};
+$('districts').onclick=()=>{if(busy)return;const list=$('list');list.replaceChildren();const note=document.createElement('p');note.textContent='İlçe filtresi şu anda yalnızca kaynak adındaki açık ilçe bilgisine dayanır.';list.append(note);for(const d of ['',...districts]){const b=document.createElement('button');b.textContent=d||'Tüm İstanbul';b.onclick=()=>{district=d;$('all').textContent=d||'Tüm İstanbul';reset()};list.append(b)}};
 $('settings').onclick=()=>{$('list').textContent='Keşif geçmişi ve favoriler bu cihazda saklanır.'};

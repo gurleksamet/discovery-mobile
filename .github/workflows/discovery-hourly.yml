@@ -60,11 +60,14 @@ jobs:
           baseline=json.loads(pathlib.Path('profiles.json').read_text())
           old={x[1].lower() for x in baseline}
           seen={x[1].lower() for x in existing}
+          added=0
           for row in approved:
               h=row[1].lower()
               if h not in old and h not in seen:
                   existing.append(row)
                   seen.add(h)
+                  added+=1
+          print(f'LIVE_CATALOG_ADDITIONS={added}; TOTAL={len(existing)}')
           p.write_text(json.dumps(existing,ensure_ascii=False,indent=2)+'\n')
           PY
           python - <<'PY'

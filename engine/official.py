@@ -10,7 +10,7 @@ CATEGORIES={
 'Dans':r'dans|dance|bale|bachata|salsa|tango|ballet',
 'Kahve':r'kahve|coffee|cafe|kafe|roastery|roaster',
 'Eğitim':r'kurs|akademi|academy|okul|egitim|workshop|education',
-,Moda':r'moda|fashion|butik|giyim|stil|design',
+'Moda':r'moda|fashion|butik|giyim|stil|design',
 'Etkinlik':r'festival|etkinlik|event|bilet|sahne|community'}
 def norm(s):
  return ''.join(c for c in unicodedata.normalize('NFKD',s.lower().replace('ı','i')) if not unicodedata.combining(c))

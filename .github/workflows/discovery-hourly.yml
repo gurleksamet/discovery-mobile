@@ -29,6 +29,7 @@ jobs:
       - run: python -m unittest discover -s engine -p 'test_*.py'
       - run: python engine/discover.py
       - run: python engine/coverage.py
+      - run: python engine/official.py
       - run: python engine/health.py catalog
       - uses: actions/upload-artifact@v4
         with:
@@ -36,4 +37,5 @@ jobs:
           path: |
             engine/candidates.json
             engine/coverage.json
+            engine/proposed.json
           retention-days: 7

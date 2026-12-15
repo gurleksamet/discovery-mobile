@@ -4,6 +4,18 @@ let manifest,remaining=[],pool=[],busy=false,current;
 const dbp=new Promise((resolve,reject)=>{const q=indexedDB.open('discovery-v2',1);q.onupgradeneeded=()=>{q.result.createObjectStore('seen');q.result.createObjectStore('saved')};q.onsuccess=()=>resolve(q.result);q.onerror=()=>reject(q.error)});
 async function store(name,mode,fn){const db=await dbp;return new Promise((resolve,reject)=>{const tx=db.transaction(name,mode);const req=fn(tx.objectStore(name));tx.oncomplete=()=>resolve(req.result);tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error)})}
 let seen=new Set();
+async function migrate(){
+ if(localStorage.getItem('discoveryV2Migrated'))return;
+ const read=k=>{try{const x=JSON.parse(localStorage.getItem(k));return Array.isArray(x)?x:[]}catch{return []}};
+ const db=await dbp;
+ await new Promise((resolve,reject)=>{
+ const tx=db.transaction(['seen','saved'],'readwrite');
+ for(const h of read('communitySeen'))if(typeof h==='string'&&/^[a-z0-9_.]{1,30}$/i.test(h))tx.objectStore('seen').put(true,h.toLowerCase());
+ for(const x of read('communitySaved'))if(Array.isArray(x)&&typeof x[0]==='string'&&typeof x[1]==='string'&&/^[a-z0-9_.]{1,30}$/i.test(x[1]))tx.objectStore('saved').put(x,x[1].toLowerCase());
+ tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error);
+ });
+ localStorage.setItem('discoveryV2Migrated','1');
+}
 async function json(url){const r=await fetch(url);if(!r.ok)throw Error('HTTP '+r.status);return r.json()}
 async function shard(s){
  const r=await fetch(new URL(s.path,base));if(!r.ok)throw Error('Shard unavailable');
@@ -28,7 +40,7 @@ async function next(){
  finally{busy=false;$('next').disabled=false}
 }
 async function init(){
- try{seen=new Set(await store('seen','readonly',s=>s.getAllKeys()).catch(()=>[]));manifest=await json(new URL('manifest.json',base));remaining=[...manifest.shards];$('status').textContent=manifest.total+' katalog kaydı';$('next').disabled=false}
+ try{await migrate().catch(()=>{});seen=new Set(await store('seen','readonly',s=>s.getAllKeys()).catch(()=>[]));manifest=await json(new URL('manifest.json',base));remaining=[...manifest.shards];$('status').textContent=manifest.total+' katalog kaydı';$('next').disabled=false}
  catch(e){$('status').textContent='Katalog henüz hazır değil.'}
 }
 $('next').onclick=next;

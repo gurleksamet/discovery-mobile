@@ -2052,5 +2052,45 @@
       "scope": "district_candidate",
       "category_assigned": true
     }
+  },
+  "basaksehirbld": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Başakşehir",
+    "source": "https://www.basaksehir.bel.tr/kultur-sanat-ve-sosyal-isler"
+  },
+  "buyukcekmecebld": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Büyükçekmece",
+    "source": "https://kultursanat.bcekmece.bel.tr/"
+  },
+  "esenyurtbldys": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Esenyurt",
+    "source": "https://ogrencikayit.esenyurt.bel.tr/kurs-merkezleri"
+  },
+  "kucukcekmecebelediye": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Küçükçekmece",
+    "source": "https://www.kucukcekmece.bel.tr/icerikler/merkezler"
+  },
+  "yasinkartoglu": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Başakşehir",
+    "source": "https://www.basaksehir.bel.tr/kultur-sanat-ve-sosyal-isler"
   }
 }

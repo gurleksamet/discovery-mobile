@@ -3,54 +3,147 @@
   "completedQueries": 0,
   "lastSuccessfulRun": "2026-12-15T17:36:34.695Z",
   "totalAdded": 70,
-  "osmCursor": 19,
+  "osmCursor": 20,
   "lastRun": {
     "added": 0,
-    "completed": 0,
-    "attempted": 5,
-    "stopReason": "source_cooldown",
+    "completed": 4,
+    "attempted": 25,
     "target": 50,
     "targetMet": false,
     "errors": [
       {
+        "district": "Sarıyer",
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
+      },
+      {
+        "district": "Silivri",
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
+      },
+      {
         "district": "Eyüpsultan",
-        "error": "Error: [{\"source\":\"overpass\",\"status\":\"rejected\",\"found\":0,\"error\":\"Error: https://overpass-api.de/api/interpreter: TimeoutError: The operation was aborted due to timeout; https://overpass.private.coffee/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON\"},{\"source\":\"wikidata\",\"status\":\"fulfilled\",\"found\":0}]"
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: HTTP 504 <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
       },
       {
         "district": "Fatih",
-        "error": "Error: [{\"source\":\"overpass\",\"status\":\"rejected\",\"found\":0,\"error\":\"Error: https://overpass-api.de/api/interpreter: TimeoutError: The operation was aborted due to timeout; https://overpass.private.coffee/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON\"},{\"source\":\"wikidata\",\"status\":\"fulfilled\",\"found\":0}]"
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
+      },
+      {
+        "district": "Sultangazi",
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
+      },
+      {
+        "district": "Şişli",
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
+      },
+      {
+        "district": "Zeytinburnu",
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
+      },
+      {
+        "district": "Arnavutköy",
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
+      },
+      {
+        "district": "Bağcılar",
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
+      },
+      {
+        "district": "Bakırköy",
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
+      },
+      {
+        "district": "Başakşehir",
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
+      },
+      {
+        "district": "Bayrampaşa",
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
+      },
+      {
+        "district": "Beşiktaş",
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: TimeoutError: The operation was aborted due to timeout; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
+      },
+      {
+        "district": "Beylikdüzü",
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
+      },
+      {
+        "district": "Beyoğlu",
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
+      },
+      {
+        "district": "Çatalca",
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
+      },
+      {
+        "district": "Esenler",
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
+      },
+      {
+        "district": "Esenyurt",
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
       },
       {
         "district": "Gaziosmanpaşa",
-        "error": "Error: [{\"source\":\"overpass\",\"status\":\"rejected\",\"found\":0,\"error\":\"Error: https://overpass-api.de/api/interpreter: TimeoutError: The operation was aborted due to timeout; https://overpass.private.coffee/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON\"},{\"source\":\"wikidata\",\"status\":\"fulfilled\",\"found\":0}]"
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
       },
       {
         "district": "Güngören",
-        "error": "Error: [{\"source\":\"overpass\",\"status\":\"rejected\",\"found\":0,\"error\":\"Error: https://overpass-api.de/api/interpreter: Error: HTTP 502 # 502 Gateway Timeout\\n\\nThis Overpass API server is currently at capacity. All query workers are busy\\nand the request queue is full.\\n\\n## What to do\\n\\nRetry your request using exponential backoff: wait a; https://overpass.private.coffee/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON\"},{\"source\":\"wikidata\",\"status\":\"fulfilled\",\"found\":0}]"
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
       },
       {
         "district": "Kağıthane",
-        "error": "Error: [{\"source\":\"overpass\",\"status\":\"rejected\",\"found\":0,\"error\":\"Error: https://overpass-api.de/api/interpreter: Error: HTTP 502 # 502 Gateway Timeout\\n\\nThis Overpass API server is currently at capacity. All query workers are busy\\nand the request queue is full.\\n\\n## What to do\\n\\nRetry your request using exponential backoff: wait a; https://overpass.private.coffee/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON; https://overpass.kumi.systems/api/interpreter: SyntaxError: Unexpected token '<', \\\"<?xml vers\\\"... is not valid JSON\"},{\"source\":\"wikidata\",\"status\":\"fulfilled\",\"found\":0}]"
+        "error": "Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T; https://overpass.kumi.systems/api/interpreter: Error: Non-JSON response: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/T"
       }
     ],
-    "districtResults": [],
-    "at": "2026-12-15T18:49:54.762Z",
-    "outcome": "source_failure"
+    "districtResults": [
+      {
+        "district": "Küçükçekmece",
+        "found": 0,
+        "added": 0
+      },
+      {
+        "district": "Avcılar",
+        "found": 0,
+        "added": 0
+      },
+      {
+        "district": "Bahçelievler",
+        "found": 5,
+        "added": 0
+      },
+      {
+        "district": "Büyükçekmece",
+        "found": 1,
+        "added": 0
+      }
+    ],
+    "at": "2026-12-15T19:39:31.352Z",
+    "outcome": "no_new_accounts"
   },
   "retryDistricts": [
+    "Sarıyer",
+    "Silivri",
     "Eyüpsultan",
     "Fatih",
+    "Sultangazi",
+    "Şişli",
+    "Zeytinburnu",
+    "Arnavutköy",
+    "Bağcılar",
+    "Bakırköy",
+    "Başakşehir",
+    "Bayrampaşa",
+    "Beşiktaş",
+    "Beylikdüzü",
+    "Beyoğlu",
+    "Çatalca",
+    "Esenler",
+    "Esenyurt",
     "Gaziosmanpaşa",
     "Güngören",
-    "Kağıthane",
-    "Büyükçekmece",
-    "Çatalca",
-    "Esenyurt",
-    "Küçükçekmece",
-    "Sarıyer",
-    "Şişli",
-    "Avcılar",
-    "Bağcılar"
+    "Kağıthane"
   ],
-  "lastProductiveRun": "2026-12-15T17:36:34.695Z"
+  "lastProductiveRun": "2026-12-15T17:36:34.695Z",
+  "lastSourceSuccess": "2026-12-15T19:39:31.352Z"
 }

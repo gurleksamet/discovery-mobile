@@ -22,7 +22,10 @@ def approve(candidates,registry=()):
   if h in known or not re.fullmatch(r'[a-z0-9_.]{1,30}',h): continue
   # Lightweight relevance only: source context or public handle wording.
   text=norm(h+' '+source_category)
-  cats=[name for name,pattern in CATEGORIES.items() if re.search(pattern,text)]
+  cats=[]
+  category_norm=norm(source_category)
+  for name,pattern in CATEGORIES.items():
+   if category_norm==norm(name) or re.search(pattern,text): cats.append(name)
   if not cats: continue
   approved.append({'handle':h,'source':url,'name':h.replace('_',' ').replace('.',' '),'kind':'public_candidate','categories':cats,'district':district if district!='İstanbul geneli' else None,'status':'candidate'})
   known.add(h)

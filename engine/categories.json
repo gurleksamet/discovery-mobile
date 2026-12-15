@@ -1,0 +1,55 @@
+{
+  "Kültür ve sanat": [
+    "Seramik",
+    "Resim",
+    "Heykel",
+    "Fotoğraf",
+    "Tiyatro",
+    "Müzik",
+    "Dans",
+    "Bale",
+    "Cam sanatı"
+  ],
+  "Spor": [
+    "Pilates",
+    "Yoga",
+    "Fitness",
+    "Tenis",
+    "Padel",
+    "Binicilik",
+    "Koşu",
+    "Bisiklet",
+    "Yelken",
+    "Kano",
+    "Yüzme",
+    "Tırmanış"
+  ],
+  "Bakım": [
+    "Protez tırnak",
+    "Manikür",
+    "Pedikür",
+    "Nail art",
+    "Kuaför",
+    "Cilt bakımı",
+    "Kirpik",
+    "Kaş",
+    "Spa"
+  ],
+  "Eğitim": [
+    "Dil",
+    "Kitap kulübü",
+    "Atölye",
+    "Tasarım"
+  ],
+  "Gastronomi": [
+    "Kahve",
+    "Pastacılık",
+    "Yemek atölyesi"
+  ],
+  "Topluluk": [
+    "Gönüllülük",
+    "Doğa yürüyüşü",
+    "Kamp",
+    "Masa oyunları"
+  ]
+}

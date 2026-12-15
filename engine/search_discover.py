@@ -31,11 +31,28 @@ def extract(item):
         found.update(m.group(1).lower() for m in AT_HANDLE.finditer(title+' '+snippet))
     return [(h,title,snippet,link) for h in found if h not in BLOCK]
 
+def website_candidate(item, task):
+    title=html.unescape(item.findtext('title') or '')
+    snippet=html.unescape(item.findtext('description') or '')
+    context=(title+' '+snippet).casefold()
+    if task['district'].casefold() not in context: return None
+    link=html.unescape(item.findtext('link') or '')
+    decoded=decode_redirects(link).split()[-1] if link else ''
+    p=urllib.parse.urlsplit(decoded)
+    host=p.hostname or ''
+    if p.scheme!='https' or not host or p.username or p.password or p.port: return None
+    if any(host==d or host.endswith('.'+d) for d in ('bing.com','google.com','instagram.com','facebook.com','youtube.com','twitter.com','x.com','tiktok.com')): return None
+    # Restrict to Turkish public domain names; no IP literals or arbitrary ports.
+    if not re.fullmatch(r'[a-z0-9.-]+\.tr',host): return None
+    return urllib.parse.urlunsplit(('https',host,p.path or '/','',''))
+
 def run(limit=50):
     plan=json.loads((ROOT/'active-research-queries.json').read_text(encoding='utf-8'))[:limit]
     db=sqlite3.connect(ROOT/'state.sqlite')
     db.execute('create table if not exists search_evidence(query_id text,handle text,title text,snippet text,result_url text,checked_at integer,primary key(query_id,handle))')
     db.execute('create table if not exists candidates(handle text,source text,district text,category text,primary key(handle,source))')
+    db.execute('create table if not exists frontier(url text primary key, district text, category text)')
+    websites=0
     found=0;completed=0;empty=0;errors=[];now=int(time.time());samples=[]
     for task in plan:
         try:
@@ -53,6 +70,10 @@ def run(limit=50):
                 print('QUERY_EMPTY',task['district'],task['category'],task['service'],'bytes',len(data),'type',content_type[:60])
             hits=0
             for item in items:
+                site=website_candidate(item,task)
+                if site:
+                    cur=db.execute('insert or ignore into frontier values(?,?,?)',(site,task['district'],task['category']))
+                    websites+=cur.rowcount
                 for h,title,snippet,link in extract(item):
                     source=link or url
                     before=db.total_changes
@@ -71,7 +92,7 @@ def run(limit=50):
     rows=db.execute('select handle,source,district,category from candidates order by handle').fetchall()
     (ROOT/'search-candidates.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     report={'queries_attempted':len(plan),'queries_succeeded':completed,'empty_feeds':empty,'errors':errors,
-      'new_evidence_rows':found,'candidate_rows':len(rows),'sample_candidates':samples,'checked_at':now}
+      'new_website_sources':websites,'new_evidence_rows':found,'candidate_rows':len(rows),'sample_candidates':samples,'checked_at':now}
     (ROOT/'search-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print('SEARCH_REPORT',json.dumps({k:v for k,v in report.items() if k!='errors'},ensure_ascii=False))
 if __name__=='__main__': run()

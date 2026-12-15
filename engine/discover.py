@@ -35,6 +35,8 @@ def run():
         db.execute('insert or ignore into jobs values(?,0,0)',(s['url'],))
     db.commit()
     processed=0
+    due_by_url={url:due for url,due in db.execute('select url,next_run from jobs')}
+    sources.sort(key=lambda s:(due_by_url.get(s['url'],0),s['district'],s['url']))
     for s in sources:
         if processed>=30: break
         url=s['url']; due,fail=db.execute('select next_run,failures from jobs where url=?',(url,)).fetchone()

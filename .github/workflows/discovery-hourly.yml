@@ -52,7 +52,15 @@ jobs:
                   seen.add(h)
           p.write_text(json.dumps(existing,ensure_ascii=False,indent=2)+'\n')
           PY
-          cp engine/catalog-metadata.json /tmp/discovery-live/preview/catalog-metadata.json
+          python - <<'PY'
+          import json,pathlib
+          p=pathlib.Path('/tmp/discovery-live/preview/catalog-metadata.json')
+          old=json.loads(p.read_text()) if p.exists() else {}
+          new=json.loads(pathlib.Path('engine/catalog-metadata.json').read_text())
+          for h,record in new.items():
+              if h not in old: old[h]=record
+          p.write_text(json.dumps(old,ensure_ascii=False,indent=2)+'\n')
+          PY
           cd /tmp/discovery-live
           git config user.name 'discovery-bot'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

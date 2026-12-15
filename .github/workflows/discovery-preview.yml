@@ -1,6 +1,11 @@
 name: Discovery preview
 on:
   workflow_dispatch:
+  push:
+    branches: [discovery-v2]
+    paths:
+      - 'engine/**'
+      - '.github/workflows/discovery-preview.yml'
 permissions:
   contents: read
 concurrency:
@@ -9,7 +14,7 @@ concurrency:
 jobs:
   research:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,6 +32,7 @@ jobs:
       - run: python -m unittest discover -s engine -p 'test_*.py'
       - run: python engine/discover.py
       - run: python engine/coverage.py
+      - run: python engine/health.py catalog
       - uses: actions/upload-artifact@v4
         with:
           name: discovery-preview

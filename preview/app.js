@@ -46,13 +46,44 @@ async function init(){
  catch(e){$('status').textContent='Hesaplar şu anda yüklenemiyor.'}
 }
 $('next').onclick=()=>{if(!selected.size){$('status').textContent='Önce bir kategori seç.';return}next()}; $('skip').onclick=next;
+let researchKey='';
 $('research').onclick=async()=>{
- if(busy)return;busy=true;$('research').disabled=true;
+ if(busy)return;
+ const secret=researchKey||prompt('Araştırma güvenlik anahtarını gir (GitHub tokeni değil).');
+ if(!secret)return;researchKey=secret.trim();if(!researchKey)return;
+ busy=true;$('research').disabled=true;
  const list=$('list');list.replaceChildren();$('card').hidden=true;
- const note=document.createElement('p');note.setAttribute('role','status');note.textContent='Katalog güncelleniyor…';list.append(note);
+ const note=document.createElement('p');note.setAttribute('role','status');note.textContent='Araştırma başlatılıyor…';list.append(note);document.querySelector('.section-head').before(list);
  try{
   const previous=new Set((manifest?.shards?.[0]?.local||[]).map(r=>r[1].toLowerCase()));
-  const [rows,meta]=await Promise.all([json(new URL('../profiles.json',location.href)),json(new URL('./catalog-metadata.json',location.href))]);
+  const call=async(path,method='GET')=>{
+   const response=await fetch('https://discovery-research-test.sametgurlek-tk.workers.dev'+path,{method,headers:{Authorization:'Bearer '+researchKey},cache:'no-store'});
+   const data=await response.json();
+   if(response.status===401){researchKey='';throw Error('Güvenlik anahtarı hatalı.')}
+   if(!response.ok&&response.status!==409&&response.status!==429)throw Error(data.error||'Araştırma bağlantısı başarısız.');
+   return data;
+  };
+  const request=await call('/research','POST');
+  if(request.status==='cooldown')throw Error('Son araştırma 10 dakika içinde başlatıldı. Biraz sonra tekrar dene.');
+  if(!['requested','already_running'].includes(request.status))throw Error('Araştırma başlatılamadı.');
+  const deadline=Date.now()+20*60*1000;
+  let finished=false;
+  while(Date.now()<deadline){
+   await new Promise(resolve=>setTimeout(resolve,10000));
+   const run=await call('/status');
+   if(!run.id||(request.status==='requested'&&run.id===request.previousRunId)||(request.status==='already_running'&&run.id!==request.id)){note.textContent='Araştırma sırası bekleniyor…';continue;}
+   if(run.status==='completed'){
+    if(run.conclusion!=='success')throw Error('Araştırma tamamlanamadı: '+run.conclusion);
+    finished=true;break;
+   }
+   note.textContent=run.status==='in_progress'?'Yeni hesaplar araştırılıyor…':'Araştırma sırası bekleniyor…';
+  }
+  if(!finished)throw Error('Takip süresi doldu. Araştırma arka planda devam ediyor olabilir.');
+  note.textContent='Araştırma tamamlandı, katalog yükleniyor…';
+  const root='https://raw.githubusercontent.com/gurleksamet/discovery-mobile/main/';
+  const stamp='?t='+Date.now();
+  const [rows,meta]=await Promise.all([json(root+'profiles.json'+stamp),json(root+'preview/catalog-metadata.json'+stamp)]);
+  if(!Array.isArray(rows)||!meta||typeof meta!=='object')throw Error('Katalog biçimi geçersiz.');
   metadata=meta;
   const unique=[...new Map(rows.map(r=>[r[1].toLowerCase(),r])).values()];
   manifest={total:unique.length,shards:[{local:unique}]};remaining=[...manifest.shards];pool=[];current=null;
@@ -66,7 +97,7 @@ $('research').onclick=async()=>{
   }
   document.querySelector('.section-head').before(list);
   $('categories').scrollIntoView({block:'nearest'});
- }catch{note.textContent='Katalog güncellenemedi. Tekrar dene.'}
+ }catch(e){note.textContent=e.message||'Araştırma bağlantısı başarısız.'}
  finally{busy=false;$('research').disabled=false;if(pendingReset){pendingReset=false;reset()}else $('skip').disabled=false}
 };
 init();

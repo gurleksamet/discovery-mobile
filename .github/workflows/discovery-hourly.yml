@@ -31,6 +31,7 @@ jobs:
       - run: python engine/discover.py
       - run: python engine/coverage.py
       - run: python engine/official.py
+      - run: git show origin/main:profiles.json > engine/live-profiles.json
       - run: python engine/enrich.py
       - run: python engine/health.py catalog
       - name: Publish verified additions
@@ -68,4 +69,5 @@ jobs:
             engine/coverage.json
             engine/proposed.json
             engine/catalog-metadata.json
+            engine/audit-queue.json
           retention-days: 7

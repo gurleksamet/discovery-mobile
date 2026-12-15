@@ -594,15 +594,19 @@
     }
   },
   "yerebatansarnici": {
-    "district": null,
-    "categories": [],
-    "status": "pending",
+    "district": "Fatih",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "source_matched",
     "link_verified": false,
-    "evidence": [],
+    "evidence": [
+      "https://yerebatansarnici.gov.tr/tr/"
+    ],
     "light_review": {
       "format_valid": true,
-      "scope": "unknown",
-      "category_assigned": false
+      "scope": "district_candidate",
+      "category_assigned": true
     }
   },
   "miniaturkmuzesi": {
@@ -620,27 +624,35 @@
     }
   },
   "serefiyesarnici": {
-    "district": null,
-    "categories": [],
-    "status": "pending",
+    "district": "Fatih",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "source_matched",
     "link_verified": false,
-    "evidence": [],
+    "evidence": [
+      "https://kultur.istanbul/arsiv/www.kultur.istanbul/tr/muzelerimiz-bayram-tatili-boyunca-ziyarete-acik-haber-130.html"
+    ],
     "light_review": {
       "format_valid": true,
-      "scope": "unknown",
-      "category_assigned": false
+      "scope": "district_candidate",
+      "category_assigned": true
     }
   },
   "panorama1453": {
-    "district": null,
-    "categories": [],
-    "status": "pending",
+    "district": "Zeytinburnu",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "source_matched",
     "link_verified": false,
-    "evidence": [],
+    "evidence": [
+      "https://panoramikmuze.com/ziyaret-bilgileri"
+    ],
     "light_review": {
       "format_valid": true,
-      "scope": "unknown",
-      "category_assigned": false
+      "scope": "district_candidate",
+      "category_assigned": true
     }
   },
   "dijitaldeneyimmuzesi": {
@@ -659,14 +671,18 @@
   },
   "topkapiturkdunyasi": {
     "district": null,
-    "categories": [],
-    "status": "pending",
+    "categories": [
+      "Sanat"
+    ],
+    "status": "source_matched",
     "link_verified": false,
-    "evidence": [],
+    "evidence": [
+      "https://kultur.istanbul/gorsel/2021/04/2023-KULTUR-AS-FAALIYET-RAPORU.pdf"
+    ],
     "light_review": {
       "format_valid": true,
       "scope": "unknown",
-      "category_assigned": false
+      "category_assigned": true
     }
   },
   "avrasyagexpocenter": {
@@ -1289,15 +1305,19 @@
     }
   },
   "ptstudioea": {
-    "district": null,
-    "categories": [],
-    "status": "pending",
+    "district": "Bakırköy",
+    "categories": [
+      "Spor"
+    ],
+    "status": "source_matched",
     "link_verified": false,
-    "evidence": [],
+    "evidence": [
+      "https://studioea.app/"
+    ],
     "light_review": {
       "format_valid": true,
-      "scope": "unknown",
-      "category_assigned": false
+      "scope": "district_candidate",
+      "category_assigned": true
     }
   },
   "flowpilatesacademy": {
@@ -1416,14 +1436,18 @@
   },
   "besiktasstudyo": {
     "district": "Beşiktaş",
-    "categories": [],
-    "status": "pending",
+    "categories": [
+      "Spor"
+    ],
+    "status": "source_matched",
     "link_verified": false,
-    "evidence": [],
+    "evidence": [
+      "https://besiktasstudyo.com.tr/"
+    ],
     "light_review": {
       "format_valid": true,
       "scope": "district_candidate",
-      "category_assigned": false
+      "category_assigned": true
     }
   },
   "beyazreformer": {

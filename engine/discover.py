@@ -1,6 +1,7 @@
 """Conservative discovery from explicitly configured public organization sites."""
 import json, pathlib, re, time, urllib.request, urllib.parse, urllib.robotparser, sqlite3
 from html.parser import HTMLParser
+from frontier import expand
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 AGENT='DiscoveryCatalog/2.0'
 class Links(HTMLParser):
@@ -25,13 +26,20 @@ def run():
     db=sqlite3.connect(ROOT/'engine/state.sqlite')
     db.execute('create table if not exists jobs(url text primary key, next_run integer, failures integer)')
     db.execute('create table if not exists candidates(handle text, source text, district text, category text, primary key(handle,source))')
+    db.execute('create table if not exists frontier(url text primary key, district text, category text)')
+    known={s['url'] for s in sources}
+    for url,district,category in db.execute('select url,district,category from frontier order by url'):
+        if url not in known: sources.append(dict(url=url,district=district,category=category))
     now=int(time.time())
     for s in sources:
         db.execute('insert or ignore into jobs values(?,0,0)',(s['url'],))
     db.commit()
+    processed=0
     for s in sources:
+        if processed>=30: break
         url=s['url']; due,fail=db.execute('select next_run,failures from jobs where url=?',(url,)).fetchone()
         if due>now: continue
+        processed+=1
         try:
             p=urllib.parse.urlsplit(url)
             if p.scheme!='https': raise ValueError('HTTPS required')
@@ -39,6 +47,8 @@ def run():
             rp.read()
             if not rp.can_fetch(AGENT,url): raise ValueError('robots denied')
             parser=Links(); parser.feed(fetch(url))
+            for child in expand(url,parser.links):
+                db.execute('insert or ignore into frontier values(?,?,?)',(child,s['district'],s['category']))
             for link in parser.links:
                 h=handle(urllib.parse.urljoin(url,link))
                 if h: db.execute('insert or ignore into candidates values(?,?,?,?)',(h,url,s['district'],s['category']))

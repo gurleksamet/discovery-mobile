@@ -1,0 +1,54 @@
+"""Conservative discovery from explicitly configured public organization sites."""
+import json, pathlib, re, time, urllib.request, urllib.parse, urllib.robotparser, sqlite3
+from html.parser import HTMLParser
+ROOT=pathlib.Path(__file__).resolve().parents[1]
+AGENT='DiscoveryCatalog/2.0'
+class Links(HTMLParser):
+    def __init__(self): super().__init__(); self.links=[]
+    def handle_starttag(self,tag,attrs):
+        if tag=='a':
+            href=dict(attrs).get('href')
+            if href: self.links.append(href)
+def fetch(url):
+    req=urllib.request.Request(url,headers={'User-Agent':AGENT})
+    with urllib.request.urlopen(req,timeout=12) as res:
+        if res.headers.get_content_type()!='text/html': return ''
+        return res.read(1000000).decode('utf-8','replace')
+def handle(url):
+    p=urllib.parse.urlsplit(url)
+    if p.hostname not in ('instagram.com','www.instagram.com'): return None
+    s=p.path.strip('/')
+    if s.lower() in {'p','reel','reels','stories','explore','accounts','direct','about','legal','developer','tv'}: return None
+    return s.lower() if re.fullmatch(r'[A-Za-z0-9_.]{1,30}',s) else None
+def run():
+    sources=json.loads((ROOT/'engine/sources.json').read_text())
+    db=sqlite3.connect(ROOT/'engine/state.sqlite')
+    db.execute('create table if not exists jobs(url text primary key, next_run integer, failures integer)')
+    db.execute('create table if not exists candidates(handle text, source text, district text, category text, primary key(handle,source))')
+    now=int(time.time())
+    for s in sources:
+        db.execute('insert or ignore into jobs values(?,0,0)',(s['url'],))
+    db.commit()
+    for s in sources:
+        url=s['url']; due,fail=db.execute('select next_run,failures from jobs where url=?',(url,)).fetchone()
+        if due>now: continue
+        try:
+            p=urllib.parse.urlsplit(url)
+            if p.scheme!='https': raise ValueError('HTTPS required')
+            rp=urllib.robotparser.RobotFileParser(p.scheme+'://'+p.netloc+'/robots.txt')
+            rp.read()
+            if not rp.can_fetch(AGENT,url): raise ValueError('robots denied')
+            parser=Links(); parser.feed(fetch(url))
+            for link in parser.links:
+                h=handle(urllib.parse.urljoin(url,link))
+                if h: db.execute('insert or ignore into candidates values(?,?,?,?)',(h,url,s['district'],s['category']))
+            db.execute('update jobs set next_run=?,failures=0 where url=?',(now+86400,url))
+        except Exception as e:
+            print(url,type(e).__name__)
+            db.execute('update jobs set next_run=?,failures=? where url=?',(now+min(86400,300*2**min(fail,8)),fail+1,url))
+        db.commit()
+        time.sleep(2)
+    rows=db.execute('select handle,source,district,category from candidates order by handle,source').fetchall()
+    (ROOT/'engine/candidates.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
+    print('Candidates:',len(rows))
+if __name__=='__main__': run()

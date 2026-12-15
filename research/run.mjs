@@ -4,7 +4,7 @@ const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),'utf8'));
 const write=(p,v)=>writeFileSync(new URL(p,import.meta.url),JSON.stringify(v,null,2)+'\n');
 const config=read('./query-config.json'), state=read('./state.json');
 const profiles=read('../profiles.json'), metadata=read('../preview/catalog-metadata.json');
-const seen=new Set(profiles.map(p=>p[1].toLowerCase()));
+const seen=new Set([...profiles.map(p=>p[1].toLowerCase()),...Object.keys(metadata).filter(h=>metadata[h]?.status==='removed').map(h=>h.toLowerCase())]);
 const rules=[['Güzellik',/hairdresser|beauty|massage|spa|cosmetics|nail|barber/],['Dans',/dance|ballet/],['Müzik',/music|musical/],['Spor',/fitness|sport|swimming|tennis|gym|yoga/],['Sanat',/art|gallery|museum|theatre|ceramic|craft/],['Kahve',/cafe|coffee|bakery|restaurant/],['Eğitim',/school|college|university|kindergarten|language/],['Moda',/clothes|fashion|shoes|jewelry|tailor/],['Etkinlik',/event|community_centre|conference|cinema/]];
 const start=state.osmCursor||0;
 let added=0, completed=0, errors=[], districtResults=[];

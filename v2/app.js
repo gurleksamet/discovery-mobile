@@ -30,7 +30,7 @@ function take(a){const i=Math.floor(Math.random()*a.length);const x=a[i];a[i]=a[
 async function next(){
  if(busy)return;busy=true;$('next').disabled=true;
  try{
- while(!pool.length&&remaining.length){const s=take(remaining);try{pool=(await shard(s)).filter(x=>!seen.has(x[1].toLowerCase()))}catch(e){remaining.push(s);throw e}}
+ while(!pool.length&&remaining.length){const s=take(remaining);try{pool=(await shard(s)).filter(x=>!seen.has(x[1].toLowerCase())&&matches(x))}catch(e){remaining.push(s);throw e}}
  if(!pool.length){$('status').textContent='Bu oturumdaki katalog tamamlandı.';return}
  const [name,handle]=take(pool);current=[name,handle];seen.add(handle.toLowerCase());store('seen','readwrite',s=>s.put(true,handle.toLowerCase())).catch(()=>{});
  $('name').textContent=name;$('handle').textContent='@'+handle;
@@ -49,3 +49,16 @@ if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catc
 
 $('save').onclick=async()=>{if(!current)return;try{await store('saved','readwrite',s=>s.put(current,current[1].toLowerCase()));$('status').textContent='Kaydedildi'}catch{$('status').textContent='Kayıt başarısız'}};
 $('saved').onclick=async()=>{const list=$('list');list.replaceChildren();try{for(const [name,h] of await store('saved','readonly',s=>s.getAll())){const a=document.createElement('a');a.textContent=name;a.href='https://www.instagram.com/'+encodeURIComponent(h)+'/';a.target='_blank';a.rel='noopener noreferrer';list.append(a)}}catch{list.textContent='Kayıtlar okunamadı'}};
+
+const groups=[['Güzellik','✧','güzellik tırnak nail manikür pedikür beauty kuaför'],['Spor','◇','spor fitness pilates yoga gym tenis'],['Sanat','◉','sanat art resim müze atölye'],['Müzik','♫','müzik music konser'],['Dans','♧','dans dance bale ballet'],['Kahve','☕','kahve coffee cafe kafe'],['Eğitim','▱','eğitim kurs akademi okul'],['Moda','♢','moda fashion butik'],['Etkinlik','▦','etkinlik festival event']];
+const selected=new Set();
+const norm=x=>x.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i');
+function matches(row){const s=norm(row.join(' '));const q=norm($('search').value.trim());return (!q||q.split(/\s+/).every(w=>s.includes(w)))&&(!selected.size||groups.some(([name,icon,words])=>selected.has(name)&&norm(words).split(' ').some(w=>s.includes(w))))}
+function reset(){if(!manifest||busy)return;remaining=[...manifest.shards];pool=[];$('card').hidden=true;$('list').replaceChildren();$('status').textContent='Keşfetmeye hazır';}
+for(const [name,icon] of groups){const b=document.createElement('button');const i=document.createElement('span');i.textContent=icon;b.append(i,document.createTextNode(name));b.setAttribute('aria-pressed','false');b.onclick=()=>{if(busy)return;selected.has(name)?selected.delete(name):selected.add(name);b.setAttribute('aria-pressed',String(selected.has(name)));reset()};$('categories').append(b)}
+$('search').oninput=reset;
+$('all').onclick=()=>{if(busy)return;selected.clear();$('search').value='';for(const b of $('categories').children)b.setAttribute('aria-pressed','false');reset()};
+$('fresh').onclick=()=>{reset();next()};
+$('home').onclick=reset;
+$('districts').onclick=()=>{$('list').textContent='İlçe verileri katalogla eşleştirildiğinde burada gösterilecek.'};
+$('settings').onclick=()=>{$('list').textContent='Keşif geçmişi ve favoriler bu cihazda saklanır.'};

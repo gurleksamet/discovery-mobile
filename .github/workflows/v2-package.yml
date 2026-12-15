@@ -1,0 +1,32 @@
+name: Discovery v2 package
+on:
+  push:
+    branches: [discovery-v2]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: discovery-v2-package
+  cancel-in-progress: true
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python engine/build.py
+      - run: python -m unittest discover -s engine -p 'test_*.py'
+      - run: python engine/benchmark.py
+      - run: node --check v2/app.js && node --check v2/sw.js
+      - run: |
+          mkdir -p release
+          cp -r v2 catalog release/
+          cp profiles.json release/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: discovery-v2-tested-package
+          path: release/
+          retention-days: 7

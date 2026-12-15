@@ -16,7 +16,7 @@ async function migrate(){
  });
  localStorage.setItem('discoveryV2Migrated','1');
 }
-async function json(url){const r=await fetch(url);if(!r.ok)throw Error('HTTP '+r.status);return r.json()}
+async function json(url){const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json()}
 async function shard(s){
  if(s.local)return s.local;
  const r=await fetch(new URL(s.path,base));if(!r.ok)throw Error('Shard unavailable');
@@ -46,7 +46,7 @@ async function init(){
  catch(e){$('status').textContent='Hesaplar şu anda yüklenemiyor.'}
 }
 $('next').onclick=()=>{if(!selected.size){$('status').textContent='Önce bir kategori seç.';return}next()}; $('skip').onclick=next;
-$('research').onclick=()=>{const list=$('list');list.replaceChildren();$('card').hidden=true;const h=document.createElement('h2');h.textContent='Yeni hesaplar';const p=document.createElement('p');p.textContent='Yeni hesap bulma özelliği çok yakında.';list.append(h,p);list.scrollIntoView({block:'nearest'})};
+$('research').onclick=async()=>{if(busy)return;busy=true;$('research').disabled=true;const list=$('list');list.replaceChildren();$('card').hidden=true;const heading=document.createElement('h2');heading.textContent='Yeni hesaplar';const note=document.createElement('p');note.textContent='Katalog güncelleniyor…';list.append(heading,note);try{const [rows,meta]=await Promise.all([json(new URL('../profiles.json',location.href)),json(new URL('./catalog-metadata.json',location.href)).catch(()=>metadata)]);metadata=meta;const unique=[...new Map(rows.map(r=>[r[1].toLowerCase(),r])).values()];manifest={total:unique.length,shards:[{local:unique}]};remaining=[...manifest.shards];pool=[];current=null;const fresh=unique.filter(eligible).filter(r=>!district||norm(metadata[r[1].toLowerCase()]?.district||'')===norm(district)||norm(r[0]).includes(norm(district))).filter(r=>!seen.has(r[1].toLowerCase())).reverse();counts();note.textContent=fresh.length+' henüz keşfetmediğin hesap · Katalog kontrolü: '+new Date().toLocaleString('tr-TR');for(const row of fresh){const [name,handle]=row;const item=document.createElement('div');item.className='search-result';const a=document.createElement('a');a.href='https://www.instagram.com/'+encodeURIComponent(handle)+'/';a.target='_blank';a.rel='noopener noreferrer';const title=document.createElement('strong');title.textContent=name;const sub=document.createElement('small');sub.textContent='@'+handle+' · '+groups.filter(g=>inCategory(row,g[0])).map(g=>g[0]).join(' · ');a.append(title,sub);const save=document.createElement('button');save.textContent='♡';save.setAttribute('aria-label','Favorilere ekle: '+name);save.onclick=async()=>{try{await store('saved','readwrite',s=>s.put(row,handle.toLowerCase()));save.textContent='♥'}catch{save.textContent='!'}};item.append(a,save);list.append(item)}if(!fresh.length)note.textContent='Henüz yeni hesap yok. Daha sonra tekrar kontrol et.'}catch{note.textContent='Katalog güncellenemedi. Tekrar dene.'}finally{busy=false;$('research').disabled=false;list.scrollIntoView({block:'nearest'})}};
 init();
 
 

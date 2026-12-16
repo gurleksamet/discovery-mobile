@@ -3739,5 +3739,124 @@
       "scope": "district_candidate",
       "category_assigned": true
     }
+  },
+  "_lotuspilatess": {
+    "district": "Güngören",
+    "categories": [
+      "Spor"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://gungorenpilates.com.tr/iletisim/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "studiopuntopilates": {
+    "district": "Güngören",
+    "categories": [
+      "Spor"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://hobile.co/isletme/studio-punto-pilates-gungoren"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "healthstationstudyo": {
+    "district": "Kağıthane",
+    "categories": [
+      "Spor"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.healthstationtr.com/p/kagthane-pilates-hakkmzda-ve-bilgiler.html"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "busradoganpilates": {
+    "district": "Kağıthane",
+    "categories": [
+      "Spor"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://hobile.co/isletme/busra-dogan-pilates-studyo-kagithane"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "fatmapilatestudio": {
+    "district": "Çatalca",
+    "categories": [
+      "Spor"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/catalca/fatma-isik-pilates-studio/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "pilasispilates": {
+    "district": "Çatalca",
+    "categories": [
+      "Spor"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://hobile.co/isletme/pilasis-pilates-studyo-catalca"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "alestapilates": {
+    "district": "Kağıthane",
+    "categories": [
+      "Spor"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://ilcemde.com/spor-salonu/istanbul/kagithane/alesta-pilates-studio/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   }
 }

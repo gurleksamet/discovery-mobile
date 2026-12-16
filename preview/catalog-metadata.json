@@ -3858,5 +3858,311 @@
       "scope": "district_candidate",
       "category_assigned": true
     }
+  },
+  "pinarcakinailstudio": {
+    "district": "Çatalca",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/catalca/pinar-caki-nail-studio/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "pilatesdidemstudio": {
+    "district": "Sultangazi",
+    "categories": [
+      "Spor"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://hobile.co/isletme/didem-reformer-pilates-studio-sultangazi"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "umaipilates": {
+    "district": "Esenler",
+    "categories": [
+      "Spor"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.umai.com.tr/iletisim/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "ozgegelirpilates": {
+    "district": "Sultangazi",
+    "categories": [
+      "Spor"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://hobile.co/isletme/ozge-gelir-pilates-studyo-sultangazi"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "yagmuroykubeauty": {
+    "district": "Kağıthane",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/protez-tirnak-salonlari/kagithane/yagmur-oyku-beauty/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "tubalissbeauty": {
+    "district": "Esenler",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenler/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "elithrabeauty.nailbar": {
+    "district": "Esenler",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenler/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "eminearslanguzellikestetik": {
+    "district": "Esenler",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenler/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "lider_estetik_guzellik": {
+    "district": "Esenler",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenler/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "omerakcaypalace": {
+    "district": "Esenler",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenler/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "yelindanailstudio": {
+    "district": "Esenler",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenler/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "egesguzelliksalonu": {
+    "district": "Sultangazi",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/sultangazi/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "marjinalguzellikk": {
+    "district": "Sultangazi",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/sultangazi/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "zehracelikguzellik": {
+    "district": "Sultangazi",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/sultangazi/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "lenasacveguzellik": {
+    "district": "Sultangazi",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/sultangazi/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "chris.guzellikk": {
+    "district": "Sultangazi",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/sultangazi/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "pozguzellik": {
+    "district": "Sultangazi",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/sultangazi/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "incierogluguzellikestetik": {
+    "district": "Sultangazi",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/sultangazi/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   }
 }

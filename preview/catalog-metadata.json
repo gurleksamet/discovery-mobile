@@ -4776,5 +4776,29 @@
       "https://estebul.com/lazer-epilasyon-merkezleri/zeytinburnu/"
     ],
     "checked_at": "2026-12-16"
+  },
+  "americanbricks": {
+    "status": "candidate",
+    "categories": [
+      "Dans"
+    ],
+    "district": "Silivri",
+    "source": "https://americanbrickstore.com/brands/"
+  },
+  "americanbrickstore.com": {
+    "status": "candidate",
+    "categories": [
+      "Dans"
+    ],
+    "district": "Silivri",
+    "source": "https://americanbrickstore.com/brands/"
+  },
+  "fotmobapp": {
+    "status": "candidate",
+    "categories": [
+      "Etkinlik"
+    ],
+    "district": "Beşiktaş",
+    "source": "https://www.instagram.com/fotmobapp/"
   }
 }

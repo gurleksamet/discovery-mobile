@@ -4164,5 +4164,175 @@
       "scope": "district_candidate",
       "category_assigned": true
     }
+  },
+  "balpilatess": {
+    "district": "Eyüpsultan",
+    "categories": [
+      "Spor"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://hobile.co/isletme/bal-pilates-eyupsultan-eyupsultan"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "fyapilates": {
+    "district": "Eyüpsultan",
+    "categories": [
+      "Spor"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://hobile.co/isletme/fya-pilates-yoga-studio-eyupsultan"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "wellnesspilatess": {
+    "district": "Eyüpsultan",
+    "categories": [
+      "Spor"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://sagenearby.com/tr/detail/wellness-pilates-merkezi"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "novaapilates": {
+    "district": "Eyüpsultan",
+    "categories": [
+      "Spor"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://firmaa.com.tr/firma/nova-pilates-veysel-karani-eyupsultan"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "triogokturk": {
+    "district": "Eyüpsultan",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://ilcemde.com/guzellik/istanbul/eyupsultan/trio-kuafor-guzellik-salonu-gokturk/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "y.sbeautylounge": {
+    "district": "Eyüpsultan",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.gokturkdergisi.com/yasemin-san-yenilenen-yuzu-ile-tekrardan-sizlerle"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "sezerdenizofficial": {
+    "district": "Eyüpsultan",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://www.gokturkdergisi.com/gokturkte-guzellik-ve-bakimin-tek-adresi-yasemin-san-sezer-deniz-kuafor/amp"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "polee.dancee": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Dans"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://hobile.co/isletme/the-pole-dance-beylikduzu-beylikduzu"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "jadedans": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Dans"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://hobile.co/isletme/jade-dans-beylikduzu-kubist-park-beylikduzu"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "tango_ilusion": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Dans"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://hobile.co/isletme/tango-ilusion-dans-okulu-beylikduzu"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   }
 }

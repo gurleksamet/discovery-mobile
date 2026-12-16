@@ -4968,5 +4968,21 @@
       "https://estebul.com/guzellik-salonlari/arnavutkoy/merkez-mahallesi/"
     ],
     "checked_at": "2026-12-17"
+  },
+  "fatihbelediye": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Fatih",
+    "source": "https://www.fatih.bel.tr/en"
+  },
+  "mergun_turan": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Fatih",
+    "source": "https://www.fatih.bel.tr/en"
   }
 }

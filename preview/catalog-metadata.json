@@ -4334,5 +4334,73 @@
       "scope": "district_candidate",
       "category_assigned": true
     }
+  },
+  "zeynepcopurbeauty": {
+    "district": "Bakırköy",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/bakirkoy/zeynep-copur-beauty/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "duyguhelvacibeauty": {
+    "district": "Beşiktaş",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/besiktas/duygu-helvaci-beauty/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "este.rose": {
+    "district": "Şişli",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/sisli/este-rose-guzellik-merkezi/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "olenaorbey": {
+    "district": "Bakırköy",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/lazer-epilasyon-merkezleri/bakirkoy/olena-orbey-guzellik-salonu/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   }
 }

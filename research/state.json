@@ -3,7 +3,7 @@
   "completedQueries": 0,
   "lastSuccessfulRun": "2026-12-15T17:36:34.695Z",
   "totalAdded": 70,
-  "osmCursor": 22,
+  "osmCursor": 23,
   "lastRun": {
     "added": 0,
     "completed": 25,
@@ -12,13 +12,8 @@
     "targetMet": false,
     "errors": [
       {
-        "district": "Silivri",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: Error: HTTP 502 # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: OSM3S Response The data included in this document is from www.openstreetmap.org. The data is made available under ODbL. Error : runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7",
-        "partial": true
-      },
-      {
         "district": "Sultangazi",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: TimeoutError: The operation was aborted due to timeout; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: OSM3S Response The data included in this document is from www.openstreetmap.org. The data is made available under ODbL. Error : runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7",
         "partial": true
       },
       {
@@ -27,12 +22,12 @@
         "partial": true
       },
       {
-        "district": "Sarıyer",
+        "district": "Zeytinburnu",
         "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
         "partial": true
       },
       {
-        "district": "Zeytinburnu",
+        "district": "Silivri",
         "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
         "partial": true
       },
@@ -102,13 +97,8 @@
         "partial": true
       },
       {
-        "district": "Esenyurt",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
-        "partial": true
-      },
-      {
         "district": "Eyüpsultan",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "error": "overpass: Error: https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: OSM3S Response The data included in this document is from www.openstreetmap.org. The data is made available under ODbL. Error : runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7; https://overpass-api.de/api/interpreter: temporary cooldown",
         "partial": true
       },
       {
@@ -135,23 +125,20 @@
         "district": "Küçükçekmece",
         "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
         "partial": true
+      },
+      {
+        "district": "Sarıyer",
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       }
     ],
     "districtResults": [
-      {
-        "district": "Silivri",
-        "found": 0,
-        "added": 0,
-        "sourceFailures": [
-          "overpass: Error: https://overpass-api.de/api/interpreter: Error: HTTP 502 # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: OSM3S Response The data included in this document is from www.openstreetmap.org. The data is made available under ODbL. Error : runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7"
-        ]
-      },
       {
         "district": "Sultangazi",
         "found": 0,
         "added": 0,
         "sourceFailures": [
-          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+          "overpass: Error: https://overpass-api.de/api/interpreter: TimeoutError: The operation was aborted due to timeout; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: OSM3S Response The data included in this document is from www.openstreetmap.org. The data is made available under ODbL. Error : runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7"
         ]
       },
       {
@@ -163,7 +150,7 @@
         ]
       },
       {
-        "district": "Sarıyer",
+        "district": "Zeytinburnu",
         "found": 0,
         "added": 0,
         "sourceFailures": [
@@ -171,7 +158,7 @@
         ]
       },
       {
-        "district": "Zeytinburnu",
+        "district": "Silivri",
         "found": 0,
         "added": 0,
         "sourceFailures": [
@@ -284,18 +271,16 @@
       },
       {
         "district": "Esenyurt",
-        "found": 0,
+        "found": 4,
         "added": 0,
-        "sourceFailures": [
-          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
-        ]
+        "sourceFailures": []
       },
       {
         "district": "Eyüpsultan",
         "found": 0,
         "added": 0,
         "sourceFailures": [
-          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+          "overpass: Error: https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: OSM3S Response The data included in this document is from www.openstreetmap.org. The data is made available under ODbL. Error : runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7; https://overpass-api.de/api/interpreter: temporary cooldown"
         ]
       },
       {
@@ -337,17 +322,24 @@
         "sourceFailures": [
           "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
         ]
+      },
+      {
+        "district": "Sarıyer",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
       }
     ],
-    "at": "2026-12-16T08:31:28.198Z",
+    "at": "2026-12-16T19:28:09.183Z",
     "outcome": "partial_source_failure"
   },
   "retryDistricts": [
-    "Silivri",
     "Sultangazi",
     "Şişli",
-    "Sarıyer",
     "Zeytinburnu",
+    "Silivri",
     "Arnavutköy",
     "Avcılar",
     "Bağcılar",
@@ -361,14 +353,14 @@
     "Büyükçekmece",
     "Çatalca",
     "Esenler",
-    "Esenyurt",
     "Eyüpsultan",
     "Fatih",
     "Gaziosmanpaşa",
     "Güngören",
     "Kağıthane",
-    "Küçükçekmece"
+    "Küçükçekmece",
+    "Sarıyer"
   ],
   "lastProductiveRun": "2026-12-15T17:36:34.695Z",
-  "lastSourceSuccess": "2026-12-16T08:31:28.198Z"
+  "lastSourceSuccess": "2026-12-16T19:28:09.183Z"
 }

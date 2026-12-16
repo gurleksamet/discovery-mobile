@@ -2171,7 +2171,9 @@
     ],
     "status": "pending",
     "link_verified": false,
-    "evidence": [],
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenyurt/"
+    ],
     "light_review": {
       "format_valid": true,
       "scope": "district_candidate",
@@ -4395,6 +4397,210 @@
     "link_verified": false,
     "evidence": [
       "https://estebul.com/lazer-epilasyon-merkezleri/bakirkoy/olena-orbey-guzellik-salonu/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "neuguzellikesenyurtt": {
+    "district": "Esenyurt",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenyurt/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "ozgeaktasbeauty": {
+    "district": "Esenyurt",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenyurt/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "gizemdenizbeauty": {
+    "district": "Esenyurt",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenyurt/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "beyazinciguzellikesenyurt": {
+    "district": "Esenyurt",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenyurt/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "deryaoralguzellik": {
+    "district": "Esenyurt",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenyurt/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "esenplusguzellik": {
+    "district": "Esenyurt",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenyurt/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "duyguozkanbeauty": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/beylikduzu/duygu-ozkan-beauty-guzellik-salonu/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "nurla_guzellik": {
+    "district": "Esenyurt",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenyurt/nuray-kaya-nurla-guzellik/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "nazbeauty.istanbul": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/beylikduzu/naz-beauty-guzellik-merkezi/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "azurhairstudio": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/beylikduzu/azur-hair-studio/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "dorukogluguzellik": {
+    "district": "Beylikdüzü",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/zayiflama-merkezleri/beylikduzu/dorukoglu-guzellik-beylikduzu-guzellik-salonu/"
+    ],
+    "checked_at": "2026-12-16",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "eceguzelliksalonu_44": {
+    "district": "Esenyurt",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenyurt/ece-guzellik-salonu/"
     ],
     "checked_at": "2026-12-16",
     "light_review": {

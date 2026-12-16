@@ -4608,5 +4608,77 @@
       "scope": "district_candidate",
       "category_assigned": true
     }
+  },
+  "1267233311582177": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Bakırköy",
+    "source": "https://help.instagram.com/1267233311582177/"
+  },
+  "760602221058803": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Bakırköy",
+    "source": "https://help.instagram.com/760602221058803"
+  },
+  "best": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Bakırköy",
+    "source": "https://creators.instagram.com/best-practices"
+  },
+  "blog": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Bakırköy",
+    "source": "https://about.instagram.com/blog/announcements/instagram-tv-app/"
+  },
+  "fanatikcomtr": {
+    "status": "candidate",
+    "categories": [
+      "Dans"
+    ],
+    "district": "Beşiktaş",
+    "source": "https://www.fanatik.com.tr/takim/besiktas/futbol/"
+  },
+  "features": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Bakırköy",
+    "source": "https://about.instagram.com/features/instagram-plus/"
+  },
+  "live": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Bakırköy",
+    "source": "https://creators.instagram.com/live"
+  },
+  "obj": {
+    "status": "candidate",
+    "categories": [
+      "Moda"
+    ],
+    "district": "Küçükçekmece",
+    "source": "https://www.instagram.com/obj/"
+  },
+  "oleobrigado": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Eyüpsultan",
+    "source": "https://www.instagram.com/oleobrigado/"
   }
 }

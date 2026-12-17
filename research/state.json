@@ -3,7 +3,7 @@
   "completedQueries": 0,
   "lastSuccessfulRun": "2026-12-15T17:36:34.695Z",
   "totalAdded": 70,
-  "osmCursor": 23,
+  "osmCursor": 24,
   "lastRun": {
     "added": 0,
     "completed": 25,
@@ -12,13 +12,8 @@
     "targetMet": false,
     "errors": [
       {
-        "district": "Sultangazi",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: TimeoutError: The operation was aborted due to timeout; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: OSM3S Response The data included in this document is from www.openstreetmap.org. The data is made available under ODbL. Error : runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7",
-        "partial": true
-      },
-      {
         "district": "Şişli",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: TimeoutError: The operation was aborted due to timeout; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: OSM3S Response The data included in this document is from www.openstreetmap.org. The data is made available under ODbL. Error : runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7",
         "partial": true
       },
       {
@@ -27,12 +22,12 @@
         "partial": true
       },
       {
-        "district": "Silivri",
+        "district": "Arnavutköy",
         "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
         "partial": true
       },
       {
-        "district": "Arnavutköy",
+        "district": "Sultangazi",
         "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
         "partial": true
       },
@@ -97,8 +92,13 @@
         "partial": true
       },
       {
+        "district": "Esenyurt",
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
+      },
+      {
         "district": "Eyüpsultan",
-        "error": "overpass: Error: https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: OSM3S Response The data included in this document is from www.openstreetmap.org. The data is made available under ODbL. Error : runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7; https://overpass-api.de/api/interpreter: temporary cooldown",
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
         "partial": true
       },
       {
@@ -130,23 +130,20 @@
         "district": "Sarıyer",
         "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
         "partial": true
+      },
+      {
+        "district": "Silivri",
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       }
     ],
     "districtResults": [
-      {
-        "district": "Sultangazi",
-        "found": 0,
-        "added": 0,
-        "sourceFailures": [
-          "overpass: Error: https://overpass-api.de/api/interpreter: TimeoutError: The operation was aborted due to timeout; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: OSM3S Response The data included in this document is from www.openstreetmap.org. The data is made available under ODbL. Error : runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7"
-        ]
-      },
       {
         "district": "Şişli",
         "found": 0,
         "added": 0,
         "sourceFailures": [
-          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+          "overpass: Error: https://overpass-api.de/api/interpreter: TimeoutError: The operation was aborted due to timeout; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: OSM3S Response The data included in this document is from www.openstreetmap.org. The data is made available under ODbL. Error : runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7"
         ]
       },
       {
@@ -158,7 +155,7 @@
         ]
       },
       {
-        "district": "Silivri",
+        "district": "Arnavutköy",
         "found": 0,
         "added": 0,
         "sourceFailures": [
@@ -166,7 +163,7 @@
         ]
       },
       {
-        "district": "Arnavutköy",
+        "district": "Sultangazi",
         "found": 0,
         "added": 0,
         "sourceFailures": [
@@ -271,16 +268,18 @@
       },
       {
         "district": "Esenyurt",
-        "found": 4,
+        "found": 0,
         "added": 0,
-        "sourceFailures": []
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
       },
       {
         "district": "Eyüpsultan",
         "found": 0,
         "added": 0,
         "sourceFailures": [
-          "overpass: Error: https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: OSM3S Response The data included in this document is from www.openstreetmap.org. The data is made available under ODbL. Error : runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7; https://overpass-api.de/api/interpreter: temporary cooldown"
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
         ]
       },
       {
@@ -330,17 +329,24 @@
         "sourceFailures": [
           "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
         ]
+      },
+      {
+        "district": "Silivri",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
       }
     ],
-    "at": "2026-12-16T19:28:09.183Z",
+    "at": "2026-12-17T01:25:41.692Z",
     "outcome": "partial_source_failure"
   },
   "retryDistricts": [
-    "Sultangazi",
     "Şişli",
     "Zeytinburnu",
-    "Silivri",
     "Arnavutköy",
+    "Sultangazi",
     "Avcılar",
     "Bağcılar",
     "Bahçelievler",
@@ -353,14 +359,178 @@
     "Büyükçekmece",
     "Çatalca",
     "Esenler",
+    "Esenyurt",
     "Eyüpsultan",
     "Fatih",
     "Gaziosmanpaşa",
     "Güngören",
     "Kağıthane",
     "Küçükçekmece",
-    "Sarıyer"
+    "Sarıyer",
+    "Silivri"
   ],
   "lastProductiveRun": "2026-12-15T17:36:34.695Z",
-  "lastSourceSuccess": "2026-12-16T19:28:09.183Z"
+  "lastSourceSuccess": "2026-12-17T01:25:41.692Z",
+  "sourceHealth": {
+    "Şişli": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:24:53.872Z"
+    },
+    "Zeytinburnu": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:24:55.950Z"
+    },
+    "Arnavutköy": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:24:57.877Z"
+    },
+    "Sultangazi": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:24:59.663Z"
+    },
+    "Avcılar": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:01.847Z"
+    },
+    "Bağcılar": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:03.818Z"
+    },
+    "Bahçelievler": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:06.745Z"
+    },
+    "Bakırköy": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:08.573Z"
+    },
+    "Başakşehir": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:10.545Z"
+    },
+    "Bayrampaşa": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:12.350Z"
+    },
+    "Beşiktaş": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:14.471Z"
+    },
+    "Beylikdüzü": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:16.232Z"
+    },
+    "Beyoğlu": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:18.028Z"
+    },
+    "Büyükçekmece": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:19.849Z"
+    },
+    "Çatalca": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:21.817Z"
+    },
+    "Esenler": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:23.813Z"
+    },
+    "Esenyurt": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:25.646Z"
+    },
+    "Eyüpsultan": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:27.485Z"
+    },
+    "Fatih": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:30.783Z"
+    },
+    "Gaziosmanpaşa": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:32.739Z"
+    },
+    "Güngören": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:34.622Z"
+    },
+    "Kağıthane": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:36.375Z"
+    },
+    "Küçükçekmece": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:38.194Z"
+    },
+    "Sarıyer": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:39.965Z"
+    },
+    "Silivri": {
+      "attempts": 1,
+      "failures": 1,
+      "added": 0,
+      "lastAttempt": "2026-12-17T01:25:41.690Z"
+    }
+  },
+  "endpointHealth": {
+    "https://overpass-api.de/api/interpreter": {
+      "until": 1797470750453,
+      "failures": 1
+    },
+    "https://overpass.private.coffee/api/interpreter": {
+      "until": 1797470752870,
+      "failures": 1
+    }
+  }
 }

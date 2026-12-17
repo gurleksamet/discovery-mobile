@@ -7,7 +7,8 @@
     "Remove expired or cancelled events; respect organizer rules",
     "Prioritize free RSVP and no admission fee; distinguish required purchases and unknown prices.",
     "Reject conditional companion or verified-member invitation requirements; exclude Kadıköy and Üsküdar. Prefer primary organizer price over aggregator price; unknown or conflicting price is not free. Membership approval and sold-out status must be checked.",
-    "Keep organizer sources permanently even when individual events expire or sell out. Track recurring social sports, post-run coffee, walks, social cycling, board games, conversation and dance communities; verify each actual session rather than extrapolating weekly dates. Prioritize free and open solo participation."
+    "Keep organizer sources permanently even when individual events expire or sell out. Track recurring social sports, post-run coffee, walks, social cycling, board games, conversation and dance communities; verify each actual session rather than extrapolating weekly dates. Prioritize free and open solo participation.",
+    "For every event independently verify the organizer's public Instagram profile using official or corroborated sources. Store its URL in event.instagram; never substitute ticket URL or aggregator account. Preserve separate registration URL. If uncertain omit Instagram and recheck later."
   ],
   "sources": [
     {
@@ -130,6 +131,30 @@
       "name": "REBORN resmi",
       "url": "https://reborn-club.com/",
       "status": "monitor"
+    },
+    {
+      "name": "REBORN Instagram",
+      "url": "https://www.instagram.com/rebornclubb/",
+      "status": "monitor",
+      "evidence": "https://reborn-club.com/"
+    },
+    {
+      "name": "Today Run Club Instagram",
+      "url": "https://www.instagram.com/todayrunclub/",
+      "status": "monitor",
+      "evidence": "https://todayrunclub.com/iletisim/"
+    },
+    {
+      "name": "RunZone5 Instagram",
+      "url": "https://www.instagram.com/runnzone5/",
+      "status": "monitor",
+      "evidence": "https://kosu.co/kosu-gruplari/run-zone-5/"
+    },
+    {
+      "name": "Beyfit Instagram",
+      "url": "https://www.instagram.com/beyfit_run/",
+      "status": "monitor",
+      "evidence": "https://kosu.co/kosu-gruplari/beyfit-run/"
     }
   ]
 }

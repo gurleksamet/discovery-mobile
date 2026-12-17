@@ -218,6 +218,13 @@
       "url": "https://www.atolye101.com/etkinlikler?category=seramik&city=istanbul",
       "status": "monitor",
       "notes": "Etkinlik bazında konum, yetişkin ve bireysel katılım ile açık kayıt doğrulanmalı."
+    },
+    {
+      "name": "İBB Kültür İstanbul",
+      "url": "https://kultur.istanbul/",
+      "status": "monitor",
+      "evidence": "https://kultur.istanbul/etkinlik/yetiskin-atolyeleri/",
+      "notes": "Resmi etkinlik takvimi; yetişkin atölyeleri, açık kayıt ve ilçe doğrulaması."
     }
   ]
 }

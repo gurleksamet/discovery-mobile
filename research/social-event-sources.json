@@ -6,7 +6,8 @@
     "Future dated, specific event, verify open registration and location before publishing",
     "Remove expired or cancelled events; respect organizer rules",
     "Prioritize free RSVP and no admission fee; distinguish required purchases and unknown prices.",
-    "Reject conditional companion or verified-member invitation requirements; exclude Kadıköy and Üsküdar. Prefer primary organizer price over aggregator price; unknown or conflicting price is not free. Membership approval and sold-out status must be checked."
+    "Reject conditional companion or verified-member invitation requirements; exclude Kadıköy and Üsküdar. Prefer primary organizer price over aggregator price; unknown or conflicting price is not free. Membership approval and sold-out status must be checked.",
+    "Keep organizer sources permanently even when individual events expire or sell out. Track recurring social sports, post-run coffee, walks, social cycling, board games, conversation and dance communities; verify each actual session rather than extrapolating weekly dates. Prioritize free and open solo participation."
   ],
   "sources": [
     {
@@ -69,6 +70,51 @@
       "url": "https://palaner.com/events/meetup-f86eea42e2",
       "status": "candidate",
       "notes": "Fiyat çelişkisi görüldü; birincil kaynaktan doğrula."
+    },
+    {
+      "name": "RunClub İstanbul",
+      "url": "https://run-club.app/running-clubs/istanbul",
+      "status": "monitor"
+    },
+    {
+      "name": "RunningCrews İstanbul",
+      "url": "https://runningcrews.com/run-clubs/istanbul",
+      "status": "monitor"
+    },
+    {
+      "name": "REBORN",
+      "url": "https://reborn-club.com/tr",
+      "status": "monitor"
+    },
+    {
+      "name": "RE-SET",
+      "url": "https://hareketibul.com/kulup/re-set-running-club",
+      "status": "monitor"
+    },
+    {
+      "name": "Runarchy",
+      "url": "https://hareketibul.com/kulup/runarchy-running-club",
+      "status": "monitor"
+    },
+    {
+      "name": "Today Run Club",
+      "url": "https://todayrunclub.com/haftalik-kosular/",
+      "status": "monitor"
+    },
+    {
+      "name": "Bilgi Running",
+      "url": "https://bilgirunning.com/",
+      "status": "monitor"
+    },
+    {
+      "name": "No Reason Co.",
+      "url": "https://advenway.com/en/running-clubs/no-reason-co/",
+      "status": "monitor"
+    },
+    {
+      "name": "Hareketibul",
+      "url": "https://hareketibul.com/",
+      "status": "monitor"
     }
   ]
 }

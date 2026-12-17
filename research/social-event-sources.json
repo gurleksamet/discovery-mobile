@@ -1,0 +1,46 @@
+{
+  "updated": "2026-12-17",
+  "rules": [
+    "European Istanbul only",
+    "Adults, solo admission including men, no required companion",
+    "Future dated, specific event, verify open registration and location before publishing",
+    "Remove expired or cancelled events; respect organizer rules"
+  ],
+  "sources": [
+    {
+      "name": "Timeleft",
+      "url": "https://timeleft.com/istanbul/",
+      "status": "monitor"
+    },
+    {
+      "name": "Meetup sosyal",
+      "url": "https://beta2.meetup.com/find/tr--istanbul/meet-new-friends/",
+      "status": "monitor"
+    },
+    {
+      "name": "Meetup dil",
+      "url": "https://www.meetup.com/find/tr--istanbul/language-exchange/",
+      "status": "monitor"
+    },
+    {
+      "name": "Yabangee",
+      "url": "https://www.biletimgo.com/organizator/yabangee-2258",
+      "status": "monitor"
+    },
+    {
+      "name": "Smileys",
+      "url": "https://smileyscommunity.com/app/istanbul/events",
+      "status": "monitor"
+    },
+    {
+      "name": "CityInEurope",
+      "url": "https://cityineurope.com/",
+      "status": "monitor"
+    },
+    {
+      "name": "Istanbul Community",
+      "url": "https://www.meetup.com/istanbul-community-for-foreigners-english-speakers/",
+      "status": "monitor"
+    }
+  ]
+}

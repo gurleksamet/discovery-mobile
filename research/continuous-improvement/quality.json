@@ -1,0 +1,22 @@
+{
+  "updated": "2026-12-17",
+  "baseline": {
+    "districtAllowlist": false,
+    "explicitRegistrationStatus": false
+  },
+  "experiment": "Strict event rendering predicate",
+  "verified": {
+    "fixturesPassed": 8,
+    "fixturesTotal": 8,
+    "commit": "300317c48f966c68d1fd09aee1709d519e804441"
+  },
+  "limitations": [
+    "No browser/live verification",
+    "Executable test not persisted"
+  ],
+  "priority": [
+    "Persist regression tests",
+    "Navigation and theme checks"
+  ],
+  "handoff": "Catalog must supply evidence-backed open or not_required registrationStatus; unknown records are hidden, not deleted."
+}

@@ -98,5 +98,41 @@
     "status": "uncertain",
     "reason": "Official handle and district confirmed; live profile not verified",
     "checked_at": "2026-12-17T13:49:11+03:00"
+  },
+  {
+    "name": "Bluemoon Pilates",
+    "username": "bluemoon.pilates",
+    "district": "Esenyurt",
+    "category": "Pilates",
+    "source": "https://bluemoonpilatesstudio.com/iletisim",
+    "status": "uncertain",
+    "reason": "Business contact page confirms handle and district; live Instagram not verified"
+  },
+  {
+    "name": "Pilates House",
+    "username": "pilateshousse",
+    "district": "Büyükçekmece",
+    "category": "Pilates",
+    "source": "https://pilateshouse.com.tr/iletisim",
+    "status": "uncertain",
+    "reason": "Business contact page confirms handle and district; live Instagram not verified"
+  },
+  {
+    "name": "Slim Life Studio",
+    "username": "slimlifestudio",
+    "district": "Bakırköy",
+    "category": "Pilates",
+    "source": "https://slimlife.com.tr/pilates/iletisim/",
+    "status": "uncertain",
+    "reason": "Business contact page confirms handle and district; live Instagram not verified"
+  },
+  {
+    "name": "Slim Life Estetik",
+    "username": "slimlifeestetik",
+    "district": "Bakırköy",
+    "category": "Güzellik",
+    "source": "https://slimlife.com.tr/pilates/iletisim/",
+    "status": "uncertain",
+    "reason": "Business contact page confirms handle and district; live Instagram not verified"
   }
 ]

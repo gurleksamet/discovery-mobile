@@ -1,5 +1,8 @@
 name: Instagram link audit
 on:
+  push:
+    paths:
+      - '.github/workflows/instagram-link-audit.yml'
   workflow_dispatch:
   schedule:
     - cron: '10 * * * *'
@@ -11,7 +14,7 @@ concurrency:
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -20,7 +23,7 @@ jobs:
       - name: Validate and audit
         run: |
           python -m py_compile research/audit-instagram-links.py
-          python research/audit-instagram-links.py --limit 20 --delay 5
+          python research/audit-instagram-links.py --limit ${{ github.event_name == 'schedule' && '20' || '10000' }} --delay 5
       - name: Save evidence without overwriting concurrent changes
         run: |
           git config user.name "github-actions[bot]"

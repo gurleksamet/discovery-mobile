@@ -470,5 +470,22 @@
       "district": "Beyoğlu",
       "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
     }
+  },
+  {
+    "name": "Hürriyet",
+    "username": "hurriyetcomtr",
+    "district": "Beylikdüzü",
+    "category": "Sanat",
+    "source": "https://www.hurriyet.com.tr/haberleri/beylikduzu",
+    "status": "uncertain",
+    "reason": "News topic page does not establish business location or live profile",
+    "original_metadata": {
+      "status": "candidate",
+      "categories": [
+        "Sanat"
+      ],
+      "district": "Beylikdüzü",
+      "source": "https://www.hurriyet.com.tr/haberleri/beylikduzu"
+    }
   }
 ]

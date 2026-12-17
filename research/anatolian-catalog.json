@@ -1,0 +1,26 @@
+[
+  {
+    "profile": [
+      "Sinematek",
+      "SinematekSinemaEvi"
+    ],
+    "metadata": {
+      "district": "Kadıköy",
+      "categories": [
+        "Sanat"
+      ],
+      "status": "pending",
+      "link_verified": false,
+      "evidence": [
+        "https://sinematek.kadikoy.bel.tr/icerik/iletisim"
+      ],
+      "light_review": {
+        "format_valid": true,
+        "scope": "unknown",
+        "category_assigned": true
+      },
+      "checked_at": "2026-12-17"
+    },
+    "reason": "Official institution contact confirms Asian-side district"
+  }
+]

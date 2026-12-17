@@ -1,4 +1,7 @@
 const cooldown=new Map();
+const failuresByEndpoint=new Map();
+export function restoreSourceHealth(saved={}){for(const [key,value] of Object.entries(saved)){if(Number.isFinite(value.until)&&value.until>Date.now())cooldown.set(key,value.until);if(Number.isInteger(value.failures))failuresByEndpoint.set(key,value.failures);}}
+export function snapshotSourceHealth(){return Object.fromEntries([...new Set([...cooldown.keys(),...failuresByEndpoint.keys()])].map(key=>[key,{until:cooldown.get(key)||0,failures:failuresByEndpoint.get(key)||0}]));}
 let preferred=null;
 function retryDelay(value, now=Date.now()){
   if(value==null || !String(value).trim())return 60000;
@@ -10,7 +13,7 @@ let wikidataUntil=0;
 
 async function discoverOverpass(district) {
   if (!/^[\p{L}]+$/u.test(district)) throw new Error('Invalid district');
-  const query = '[out:json][timeout:25];area["name"="İstanbul"]["boundary"="administrative"]->.city;area(area.city)["name"="'+district+'"]["boundary"="administrative"]->.district;(nwr(area.district)["contact:instagram"];nwr(area.district)["instagram"];);out tags;';
+  const query = '[out:json][timeout:12];area["name"="İstanbul"]["boundary"="administrative"]->.city;area(area.city)["name"="'+district+'"]["boundary"="administrative"]->.district;(nwr(area.district)["contact:instagram"];nwr(area.district)["instagram"];);out tags;';
   let data;
   const errors=[];
   const endpoints=['https://overpass-api.de/api/interpreter','https://overpass.private.coffee/api/interpreter'];
@@ -18,7 +21,7 @@ async function discoverOverpass(district) {
   for(const endpoint of endpoints){
     if((cooldown.get(endpoint)||0)>Date.now()){errors.push(endpoint+': temporary cooldown');continue;}
     try{
-      const response=await fetch(endpoint,{method:'POST',body:new URLSearchParams({data:query}),headers:{'Accept':'application/json','User-Agent':'DiscoveryCatalog/1.0 (github.com/gurleksamet/discovery-mobile)'},signal:AbortSignal.timeout(32000)});
+      const response=await fetch(endpoint,{method:'POST',body:new URLSearchParams({data:query}),headers:{'Accept':'application/json','User-Agent':'DiscoveryCatalog/1.0 (github.com/gurleksamet/discovery-mobile)'},signal:AbortSignal.timeout(15000)});
       if(!response.ok){
         cooldown.set(endpoint,Date.now()+(response.status===403?24*60*60*1000:retryDelay(response.headers.get('Retry-After'))));
         throw new Error('HTTP '+response.status+' '+(await response.text()).slice(0,200));
@@ -29,9 +32,9 @@ async function discoverOverpass(district) {
       if(!Array.isArray(candidate.elements)||candidate.remark)throw new Error(candidate.remark||'Invalid response');
       data=candidate;
       preferred=endpoint;
-      cooldown.delete(endpoint);
+      cooldown.delete(endpoint); failuresByEndpoint.delete(endpoint);
       break;
-    }catch(e){errors.push(endpoint+': '+String(e)); cooldown.set(endpoint,Math.max(cooldown.get(endpoint)||0,Date.now()+60000)); if(preferred===endpoint)preferred=null; await new Promise(resolve=>setTimeout(resolve,3000));}
+    }catch(e){errors.push(endpoint+': '+String(e)); const failures=(failuresByEndpoint.get(endpoint)||0)+1; failuresByEndpoint.set(endpoint,failures); cooldown.set(endpoint,Math.max(cooldown.get(endpoint)||0,Date.now()+Math.min(3600000,60000*2**Math.min(failures-1,6)))); if(preferred===endpoint)preferred=null; await new Promise(resolve=>setTimeout(resolve,1000));}
   }
   if(!data)throw new Error(errors.join('; '));
   return (data.elements || []).flatMap(e => {

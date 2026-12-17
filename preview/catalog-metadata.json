@@ -4116,23 +4116,6 @@
       "category_assigned": true
     }
   },
-  "chris.guzellikk": {
-    "district": "Sultangazi",
-    "categories": [
-      "Güzellik"
-    ],
-    "status": "public_source_candidate",
-    "link_verified": false,
-    "evidence": [
-      "https://estebul.com/guzellik-salonlari/sultangazi/"
-    ],
-    "checked_at": "2026-12-16",
-    "light_review": {
-      "format_valid": true,
-      "scope": "district_candidate",
-      "category_assigned": true
-    }
-  },
   "pozguzellik": {
     "district": "Sultangazi",
     "categories": [
@@ -4397,23 +4380,6 @@
     "link_verified": false,
     "evidence": [
       "https://estebul.com/lazer-epilasyon-merkezleri/bakirkoy/olena-orbey-guzellik-salonu/"
-    ],
-    "checked_at": "2026-12-16",
-    "light_review": {
-      "format_valid": true,
-      "scope": "district_candidate",
-      "category_assigned": true
-    }
-  },
-  "neuguzellikesenyurtt": {
-    "district": "Esenyurt",
-    "categories": [
-      "Güzellik"
-    ],
-    "status": "public_source_candidate",
-    "link_verified": false,
-    "evidence": [
-      "https://estebul.com/guzellik-salonlari/esenyurt/"
     ],
     "checked_at": "2026-12-16",
     "light_review": {

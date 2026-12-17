@@ -43,10 +43,10 @@ state.osmCursor=attempted ? (start+(next<0?1:next))%config.districts.length : st
 state.retryDistricts=[...new Set([...errors.map(e=>e.district),...(state.retryDistricts||[]).filter(d=>!order.slice(0,attempted).includes(d))])];
 state.totalAdded=(state.totalAdded||0)+added;
 state.lastRun={added,completed,attempted,target,targetMet:added>=target,errors,districtResults,at:new Date().toISOString()};
-if(completed)state.lastSourceSuccess=state.lastRun.at;
+if(districtResults.some(r=>!r.sourceFailures.length))state.lastSourceSuccess=state.lastRun.at;
 if(added>0)state.lastSuccessfulRun=state.lastRun.at;
 if(added>0)state.lastProductiveRun=state.lastRun.at;
-state.lastRun.outcome=added>=target?'target_met':added>0?'partial_yield':completed?(errors.length?'partial_source_failure':'no_new_accounts'):'source_failure';
+state.lastRun.outcome=added>=target?'target_met':added>0?'partial_yield':districtResults.some(r=>!r.sourceFailures.length)?(errors.length?'partial_source_failure':'no_new_accounts'):'source_failure';
 write('../profiles.json',profiles);write('../preview/catalog-metadata.json',metadata);write('./state.json',state);
 state.endpointHealth=snapshotSourceHealth();write('./state.json',state);
 console.log(JSON.stringify(state.lastRun));

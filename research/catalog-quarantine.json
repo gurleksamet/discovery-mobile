@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Yeniden Sır Atölyesi",
+    "username": "yenidensir.atolye",
+    "district": "Beyoğlu",
+    "category": "Sanat",
+    "source": "https://kintsonar.com.tr/iletisim.html",
+    "status": "uncertain",
+    "reason": "Live Instagram profile not verified"
+  },
+  {
+    "name": "Şamot Galeri",
+    "username": "samotgaleri",
+    "district": "Beyoğlu",
+    "category": "Sanat",
+    "source": "https://vazoform.com.tr/iletisim.html",
+    "status": "uncertain",
+    "reason": "Live Instagram profile not verified"
+  },
+  {
+    "name": "4th Floor Ceramic",
+    "username": "4thfloorceramic",
+    "district": "Beyoğlu",
+    "category": "Sanat",
+    "source": "https://4thfloorceramic.com/iletisim/",
+    "status": "uncertain",
+    "reason": "Live Instagram profile not verified"
+  },
+  {
+    "name": "Tessera Atölye",
+    "username": "tesseraatolye",
+    "district": "Beyoğlu",
+    "category": "Sanat",
+    "source": "https://mozaikatolye.com.tr/iletisim.html",
+    "status": "uncertain",
+    "reason": "Live Instagram profile not verified"
+  },
+  {
+    "name": "Sırr Seramik",
+    "username": "sirrseramik",
+    "district": "Beşiktaş",
+    "category": "Sanat",
+    "source": "https://sirrseramik.com/tr/pages/contact",
+    "status": "uncertain",
+    "reason": "Live Instagram profile not verified"
+  },
+  {
+    "name": "Pera Glass Studio",
+    "username": "pera_cam_atolyesi",
+    "district": "Beyoğlu",
+    "category": "Sanat",
+    "source": "https://peracamatolyesi.com/pera-cam-atolyesi-iletisim-bilgileri/",
+    "status": "uncertain",
+    "reason": "Live Instagram profile not verified"
+  }
+]

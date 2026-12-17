@@ -1,0 +1,2527 @@
+{
+  "initialized_at": "2026-12-17T05:47:33+03:00",
+  "accounts": {
+    "iksv_istanbul": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "saloniksv": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "istanbulfilmfestivali_": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "istanbulcazfestivali": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "istanbulmuzikfestivali": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "istanbultiyatrofestivali": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "istanbulbienali": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "filmekimi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "kopru_bridge": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "kultur_istanbul": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "istkitapcisi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ibbtaksimsanat": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "harbiyeacikhava": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ibbfestivalpark": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ibbsporistanbul": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "salt_online": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "sinemateksinemaevi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "zezuworkshop": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "tirnakland": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "mozaikstudioistanbul": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "zenhobisanat": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "tirnaksanatibesiktas": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "nailuxece": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "su.beauty.nail": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "nailnissbar": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "deryabeautyyy": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "cerenail.studio": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "senailstudio_": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "istanbul.sanatatolyesi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "todayrunclub": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "kadir.way": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "runmorclub": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ottorunclub": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "creafitsportscenter": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "buntrainingclub": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "istanbulmodern": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "sakipsabancimuzesi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "arteristanbul": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "peramuzesi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "yerebatansarnici": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "miniaturkmuzesi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "serefiyesarnici": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "panorama1453": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "dijitaldeneyimmuzesi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "topkapiturkdunyasi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "avrasyagexpocenter": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "artia_atelier": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "kokluseramik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "carkvekil": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ressam.anne": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "kitkaatelier": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "dag.org.tr": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgidanskulubu": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgiespor": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgiunifitness": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgi.tiyatro": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgiyelken": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "dansadres": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "iusanatkulubu": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ikudanskulubu": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "kentsailing": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "kentargekulubu": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "kent.diplomasi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bigezet": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgimeditationclub": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgi_worldwide": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "wardersofbilgi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ateliersociall": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgili.patiler": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgisosyalsorumluluk": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgibilum": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgiconnect": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgisosyoloji": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "itfgastronomi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgiedebiyat": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "flyersofbilgiofficial": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgirobotics": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "medco.bilgi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgibusiness": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgienergyclub": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgiuni.ai": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgiligirisimciler": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgiunibjk": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bilgi.unigfb": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "uaunibilgi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "metaacademypilates": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "metarun.club": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ptstudioea": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "flowpilatesacademy": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "sancenail": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "etilersanatmerkezi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "danceorder": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "artem.sanat.akademisi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "pilatesocialclubtr": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "besiktasstudyo": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "beyazreformer": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "studio.marve": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "mavidansbaleokulu": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "atolyekerpic": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ciftliktekiatolye": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "eceminatolyesi_seramikkoyu": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "pigment.atelier": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "atmo_studi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "studio.pomodoro": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "sadecetenis": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "iksd.binicilik.kulubu": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "petracoffee": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "montagcoffee": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "coffeedepartment": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "beylikduzulotuspilatesstudio": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "gunespilatesstudio": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "feminhouse": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "pameliapilates": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "atagympilates": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "movastudiopilates": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "fitbalance.tr": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "simplepilates.studyo": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "sdrdance": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bam.danceacademy": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ewet_dans_kursu_beylikduzu": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "mydreamdancetr": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "danspoint": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "mimarobamuzikakademi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "sandoria.avcilar": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "kahvederyasibeylikdzu": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "danibutikpasta": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "modaipekce": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "moda_mixx": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bymehmetmodaevii": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "nesss_butik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "tepecikbaranmagazalari": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "noirpitcoffeeco": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "davidpeoplecoffeebalat": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "faw.coffee": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "kronotrop": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "coffeesapiens": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "normcoffee": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "rawsters": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "basaksehirbld": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "buyukcekmecebld": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "esenyurtbldys": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "kucukcekmecebelediye": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "angra_experience": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "angraexperience": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "fatihkultursanat": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "arnavutkoycocukatolyesi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "hknailstudiobeykent": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "beylikduzuproteztirnak_": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ebruergunguzellikmerkezi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "yeldaislekel": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "eliapilatesstudio": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "marinfitpilates.avcilar": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "lilapilatesbahcelievler": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "nilayyavuzpilates": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "juststudyo": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ubapilates": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "oksijen_dance": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "nympilatesbakirkoy": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "sanyoga_san": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "21pilatess": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "balancefitpilates": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "picholates_": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "kenanustasazevi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "nk_beautybar": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "merveozlemnailhouse": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "neznaillounge": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bakkent_akademi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "sefercafebistro": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "sark.sofrasi_": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "memnuniskender": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "mehmetniyazialtuganadolulisesi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bagcilarbagkafe": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "hair.cnc": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ozgursahaf": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ihsanschools": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "liberoayakkabi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "berberimbayram": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "by.arnavutkofte": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "doubletreeistanbultopkapi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "b_osmangaziilkokulu": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ergezeragency": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "israelinistanbul": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "cevrepastanesi_gayrettepe": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "yallafalafel_istanbul": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "tacodelreyess": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "conestambul": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "alexcoffeeist": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "no46.hairstudio": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "viravirabalikarnavutkoy": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "elisepidelahmacun": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "cantinery": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "itu1773": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ficcin": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "casius_antioch_kitchen": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "lebiderya_ist": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "setasilvergold": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "asmalimescitdurumcusu": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "yigitsofram": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "poltory_com": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "cafedagiovanni": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "octoistanbul": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "marlon_hotel_istanbul": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "pandankarakoy": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bendenkarakoy": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "postaneistanbul": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "muuscoffee": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "pasha.artgallery": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "arslanmangalkomuru": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "tekniktesisatcim": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "adilemansion": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "tonalmuzik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "agaocakbasibeyoglu": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "yabangee": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "brivagalata": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "swedeninistanbul": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "dilnihatozyeginlisesi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "balikcisabahattin": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "massa__bistro": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "fasulilokantasi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "olden1772": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "art_cafebistro": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "caffeneroturkiye": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "artlocalist": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "cafesabor.tr": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "lastottomancafee": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "prenses_textile": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "hagiasofiamansionsistanbul": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "istanbulisitmasistemleri": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "zeytndali": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "esthetichairturkey": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "izzetacarrenault": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "haznedarcigercisi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bitasevyemekleri": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "samsa_land": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "emredijitalbaski": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "serdencagkebabi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "halilbekmezcial": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "gizliorkestra": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bm_enstitu": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "penguenmuzik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "mtdanceacademy": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "_lotuspilatess": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "studiopuntopilates": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "healthstationstudyo": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "busradoganpilates": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "fatmapilatestudio": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "pilasispilates": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "alestapilates": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "pinarcakinailstudio": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "pilatesdidemstudio": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "umaipilates": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ozgegelirpilates": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "yagmuroykubeauty": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "tubalissbeauty": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "elithrabeauty.nailbar": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "eminearslanguzellikestetik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "lider_estetik_guzellik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "omerakcaypalace": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "yelindanailstudio": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "egesguzelliksalonu": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "marjinalguzellikk": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "zehracelikguzellik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "lenasacveguzellik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "pozguzellik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "incierogluguzellikestetik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "balpilatess": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "fyapilates": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "wellnesspilatess": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "novaapilates": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "triogokturk": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "y.sbeautylounge": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "sezerdenizofficial": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "polee.dancee": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "jadedans": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "tango_ilusion": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "zeynepcopurbeauty": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "duyguhelvacibeauty": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "este.rose": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "olenaorbey": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ozgeaktasbeauty": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "gizemdenizbeauty": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "beyazinciguzellikesenyurt": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "deryaoralguzellik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "esenplusguzellik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "duyguozkanbeauty": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "nurla_guzellik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "nazbeauty.istanbul": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "azurhairstudio": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "dorukogluguzellik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "eceguzelliksalonu_44": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "1267233311582177": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "760602221058803": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "best": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "blog": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "fanatikcomtr": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "features": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "live": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "obj": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "oleobrigado": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "sihirlipabuclarbale": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "bdsk.dans": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "sanatakademisanatkursu": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "dansakademidanskursu": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "dansyeri": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "yesilkoybale_dans": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ukvtattoo": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "kirpitattoo": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "atolye21tattoo": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "angeltattooavcilar": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "avcilardovmepiercing": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ss.tattogallery": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "odysseiatattooavcilar": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "olyytattoo": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "arzelaarzu": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "zisabeautybahcelievler": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "asdermguzellik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "neshelabeauty": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ekaguzellik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "vpguzellikbakim": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ankabeautysalon777": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ozumguzellik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "arisguneslivip": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "inciguzellikmerkezii": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ogunozgurofficial": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "merhabaguzellikistanbul": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "ssclinicbagcilar": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "no.6feritdanis": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "skycoiffeurs": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "larisa.beautystudio": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "redakuafor": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "seckinkisiselbakimmerkezi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "aytbeautynail": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "blacksilverhairart": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "beccabeautyzeytinburnu": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "americanbricks": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "americanbrickstore.com": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "fotmobapp": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "guzelligin.adresi777": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "silivrialmina": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "salontrend_silivri": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "nihalnailbar": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "melisahairdesign": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "dilamedsilivri": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "zehracintayhairstudio": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "tirnakdunyasisilivri": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "inci_guzellik_silivri": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "sevvalsemabeauty": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "princesskuaforsilivri": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "aleynabeautycatalca": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "lyndor.tr": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "alveraguzellik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "fatihbelediye": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "mergun_turan": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "hafizetopalguzellik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "queen_nailstudyo": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "semabicanguzellik": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "hazalsaritacbeauty": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "dogam_salon": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [],
+      "next_check": "pending",
+      "reason": "Live check not performed"
+    },
+    "chris.guzellikk": {
+      "status": "unavailable",
+      "checked_at": "2026-12-17T05:47:33+03:00",
+      "evidence": [
+        "User reported Instagram page unavailable; current web access inconclusive"
+      ],
+      "next_check": null
+    },
+    "neuguzellikesenyurtt": {
+      "status": "unavailable",
+      "checked_at": "2026-12-17T05:47:33+03:00",
+      "evidence": [
+        "User reported Instagram page unavailable; current web access inconclusive"
+      ],
+      "next_check": null
+    }
+  }
+}

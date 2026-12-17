@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "rules": [
     "European Istanbul only",
     "Adults, solo admission including men, no required companion",
@@ -225,6 +225,16 @@
       "status": "monitor",
       "evidence": "https://kultur.istanbul/etkinlik/yetiskin-atolyeleri/",
       "notes": "Resmi etkinlik takvimi; yetişkin atölyeleri, açık kayıt ve ilçe doğrulaması."
+    },
+    {
+      "name": "BATI Studio",
+      "url": "https://batistudio.com/de/etkinlikler",
+      "status": "monitor"
+    },
+    {
+      "name": "Zinde Yaşam",
+      "url": "https://zinde.org.tr/",
+      "status": "monitor"
     }
   ]
 }

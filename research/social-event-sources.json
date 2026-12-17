@@ -155,6 +155,22 @@
       "url": "https://www.instagram.com/beyfit_run/",
       "status": "monitor",
       "evidence": "https://kosu.co/kosu-gruplari/beyfit-run/"
+    },
+    {
+      "name": "Masabaşı Oyun Kulübü",
+      "url": "https://www.meetup.com/masaba%C5%9F%C4%B1-oyun-kulubu/",
+      "status": "monitor",
+      "notes": "Mekân ve onay koşulları doğrulanmadan yayınlama."
+    },
+    {
+      "name": "Wugo",
+      "url": "https://www.wugo.app/en/events/language-exchange-multilanguage-cultural-social-club-5nemkaqua",
+      "status": "monitor"
+    },
+    {
+      "name": "Meetup sosyal etkinlikler",
+      "url": "https://www.meetup.com/find/tr--istanbul/social/",
+      "status": "monitor"
     }
   ]
 }

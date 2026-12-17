@@ -5,7 +5,8 @@
     "Adults, solo admission including men, no required companion",
     "Future dated, specific event, verify open registration and location before publishing",
     "Remove expired or cancelled events; respect organizer rules",
-    "Prioritize free RSVP and no admission fee; distinguish required purchases and unknown prices."
+    "Prioritize free RSVP and no admission fee; distinguish required purchases and unknown prices.",
+    "Reject conditional companion or verified-member invitation requirements; exclude Kadıköy and Üsküdar. Prefer primary organizer price over aggregator price; unknown or conflicting price is not free. Membership approval and sold-out status must be checked."
   ],
   "sources": [
     {
@@ -47,6 +48,27 @@
       "name": "CityInEurope ücretsiz",
       "url": "https://cityineurope.com/istanbul/free-events",
       "status": "monitor"
+    },
+    {
+      "name": "Weekhere",
+      "url": "https://weekhere.com/istanbul/meetups",
+      "status": "monitor"
+    },
+    {
+      "name": "Istanbul Community etkinlik takvimi",
+      "url": "https://www.meetup.com/istanbul-community-for-foreigners-english-speakers/events/calendar/",
+      "status": "monitor"
+    },
+    {
+      "name": "Meetup İstanbul genel",
+      "url": "https://www.meetup.com/find/tr--istanbul/",
+      "status": "monitor"
+    },
+    {
+      "name": "Palaner",
+      "url": "https://palaner.com/events/meetup-f86eea42e2",
+      "status": "candidate",
+      "notes": "Fiyat çelişkisi görüldü; birincil kaynaktan doğrula."
     }
   ]
 }

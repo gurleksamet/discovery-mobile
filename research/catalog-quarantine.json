@@ -172,5 +172,303 @@
     "status": "uncertain",
     "reason": "Directory confirms business handle and district; live profile not verified",
     "checked_at": "2026-12-17"
+  },
+  {
+    "name": "alternativebrewing",
+    "username": "alternativebrewing",
+    "district": null,
+    "category": "Kahve",
+    "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561",
+    "status": "uncertain",
+    "reason": "Source blog location does not establish account location or live status",
+    "original_metadata": {
+      "status": "candidate",
+      "categories": [
+        "Sanat"
+      ],
+      "district": "Beyoğlu",
+      "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+    }
+  },
+  {
+    "name": "bookofcoffee",
+    "username": "bookofcoffee",
+    "district": null,
+    "category": "Kahve",
+    "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561",
+    "status": "uncertain",
+    "reason": "Source blog location does not establish account location or live status",
+    "original_metadata": {
+      "status": "candidate",
+      "categories": [
+        "Sanat",
+        "Kahve"
+      ],
+      "district": "Beyoğlu",
+      "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+    }
+  },
+  {
+    "name": "brewmethods",
+    "username": "brewmethods",
+    "district": null,
+    "category": "Kahve",
+    "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561",
+    "status": "uncertain",
+    "reason": "Source blog location does not establish account location or live status",
+    "original_metadata": {
+      "status": "candidate",
+      "categories": [
+        "Sanat"
+      ],
+      "district": "Beyoğlu",
+      "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+    }
+  },
+  {
+    "name": "coffee",
+    "username": "coffee",
+    "district": null,
+    "category": "Kahve",
+    "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561",
+    "status": "uncertain",
+    "reason": "Source blog location does not establish account location or live status",
+    "original_metadata": {
+      "status": "candidate",
+      "categories": [
+        "Sanat",
+        "Kahve"
+      ],
+      "district": "Beyoğlu",
+      "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+    }
+  },
+  {
+    "name": "coffeecupsoftheworld",
+    "username": "coffeecupsoftheworld",
+    "district": null,
+    "category": "Kahve",
+    "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561",
+    "status": "uncertain",
+    "reason": "Source blog location does not establish account location or live status",
+    "original_metadata": {
+      "status": "candidate",
+      "categories": [
+        "Sanat",
+        "Kahve"
+      ],
+      "district": "Beyoğlu",
+      "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+    }
+  },
+  {
+    "name": "driftmag",
+    "username": "driftmag",
+    "district": null,
+    "category": "Kahve",
+    "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561",
+    "status": "uncertain",
+    "reason": "Source blog location does not establish account location or live status",
+    "original_metadata": {
+      "status": "candidate",
+      "categories": [
+        "Sanat"
+      ],
+      "district": "Beyoğlu",
+      "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+    }
+  },
+  {
+    "name": "humansofcoffee",
+    "username": "humansofcoffee",
+    "district": null,
+    "category": "Kahve",
+    "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561",
+    "status": "uncertain",
+    "reason": "Source blog location does not establish account location or live status",
+    "original_metadata": {
+      "status": "candidate",
+      "categories": [
+        "Sanat",
+        "Kahve"
+      ],
+      "district": "Beyoğlu",
+      "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+    }
+  },
+  {
+    "name": "junichi yamaguchi",
+    "username": "junichi_yamaguchi",
+    "district": null,
+    "category": "Kahve",
+    "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561",
+    "status": "uncertain",
+    "reason": "Source blog location does not establish account location or live status",
+    "original_metadata": {
+      "status": "candidate",
+      "categories": [
+        "Sanat"
+      ],
+      "district": "Beyoğlu",
+      "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+    }
+  },
+  {
+    "name": "latte art tutorials",
+    "username": "latte_art_tutorials",
+    "district": null,
+    "category": "Kahve",
+    "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561",
+    "status": "uncertain",
+    "reason": "Source blog location does not establish account location or live status",
+    "original_metadata": {
+      "status": "candidate",
+      "categories": [
+        "Sanat"
+      ],
+      "district": "Beyoğlu",
+      "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+    }
+  },
+  {
+    "name": "lesdeuxmagots",
+    "username": "lesdeuxmagots",
+    "district": null,
+    "category": "Kahve",
+    "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561",
+    "status": "uncertain",
+    "reason": "Source blog location does not establish account location or live status",
+    "original_metadata": {
+      "status": "candidate",
+      "categories": [
+        "Sanat"
+      ],
+      "district": "Beyoğlu",
+      "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+    }
+  },
+  {
+    "name": "manmakecoffee",
+    "username": "manmakecoffee",
+    "district": null,
+    "category": "Kahve",
+    "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561",
+    "status": "uncertain",
+    "reason": "Source blog location does not establish account location or live status",
+    "original_metadata": {
+      "status": "candidate",
+      "categories": [
+        "Sanat",
+        "Kahve"
+      ],
+      "district": "Beyoğlu",
+      "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+    }
+  },
+  {
+    "name": "perfectdailygrind",
+    "username": "perfectdailygrind",
+    "district": null,
+    "category": "Kahve",
+    "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561",
+    "status": "uncertain",
+    "reason": "Source blog location does not establish account location or live status",
+    "original_metadata": {
+      "status": "candidate",
+      "categories": [
+        "Sanat"
+      ],
+      "district": "Beyoğlu",
+      "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+    }
+  },
+  {
+    "name": "roasterdaily",
+    "username": "roasterdaily",
+    "district": null,
+    "category": "Kahve",
+    "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561",
+    "status": "uncertain",
+    "reason": "Source blog location does not establish account location or live status",
+    "original_metadata": {
+      "status": "candidate",
+      "categories": [
+        "Sanat",
+        "Kahve"
+      ],
+      "district": "Beyoğlu",
+      "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+    }
+  },
+  {
+    "name": "specialtycoffeeassociation",
+    "username": "specialtycoffeeassociation",
+    "district": null,
+    "category": "Kahve",
+    "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561",
+    "status": "uncertain",
+    "reason": "Source blog location does not establish account location or live status",
+    "original_metadata": {
+      "status": "candidate",
+      "categories": [
+        "Sanat",
+        "Kahve"
+      ],
+      "district": "Beyoğlu",
+      "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+    }
+  },
+  {
+    "name": "worldofcoffeeofficial",
+    "username": "worldofcoffeeofficial",
+    "district": null,
+    "category": "Kahve",
+    "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561",
+    "status": "uncertain",
+    "reason": "Source blog location does not establish account location or live status",
+    "original_metadata": {
+      "status": "candidate",
+      "categories": [
+        "Sanat",
+        "Kahve"
+      ],
+      "district": "Beyoğlu",
+      "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+    }
+  },
+  {
+    "name": "yourcoffee lab",
+    "username": "yourcoffee_lab",
+    "district": null,
+    "category": "Kahve",
+    "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561",
+    "status": "uncertain",
+    "reason": "Source blog location does not establish account location or live status",
+    "original_metadata": {
+      "status": "candidate",
+      "categories": [
+        "Sanat",
+        "Kahve"
+      ],
+      "district": "Beyoğlu",
+      "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+    }
+  },
+  {
+    "name": "yoyoha",
+    "username": "yoyoha",
+    "district": null,
+    "category": "Kahve",
+    "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561",
+    "status": "uncertain",
+    "reason": "Source blog location does not establish account location or live status",
+    "original_metadata": {
+      "status": "candidate",
+      "categories": [
+        "Sanat"
+      ],
+      "district": "Beyoğlu",
+      "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+    }
   }
 ]

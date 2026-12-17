@@ -42,14 +42,14 @@
     },
     "istanbulmuzikfestivali": {
       "status": "uncertain",
-      "checked_at": "2026-12-17T13:49:11+03:00",
+      "checked_at": "2026-12-18T02:44:31+03:00",
       "evidence": [
         "https://www.instagram.com/istanbulmuzikfestivali/",
-        "https://catalogues.iksv.org/muzik_brosur_2026_high_res.pdf#page=2",
-        "https://lnk.bio/istanbulmuzikfestivali"
+        "https://iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin",
+        "https://muzik.iksv.org/i/assets/muzik/document/bifo-ozel-borusan-quartet-2021-gp.pdf"
       ],
-      "next_check": "2026-12-18",
-      "reason": "Direct URL inaccessible via web tool; external evidence is not live verification."
+      "next_check": "2026-12-19",
+      "reason": "Direct Instagram URL inaccessible via web tool; corroborating sources do not establish live access"
     },
     "istanbultiyatrofestivali": {
       "status": "uncertain",
@@ -64,14 +64,14 @@
     },
     "istanbulbienali": {
       "status": "uncertain",
-      "checked_at": "2026-12-17T13:49:11+03:00",
+      "checked_at": "2026-12-18T02:44:31+03:00",
       "evidence": [
         "https://www.instagram.com/istanbulbienali/",
         "https://iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin",
         "https://igdatahub.com/profile/istanbulbienali/"
       ],
-      "next_check": "2026-12-18",
-      "reason": "Direct URL inaccessible via web tool; external evidence is not live verification."
+      "next_check": "2026-12-19",
+      "reason": "Direct Instagram URL inaccessible via web tool; corroborating sources do not establish live access"
     },
     "filmekimi": {
       "status": "uncertain",

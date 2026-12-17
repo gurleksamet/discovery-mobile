@@ -1,0 +1,14 @@
+[
+  {
+    "username": "chris.guzellikk",
+    "reason": "User reported unavailable; explicit exclusion requested",
+    "evidence": "User report 2026-12-17",
+    "removed_at": "2026-12-17T05:47:33+03:00"
+  },
+  {
+    "username": "neuguzellikesenyurtt",
+    "reason": "User reported unavailable; explicit exclusion requested",
+    "evidence": "User report 2026-12-17",
+    "removed_at": "2026-12-17T05:47:33+03:00"
+  }
+]

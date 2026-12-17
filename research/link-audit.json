@@ -135,10 +135,14 @@
     },
     "salt_online": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-17T19:45:23+03:00",
+      "evidence": [
+        "https://www.instagram.com/salt_online/",
+        "https://saltonline.org/tr/iletisim",
+        "https://www.pixnoy.com/profile/salt_online/"
+      ],
+      "next_check": "2026-12-18",
+      "reason": "Direct URL inaccessible via web tool; external source is not live proof"
     },
     "sinemateksinemaevi": {
       "status": "uncertain",
@@ -149,10 +153,13 @@
     },
     "zezuworkshop": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-17T19:45:23+03:00",
+      "evidence": [
+        "https://www.instagram.com/zezuworkshop/",
+        "https://zezuworkshop.com/iletisim/"
+      ],
+      "next_check": "2026-12-18",
+      "reason": "Direct URL inaccessible via web tool; external source is not live proof; official address Üsküdar, outside European scope"
     },
     "tirnakland": {
       "status": "uncertain",

@@ -13,6 +13,7 @@ for row in queue:
     if row.get('status')=='applied': continue
     h=row.get('handle','').lower().lstrip('@')
     if not re.fullmatch(r'[a-z0-9._]{1,30}',h) or row.get('district') not in districts or not row.get('categories') or not row.get('name') or not row.get('evidence') or row.get('kind')!='organization' or row.get('status')!='reviewed': continue
+    if row.get('link_verified') is not True: continue
     if not all(urlparse(u).scheme in ('https','http') and urlparse(u).netloc for u in row['evidence']): continue
     if meta.get(h,{}).get('status') in ('removed','broken','invalid'):
         row['status']='excluded'; continue
@@ -20,7 +21,7 @@ for row in queue:
         # Existing catalog records retain their verification and metadata.
         row['status']='applied'; continue
     clean.append([row['name'],h]); seen.add(h); added.append(h)
-    meta[h]={**meta.get(h,{}),'district':row['district'],'categories':row['categories'],'evidence':row['evidence'],'status':'source_supported','link_verified':False,'checked_at':datetime.date.today().isoformat(),'light_review':{'format_valid':True,'scope':'district_candidate','category_assigned':True}}
+    meta[h]={**meta.get(h,{}),'district':row['district'],'categories':row['categories'],'evidence':row['evidence'],'status':'source_supported','link_verified':True,'checked_at':datetime.date.today().isoformat(),'light_review':{'format_valid':True,'scope':'district_candidate','category_assigned':True}}
     row['status']='applied'
 for path,obj in [(p,clean),(m,meta),(q,queue)]:
     path.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n')

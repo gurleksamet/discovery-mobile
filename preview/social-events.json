@@ -75,5 +75,24 @@
     "source": "https://iticket.com.tr/en/events/education-other/istanbul/nation-to-nation-an-international-meetup-event",
     "registration": "https://iticket.com.tr/en/events/education-other/istanbul/nation-to-nation-an-international-meetup-event",
     "instagram": "https://www.instagram.com/yabangee/"
+  },
+  {
+    "id": "zinde-belgrad-20261220",
+    "title": "Belgrad Ormanı Koşu ve Yürükoş",
+    "organizer": "Zinde Yaşam",
+    "district": "Sarıyer",
+    "venue": "Belgrad Ormanı Neşetsuyu Koşu Parkuru",
+    "start": "2026-12-20T08:30:00+03:00",
+    "category": "Koşu",
+    "description": "6, 10 ve 12 km grup koşuları ve 6 km yürükoş. Katılımcılar seviyelerine göre gruplara katılabilir. Ücret belirtilmemiştir; servis için organizatörle iletişim kurun.",
+    "price": "Belirtilmemiş",
+    "solo": true,
+    "status": "source_supported",
+    "eventSourceVerified": true,
+    "checkedAt": "2026-12-18",
+    "source": "https://zinde.org.tr/etkinlikler/76",
+    "registration": "https://zinde.org.tr/etkinlikler/76",
+    "instagram": "https://www.instagram.com/zindeofficial/",
+    "registrationStatus": "listed_open"
   }
 ]

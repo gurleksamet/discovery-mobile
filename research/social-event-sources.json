@@ -115,6 +115,21 @@
       "name": "Hareketibul",
       "url": "https://hareketibul.com/",
       "status": "monitor"
+    },
+    {
+      "name": "İstanbul koşu takvimi",
+      "url": "https://hareketibul.com/istanbul/kosu",
+      "status": "monitor"
+    },
+    {
+      "name": "Beyfit",
+      "url": "https://hareketibul.com/kulup/beyfit",
+      "status": "monitor"
+    },
+    {
+      "name": "REBORN resmi",
+      "url": "https://reborn-club.com/",
+      "status": "monitor"
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "scope": "Istanbul European side only",
+  "required": [
+    "public participation",
+    "solo attendance allowed",
+    "active group interaction",
+    "verified future date and location",
+    "organizer or primary source URL"
+  ],
+  "categories": [
+    "social meetup",
+    "group running",
+    "group walking",
+    "hiking",
+    "cycling",
+    "social tennis",
+    "padel",
+    "volleyball",
+    "bowling",
+    "board games",
+    "language exchange",
+    "coffee meetup",
+    "group canoe",
+    "group SUP",
+    "picnic"
+  ],
+  "excluded": [
+    "concert",
+    "cinema",
+    "theatre",
+    "exhibition",
+    "spectator sport",
+    "passive audience events"
+  ],
+  "failurePolicy": "Skip failed source, preserve last verified records, retry after cooldown; never publish unverified candidates",
+  "discovery": "Google search where permitted and independent organizer calendars",
+  "verification": "Primary source evidence; check date, location, participation and cancellation status",
+  "schemaReference": "https://developers.google.com/search/docs/appearance/structured-data/event"
+}

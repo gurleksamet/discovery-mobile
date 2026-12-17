@@ -16,8 +16,10 @@ for row in queue:
     if not all(urlparse(u).scheme in ('https','http') and urlparse(u).netloc for u in row['evidence']): continue
     if meta.get(h,{}).get('status') in ('removed','broken','invalid'):
         row['status']='excluded'; continue
-    if h not in seen:
-        clean.append([row['name'],h]); seen.add(h); added.append(h)
+    if h in seen:
+        # Existing catalog records retain their verification and metadata.
+        row['status']='applied'; continue
+    clean.append([row['name'],h]); seen.add(h); added.append(h)
     meta[h]={**meta.get(h,{}),'district':row['district'],'categories':row['categories'],'evidence':row['evidence'],'status':'source_supported','link_verified':False,'checked_at':datetime.date.today().isoformat(),'light_review':{'format_valid':True,'scope':'district_candidate','category_assigned':True}}
     row['status']='applied'
 for path,obj in [(p,clean),(m,meta),(q,queue)]:

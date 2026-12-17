@@ -35,6 +35,19 @@
   ],
   "failurePolicy": "Skip failed source, preserve last verified records, retry after cooldown; never publish unverified candidates",
   "discovery": "Google search where permitted and independent organizer calendars",
-  "verification": "Primary source evidence; check date, location, participation and cancellation status",
-  "schemaReference": "https://developers.google.com/search/docs/appearance/structured-data/event"
+  "verification": "An original public Instagram announcement is a primary source when date, European-side district, participation and cancellation status are sufficiently supported. Profile bio alone does not verify an event.",
+  "schemaReference": "https://developers.google.com/search/docs/appearance/structured-data/event",
+  "discoverySources": [
+    "Public Instagram organizer posts and pinned posts",
+    "Google-indexed public Instagram announcements",
+    "Existing Discovery organization catalog",
+    "Organizer websites and public calendars"
+  ],
+  "instagram": {
+    "publicOnly": true,
+    "allowOriginalAnnouncement": true,
+    "requireDirectPostUrl": true,
+    "skipInaccessible": true,
+    "noLoginBypass": true
+  }
 }

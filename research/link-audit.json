@@ -13,17 +13,22 @@
     },
     "saloniksv": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-17T20:47:35+03:00",
+      "evidence": [
+        "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin"
+      ],
+      "next_check": "2026-12-18",
+      "reason": "Direct Instagram URL inaccessible via web tool; official handle evidence, not live verification"
     },
     "istanbulfilmfestivali_": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-17T20:47:35+03:00",
+      "evidence": [
+        "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin",
+        "https://igdatahub.com/profile/istanbulfilmfestivali_/"
+      ],
+      "next_check": "2026-12-18",
+      "reason": "Direct Instagram URL inaccessible via web tool; official handle evidence, not live verification"
     },
     "istanbulcazfestivali": {
       "status": "uncertain",

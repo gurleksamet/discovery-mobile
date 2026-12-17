@@ -123,5 +123,23 @@
     "start": "2026-12-27T15:00:00+03:00",
     "category": "Sosyal Buluşmalar",
     "description": "Yeni insanlarla küçük grup yürüyüşü. Kesin konum rezervasyon sonrası paylaşılır."
+  },
+  {
+    "category": "Sosyal Koşu",
+    "price": "Ücretsiz",
+    "solo": true,
+    "status": "source_supported",
+    "eventSourceVerified": true,
+    "checkedAt": "2026-12-17",
+    "id": "reset-20261220",
+    "title": "Pazar Koşusu",
+    "organizer": "RE-SET Running Club",
+    "district": "Bakırköy",
+    "venue": "Yeşilköy Sahil",
+    "start": "2026-12-20T09:00:00+03:00",
+    "description": "Ücretsiz topluluk koşusu; kayıt gerekmiyor. Tempo ve katılım ayrıntıları için kulübe danışılabilir.",
+    "source": "https://hareketibul.com/etkinlik/pazar-kosusu-131226007",
+    "registration": "https://hareketibul.com/etkinlik/pazar-kosusu-131226007",
+    "registrationStatus": "not_required"
   }
 ]

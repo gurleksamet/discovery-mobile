@@ -4984,5 +4984,65 @@
     ],
     "district": "Fatih",
     "source": "https://www.fatih.bel.tr/en"
+  },
+  "hafizetopalguzellik": {
+    "district": "Esenyurt",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenyurt/"
+    ],
+    "checked_at": "2026-12-17"
+  },
+  "queen_nailstudyo": {
+    "district": "Esenyurt",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenyurt/"
+    ],
+    "checked_at": "2026-12-17"
+  },
+  "semabicanguzellik": {
+    "district": "Esenyurt",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenyurt/"
+    ],
+    "checked_at": "2026-12-17"
+  },
+  "hazalsaritacbeauty": {
+    "district": "Esenyurt",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenyurt/"
+    ],
+    "checked_at": "2026-12-17"
+  },
+  "dogam_salon": {
+    "district": "Esenyurt",
+    "categories": [
+      "Güzellik"
+    ],
+    "status": "public_source_candidate",
+    "link_verified": false,
+    "evidence": [
+      "https://estebul.com/guzellik-salonlari/esenyurt/"
+    ],
+    "checked_at": "2026-12-17"
   }
 }

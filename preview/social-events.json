@@ -33,5 +33,41 @@
     "checkedAt": "2026-12-17",
     "source": "https://biletino.com/tr/e-1ea5/nation-to-nation-an-international-meetup-event/",
     "registration": "https://biletino.com/tr/e-1ea5/nation-to-nation-an-international-meetup-event/"
+  },
+  {
+    "district": "Beyoğlu",
+    "solo": true,
+    "status": "source_supported",
+    "eventSourceVerified": true,
+    "checkedAt": "2026-12-17",
+    "registrationStatus": "unknown",
+    "id": "yabangee-language-20261224",
+    "title": "Language Exchange",
+    "organizer": "Yabangee",
+    "venue": "Yabangee Base, Cihangir",
+    "start": "2026-12-24T20:00:00+03:00",
+    "category": "Dil Buluşmaları",
+    "description": "Çok dilli sohbet masaları ve kültür paylaşımı. 18+; girişte cinsiyet dengesi uygulanır.",
+    "price": "Açıklanmadı",
+    "source": "https://biletino.com/en/e-1eml/language-exchange-multilanguage-cultural-social-club/",
+    "registration": "https://biletino.com/en/e-1eml/language-exchange-multilanguage-cultural-social-club/"
+  },
+  {
+    "district": "Beyoğlu",
+    "solo": true,
+    "status": "source_supported",
+    "eventSourceVerified": true,
+    "checkedAt": "2026-12-17",
+    "registrationStatus": "unknown",
+    "id": "yabangee-nation-20261226",
+    "title": "Nation to Nation",
+    "organizer": "Yabangee",
+    "venue": "Yabangee Base, Cihangir",
+    "start": "2026-12-26T20:00:00+03:00",
+    "category": "Uluslararası Buluşmalar",
+    "description": "Uluslararası sohbet, tanışma oyunları ve dans. Giriş koşullarını organizatörden kontrol et.",
+    "price": "200 TL'den",
+    "source": "https://iticket.com.tr/en/events/education-other/istanbul/nation-to-nation-an-international-meetup-event",
+    "registration": "https://iticket.com.tr/en/events/education-other/istanbul/nation-to-nation-an-international-meetup-event"
   }
 ]

@@ -32,10 +32,13 @@
     },
     "istanbulcazfestivali": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-18T01:49:23+03:00",
+      "evidence": [
+        "https://www.instagram.com/istanbulcazfestivali/",
+        "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin"
+      ],
+      "next_check": "2026-12-19",
+      "reason": "Direct Instagram URL inaccessible via web tool; official handle confirmed, live status unknown"
     },
     "istanbulmuzikfestivali": {
       "status": "uncertain",
@@ -50,14 +53,14 @@
     },
     "istanbultiyatrofestivali": {
       "status": "uncertain",
-      "checked_at": "2026-12-17T13:49:11+03:00",
+      "checked_at": "2026-12-18T01:49:23+03:00",
       "evidence": [
         "https://www.instagram.com/istanbultiyatrofestivali/",
-        "https://catalogues.iksv.org/tiyatro-katalog-2026-high-res.pdf#page=3",
-        "https://igdatahub.com/profile/istanbultiyatrofestivali/"
+        "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin",
+        "https://catalogues.iksv.org/tiyatro-katalog-2026-high-res.pdf#page=3"
       ],
-      "next_check": "2026-12-18",
-      "reason": "Direct URL inaccessible via web tool; external evidence is not live verification."
+      "next_check": "2026-12-19",
+      "reason": "Direct Instagram URL inaccessible via web tool; official handle confirmed, live status unknown"
     },
     "istanbulbienali": {
       "status": "uncertain",

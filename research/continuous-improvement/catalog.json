@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-17T05:47:33+03:00",
+  "baseline": {
+    "profiles": 358,
+    "metadata": 341,
+    "duplicates": 0
+  },
+  "experiment": "Business contact pages then direct Instagram access",
+  "results": {
+    "source_candidates": 6,
+    "new_pending": 6,
+    "live_verified": 0,
+    "active_added": 0,
+    "active_removed": 0
+  },
+  "blocker": "Direct Instagram URLs inaccessible via web tool; cannot infer deletion or live status",
+  "next": "Rotate district/category and test direct profile access without bypassing restrictions",
+  "handoff": "Development should consume exclusion archive and quarantine; no active catalog edits this run"
+}

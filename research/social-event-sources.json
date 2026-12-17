@@ -188,6 +188,36 @@
       "url": "https://jollin.com.tr/etkinlik/top-secret-networking-night-benjbe/",
       "status": "monitor",
       "notes": "Organizatör bağlantısından gelecek etkinlikleri takip et."
+    },
+    {
+      "name": "ATOLYO",
+      "url": "https://atolyo.com/etkinlikler",
+      "status": "monitor",
+      "notes": "Etkinlik bazında konum, yetişkin ve bireysel katılım ile açık kayıt doğrulanmalı."
+    },
+    {
+      "name": "Radar Türkiye",
+      "url": "https://www.radarturkiye.com/",
+      "status": "monitor",
+      "notes": "Etkinlik bazında konum, yetişkin ve bireysel katılım ile açık kayıt doğrulanmalı."
+    },
+    {
+      "name": "Workshopie seramik",
+      "url": "https://workshopie.com/workshoplar/seramik",
+      "status": "monitor",
+      "notes": "Etkinlik bazında konum, yetişkin ve bireysel katılım ile açık kayıt doğrulanmalı."
+    },
+    {
+      "name": "Workshopie el sanatları",
+      "url": "https://workshopie.com/workshoplar/el-sanatlari-zanaat",
+      "status": "monitor",
+      "notes": "Etkinlik bazında konum, yetişkin ve bireysel katılım ile açık kayıt doğrulanmalı."
+    },
+    {
+      "name": "Atölye 101",
+      "url": "https://www.atolye101.com/etkinlikler?category=seramik&city=istanbul",
+      "status": "monitor",
+      "notes": "Etkinlik bazında konum, yetişkin ve bireysel katılım ile açık kayıt doğrulanmalı."
     }
   ]
 }

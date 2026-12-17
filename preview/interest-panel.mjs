@@ -1,4 +1,6 @@
 import {nextBatch,readHistory,saveHistory,markReviewed} from './interest-queue.mjs';
+import {diagnose,loadCatalog} from './interest-search.mjs';
+const messages={empty_catalog:'Profil havuzu henüz boş.',no_eligible_profiles:'Doğrulama koşullarını karşılayan profil yok.',exhausted:'Tüm uygun profilleri inceledin.',no_matching_interest:'Bu ilgi alanında uygun profil yok.',rate_limited:'Erişim sınırı: daha sonra tekrar dene.',access_blocked:'Kaynağa erişim engellendi.',catalog_http_error:'Profil havuzuna ulaşılamadı.',invalid_catalog:'Profil verisi geçersiz.'};
 const panel=document.getElementById('interest-panel');
 if(panel){
  const status=panel.querySelector('[role=status]'), list=panel.querySelector('.interest-list'), button=panel.querySelector('button');
@@ -6,7 +8,7 @@ if(panel){
  const node=(tag,text)=>{const n=document.createElement(tag);n.textContent=text;return n;};
  function render(){
   list.replaceChildren();
-  status.textContent=batch.length ? batch.length+' profil kaldı' : 'Şu anda yeni uygun profil yok.';
+  status.textContent=batch.length ? batch.length+' profil kaldı' : (messages[diagnose(records,history.seen).state]||'Yeni profil yok.');
   for(const p of batch){
    const card=node('article','');card.append(node('strong','@'+p.handle),node('p',p.source+' · '+p.interests.join(', ')));
    const link=node('a','Instagram’da incele');link.href=p.url;link.target='_blank';link.rel='noopener noreferrer';
@@ -23,9 +25,7 @@ if(panel){
   button.disabled=true;status.textContent='Profil havuzu yükleniyor…';
   try{
    const h=readHistory(localStorage);if(!h.ok)throw Error('Geçmiş okunamadı.');
-   history=h.state;const response=await fetch('./interest-profiles.json',{cache:'no-store'});if(!response.ok)throw Error('Profil havuzu yüklenemedi.');
-   const data=await response.json();if(data.version!==1||!Array.isArray(data.profiles))throw Error('Profil verisi geçersiz.');
-   records=data.profiles;batch=nextBatch(records,history.seen);render();
-  }catch(e){status.textContent=e.message||'Bir hata oluştu.';button.disabled=false;}
+   history=h.state;records=await loadCatalog();batch=diagnose(records,history.seen).batch;render();
+  }catch(e){status.textContent=e.name==='AbortError'?'Bağlantı zaman aşımına uğradı. Tekrar dene.':messages[e.message]||'Arama tamamlanamadı. Tekrar dene.';button.disabled=false;}
  };
 }

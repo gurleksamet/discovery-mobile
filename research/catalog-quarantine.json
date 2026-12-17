@@ -134,5 +134,14 @@
     "source": "https://slimlife.com.tr/pilates/iletisim/",
     "status": "uncertain",
     "reason": "Business contact page confirms handle and district; live Instagram not verified"
+  },
+  {
+    "name": "Taksim Sanat Müzik ve Resim Kursu",
+    "username": "taksimsanat",
+    "district": "Beyoğlu",
+    "category": "Müzik",
+    "source": "https://taksimsanat.com/iletisim/",
+    "status": "uncertain",
+    "reason": "Source lists handle and district; live Instagram not verified"
   }
 ]

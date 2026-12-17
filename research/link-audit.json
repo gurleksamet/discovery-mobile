@@ -34,24 +34,36 @@
     },
     "istanbulmuzikfestivali": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-17T13:49:11+03:00",
+      "evidence": [
+        "https://www.instagram.com/istanbulmuzikfestivali/",
+        "https://catalogues.iksv.org/muzik_brosur_2026_high_res.pdf#page=2",
+        "https://lnk.bio/istanbulmuzikfestivali"
+      ],
+      "next_check": "2026-12-18",
+      "reason": "Direct URL inaccessible via web tool; external evidence is not live verification."
     },
     "istanbultiyatrofestivali": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-17T13:49:11+03:00",
+      "evidence": [
+        "https://www.instagram.com/istanbultiyatrofestivali/",
+        "https://catalogues.iksv.org/tiyatro-katalog-2026-high-res.pdf#page=3",
+        "https://igdatahub.com/profile/istanbultiyatrofestivali/"
+      ],
+      "next_check": "2026-12-18",
+      "reason": "Direct URL inaccessible via web tool; external evidence is not live verification."
     },
     "istanbulbienali": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-17T13:49:11+03:00",
+      "evidence": [
+        "https://www.instagram.com/istanbulbienali/",
+        "https://iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin",
+        "https://igdatahub.com/profile/istanbulbienali/"
+      ],
+      "next_check": "2026-12-18",
+      "reason": "Direct URL inaccessible via web tool; external evidence is not live verification."
     },
     "filmekimi": {
       "status": "uncertain",

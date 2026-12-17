@@ -88,5 +88,15 @@
     "source": "https://armut.com/hizmetveren/kubra-bilgesu-istanbul-sisli-seramik-atolyesi_64087461",
     "status": "uncertain",
     "reason": "Direct Instagram URL inaccessible via web tool on 2026-12-17; source confirms handle and district, not live access"
+  },
+  {
+    "name": "Uptown Dance Studios",
+    "username": "uptowndancestudios",
+    "district": "Beşiktaş",
+    "source": "https://uptowndancestudios.com/iletisim/",
+    "category": "Dans",
+    "status": "uncertain",
+    "reason": "Official handle and district confirmed; live profile not verified",
+    "checked_at": "2026-12-17T13:49:11+03:00"
   }
 ]

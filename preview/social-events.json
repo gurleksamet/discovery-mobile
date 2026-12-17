@@ -19,6 +19,26 @@
     "registrationStatus": "listed_open"
   },
   {
+    "id": "yabangee-top-secret-20261222",
+    "title": "Top Secret Networking Night",
+    "organizer": "Yabangee",
+    "district": "Beyoğlu",
+    "venue": "Yabangee Base, Cihangir",
+    "start": "2026-12-22T20:00:00+03:00",
+    "category": "Uluslararası Buluşmalar",
+    "description": "18+; sohbet görevleriyle yeni insanlarla tanışma. Tek erkek bileti 350 TL; cinsiyet dengesi ve mekân onayı uygulanır.",
+    "price": "350 TL",
+    "solo": true,
+    "status": "source_supported",
+    "eventSourceVerified": true,
+    "checkedAt": "2026-12-17",
+    "source": "https://biletino.com/tr/e-1ep9/top-secret-network-night-complete-your-mission-don-t-get-caught/",
+    "registration": "https://www.biletimgo.com/etkinlik/top-secret-network-night-complete-your-mission-dont-get-caught-35479",
+    "instagram": "https://www.instagram.com/yabangee/",
+    "registrationStatus": "listed_open",
+    "image": "https://resources-biletino.s3.eu-west-1.amazonaws.com/content/event/65709/960x540.jpg"
+  },
+  {
     "district": "Beyoğlu",
     "solo": true,
     "status": "source_supported",

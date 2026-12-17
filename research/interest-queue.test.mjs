@@ -7,3 +7,6 @@ test('reject invalid, private, unconsented and duplicate records',()=>{assert.de
 test('interest normalization and malformed inputs',()=>{assert.equal(nextBatch([profile('a')],null,[' KOŞU ']).length,1);assert.deepEqual(nextBatch(null,null,null),[]);});
 test('history round trip and duplicate prevention',()=>{let raw=null;const storage={getItem:()=>raw,setItem:(_,v)=>{raw=v}};const state=markReviewed(markReviewed(null,'ABC'),'abc');assert.deepEqual(state.seen,['abc']);assert.equal(saveHistory(storage,state).ok,true);assert.deepEqual(readHistory(storage).state,state);});
 test('corruption and storage errors are explicit',()=>{assert.equal(readHistory({getItem:()=>'{broken'}).ok,false);assert.equal(saveHistory({setItem:()=>{throw Error()}},null).ok,false);});
+
+test('source diversity when enough communities exist',()=>{const rows=Array.from({length:50},(_,i)=>profile('fixture_'+i,{source:'Community '+(i%5)}));const batch=nextBatch(rows,[],[],()=>0.42);assert.equal(batch.length,10);const counts=new Map();for(const p of batch)counts.set(p.source,(counts.get(p.source)||0)+1);assert.equal(counts.size,5);assert.ok([...counts.values()].every(n=>n===2));});
+test('empty catalog never invents profiles',()=>assert.deepEqual(nextBatch([]),[]));

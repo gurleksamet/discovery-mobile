@@ -14,6 +14,8 @@ for row in queue:
     h=row.get('handle','').lower().lstrip('@')
     if not re.fullmatch(r'[a-z0-9._]{1,30}',h) or row.get('district') not in districts or not row.get('categories') or not row.get('name') or not row.get('evidence') or row.get('kind')!='organization' or row.get('status')!='reviewed': continue
     if not all(urlparse(u).scheme in ('https','http') and urlparse(u).netloc for u in row['evidence']): continue
+    if meta.get(h,{}).get('status') in ('removed','broken','invalid'):
+        row['status']='excluded'; continue
     if h not in seen:
         clean.append([row['name'],h]); seen.add(h); added.append(h)
     meta[h]={**meta.get(h,{}),'district':row['district'],'categories':row['categories'],'evidence':row['evidence'],'status':'source_supported','link_verified':False,'checked_at':datetime.date.today().isoformat(),'light_review':{'format_valid':True,'scope':'district_candidate','category_assigned':True}}

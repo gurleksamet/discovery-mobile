@@ -152,5 +152,25 @@
     "source": "https://www.atolyo.com/atolye/doruk-kirtasiye-hobi-atolyesi",
     "status": "uncertain",
     "reason": "Directory shows handle and district; live Instagram profile not verified"
+  },
+  {
+    "name": "Benay Pilates",
+    "username": "benaypilates",
+    "district": "Arnavutköy",
+    "category": "Pilates",
+    "source": "https://hobile.co/isletme/benay-pilates-arnavutkoy",
+    "status": "uncertain",
+    "reason": "Directory confirms business handle and district; live profile not verified",
+    "checked_at": "2026-12-17"
+  },
+  {
+    "name": "B.BALANCE Pilates",
+    "username": "b.balance_studio",
+    "district": "Silivri",
+    "category": "Pilates",
+    "source": "https://hobile.co/isletme/b-balance-pilates-studio-silivri",
+    "status": "uncertain",
+    "reason": "Directory confirms business handle and district; live profile not verified",
+    "checked_at": "2026-12-17"
   }
 ]

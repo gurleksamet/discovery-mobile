@@ -2561,6 +2561,195 @@
         "User reported Instagram page unavailable; current web access inconclusive"
       ],
       "next_check": null
+    },
+    "409847499070242": {
+      "status": "unavailable",
+      "checked_at": null,
+      "evidence": [
+        "https://help.instagram.com/409847499070242"
+      ],
+      "next_check": null,
+      "reason": "Non-profile route; structural review, not live check"
+    },
+    "alternativebrewing": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [
+        "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+      ],
+      "next_check": "pending",
+      "reason": "Geographic eligibility and live status unverified"
+    },
+    "bookofcoffee": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [
+        "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+      ],
+      "next_check": "pending",
+      "reason": "Geographic eligibility and live status unverified"
+    },
+    "brewmethods": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [
+        "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+      ],
+      "next_check": "pending",
+      "reason": "Geographic eligibility and live status unverified"
+    },
+    "coffee": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [
+        "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+      ],
+      "next_check": "pending",
+      "reason": "Geographic eligibility and live status unverified"
+    },
+    "coffeecupsoftheworld": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [
+        "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+      ],
+      "next_check": "pending",
+      "reason": "Geographic eligibility and live status unverified"
+    },
+    "driftmag": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [
+        "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+      ],
+      "next_check": "pending",
+      "reason": "Geographic eligibility and live status unverified"
+    },
+    "humansofcoffee": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [
+        "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+      ],
+      "next_check": "pending",
+      "reason": "Geographic eligibility and live status unverified"
+    },
+    "junichi_yamaguchi": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [
+        "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+      ],
+      "next_check": "pending",
+      "reason": "Geographic eligibility and live status unverified"
+    },
+    "latte_art_tutorials": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [
+        "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+      ],
+      "next_check": "pending",
+      "reason": "Geographic eligibility and live status unverified"
+    },
+    "lesdeuxmagots": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [
+        "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+      ],
+      "next_check": "pending",
+      "reason": "Geographic eligibility and live status unverified"
+    },
+    "manmakecoffee": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [
+        "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+      ],
+      "next_check": "pending",
+      "reason": "Geographic eligibility and live status unverified"
+    },
+    "perfectdailygrind": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [
+        "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+      ],
+      "next_check": "pending",
+      "reason": "Geographic eligibility and live status unverified"
+    },
+    "roasterdaily": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [
+        "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+      ],
+      "next_check": "pending",
+      "reason": "Geographic eligibility and live status unverified"
+    },
+    "search": {
+      "status": "unavailable",
+      "checked_at": null,
+      "evidence": [
+        "https://privacycenter.instagram.com/search/"
+      ],
+      "next_check": null,
+      "reason": "Non-profile route; structural review, not live check"
+    },
+    "specialtycoffeeassociation": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [
+        "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+      ],
+      "next_check": "pending",
+      "reason": "Geographic eligibility and live status unverified"
+    },
+    "termsofuse": {
+      "status": "unavailable",
+      "checked_at": null,
+      "evidence": [
+        "https://help.instagram.com/termsofuse"
+      ],
+      "next_check": null,
+      "reason": "Non-profile route; structural review, not live check"
+    },
+    "web": {
+      "status": "unavailable",
+      "checked_at": null,
+      "evidence": [
+        "https://applink.instagram.com/web/lite/"
+      ],
+      "next_check": null,
+      "reason": "Non-profile route; structural review, not live check"
+    },
+    "worldofcoffeeofficial": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [
+        "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+      ],
+      "next_check": "pending",
+      "reason": "Geographic eligibility and live status unverified"
+    },
+    "yourcoffee_lab": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [
+        "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+      ],
+      "next_check": "pending",
+      "reason": "Geographic eligibility and live status unverified"
+    },
+    "yoyoha": {
+      "status": "uncertain",
+      "checked_at": null,
+      "evidence": [
+        "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
+      ],
+      "next_check": "pending",
+      "reason": "Geographic eligibility and live status unverified"
     }
   }
 }

@@ -61,5 +61,32 @@
     "source": "https://tr.linkedin.com/posts/jecmuse_kurumsal-hayata-yarat%C4%B1c%C4%B1-bir-mola-seramik-activity-7352743201415249922-cm6W",
     "status": "uncertain",
     "reason": "Business source confirms handle and district; live profile not verified"
+  },
+  {
+    "name": "Ceralogy Studio",
+    "username": "ceralogy",
+    "district": "Başakşehir",
+    "category": "Sanat",
+    "source": "https://www.ceralogy.com/contact",
+    "status": "uncertain",
+    "reason": "Direct Instagram URL inaccessible via web tool on 2026-12-17; source confirms handle and district, not live access"
+  },
+  {
+    "name": "Chloris Ceramic",
+    "username": "chlorisceramic",
+    "district": "Beyoğlu",
+    "category": "Sanat",
+    "source": "https://chlorisceramic.com/pages/contact",
+    "status": "uncertain",
+    "reason": "Direct Instagram URL inaccessible via web tool on 2026-12-17; source confirms handle and district, not live access"
+  },
+  {
+    "name": "Luminart Seramik",
+    "username": "luminart.seramik",
+    "district": "Şişli",
+    "category": "Sanat",
+    "source": "https://armut.com/hizmetveren/kubra-bilgesu-istanbul-sisli-seramik-atolyesi_64087461",
+    "status": "uncertain",
+    "reason": "Direct Instagram URL inaccessible via web tool on 2026-12-17; source confirms handle and district, not live access"
   }
 ]

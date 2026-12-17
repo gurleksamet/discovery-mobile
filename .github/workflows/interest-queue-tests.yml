@@ -1,0 +1,26 @@
+name: Interest queue tests
+on:
+  push:
+    paths:
+      - 'preview/interest-*.mjs'
+      - 'preview/interest-profiles.json'
+      - 'research/interest-queue.test.mjs'
+      - '.github/workflows/interest-queue-tests.yml'
+  pull_request:
+    paths:
+      - 'preview/interest-*.mjs'
+      - 'preview/interest-profiles.json'
+      - 'research/interest-queue.test.mjs'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check preview/interest-panel.mjs
+      - run: node --test research/interest-queue.test.mjs

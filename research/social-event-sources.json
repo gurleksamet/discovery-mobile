@@ -8,7 +8,8 @@
     "Prioritize free RSVP and no admission fee; distinguish required purchases and unknown prices.",
     "Reject conditional companion or verified-member invitation requirements; exclude Kadıköy and Üsküdar. Prefer primary organizer price over aggregator price; unknown or conflicting price is not free. Membership approval and sold-out status must be checked.",
     "Keep organizer sources permanently even when individual events expire or sell out. Track recurring social sports, post-run coffee, walks, social cycling, board games, conversation and dance communities; verify each actual session rather than extrapolating weekly dates. Prioritize free and open solo participation.",
-    "For every event independently verify the organizer's public Instagram profile using official or corroborated sources. Store its URL in event.instagram; never substitute ticket URL or aggregator account. Preserve separate registration URL. If uncertain omit Instagram and recheck later."
+    "For every event independently verify the organizer's public Instagram profile using official or corroborated sources. Store its URL in event.instagram; never substitute ticket URL or aggregator account. Preserve separate registration URL. If uncertain omit Instagram and recheck later.",
+    "Gender balance alone is not a rejection criterion; verify individual male ticket availability where separate quotas exist. Reject mandatory female companion."
   ],
   "sources": [
     {
@@ -171,6 +172,22 @@
       "name": "Meetup sosyal etkinlikler",
       "url": "https://www.meetup.com/find/tr--istanbul/social/",
       "status": "monitor"
+    },
+    {
+      "name": "BiletimGO İstanbul takvimi",
+      "url": "https://www.biletimgo.com/mekan/yabangee-base-1278",
+      "status": "monitor"
+    },
+    {
+      "name": "Wugo İstanbul genel",
+      "url": "https://www.wugo.app/istanbul",
+      "status": "monitor"
+    },
+    {
+      "name": "Jollin Yabangee etkinlikleri",
+      "url": "https://jollin.com.tr/etkinlik/top-secret-networking-night-benjbe/",
+      "status": "monitor",
+      "notes": "Organizatör bağlantısından gelecek etkinlikleri takip et."
     }
   ]
 }

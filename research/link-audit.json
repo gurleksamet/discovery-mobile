@@ -110,10 +110,12 @@
     },
     "harbiyeacikhava": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-17T18:40:16+03:00",
+      "evidence": [
+        "https://www.instagram.com/harbiyeacikhava/"
+      ],
+      "next_check": "2026-12-18",
+      "reason": "Direct URL inaccessible via web tool; no deletion or live verification inferred."
     },
     "ibbfestivalpark": {
       "status": "uncertain",
@@ -124,10 +126,12 @@
     },
     "ibbsporistanbul": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-17T18:40:16+03:00",
+      "evidence": [
+        "https://www.instagram.com/ibbsporistanbul/"
+      ],
+      "next_check": "2026-12-18",
+      "reason": "Direct URL inaccessible via web tool; no deletion or live verification inferred."
     },
     "salt_online": {
       "status": "uncertain",

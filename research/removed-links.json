@@ -10,5 +10,57 @@
     "reason": "User reported unavailable; explicit exclusion requested",
     "evidence": "User report 2026-12-17",
     "removed_at": "2026-12-17T05:47:33+03:00"
+  },
+  {
+    "username": "409847499070242",
+    "reason": "Non-profile Instagram route extracted as account",
+    "evidence": {
+      "status": "candidate",
+      "categories": [
+        "Moda"
+      ],
+      "district": "Bağcılar",
+      "source": "https://help.instagram.com/409847499070242"
+    },
+    "removed_at": "2026-12-17T22:43:51+03:00"
+  },
+  {
+    "username": "search",
+    "reason": "Non-profile Instagram route extracted as account",
+    "evidence": {
+      "status": "candidate",
+      "categories": [
+        "Moda"
+      ],
+      "district": "Bağcılar",
+      "source": "https://privacycenter.instagram.com/search/"
+    },
+    "removed_at": "2026-12-17T22:43:51+03:00"
+  },
+  {
+    "username": "termsofuse",
+    "reason": "Non-profile Instagram route extracted as account",
+    "evidence": {
+      "status": "candidate",
+      "categories": [
+        "Moda"
+      ],
+      "district": "Bağcılar",
+      "source": "https://help.instagram.com/termsofuse"
+    },
+    "removed_at": "2026-12-17T22:43:51+03:00"
+  },
+  {
+    "username": "web",
+    "reason": "Non-profile Instagram route extracted as account",
+    "evidence": {
+      "status": "candidate",
+      "categories": [
+        "Moda"
+      ],
+      "district": "Bağcılar",
+      "source": "https://applink.instagram.com/web/lite/"
+    },
+    "removed_at": "2026-12-17T22:43:51+03:00"
   }
 ]

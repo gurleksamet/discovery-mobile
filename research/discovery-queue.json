@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "name": "SIRRSERAMIK",
+    "handle": "sirrseramik",
+    "district": "Beşiktaş",
+    "categories": [
+      "Sanat"
+    ],
+    "evidence": [
+      "https://sirrseramik.com/tr/pages/contact"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Ardeo Seramik",
+    "handle": "ardeoseramik",
+    "district": "Bahçelievler",
+    "categories": [
+      "Sanat"
+    ],
+    "evidence": [
+      "https://hanterra.com/iletisim.html"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Sanat Meercat",
+    "handle": "sanatmeercat",
+    "district": "Beşiktaş",
+    "categories": [
+      "Sanat"
+    ],
+    "evidence": [
+      "https://hanterra.com/iletisim.html"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Studio Mohs",
+    "handle": "studiomohs",
+    "district": "Beşiktaş",
+    "categories": [
+      "Sanat"
+    ],
+    "evidence": [
+      "https://www.studiomohs.com/contact/"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  }
+]

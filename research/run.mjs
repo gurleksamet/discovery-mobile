@@ -9,6 +9,8 @@ const rules=[['Güzellik',/hairdresser|beauty|massage|spa|cosmetics|nail|barber/
 const start=state.osmCursor||0;
 let added=0, completed=0, errors=[], districtResults=[];
 const target=50, deadline=Date.now()+10*60*1000;
+state.sourceHealth ||= {};
+const checkpoint=()=>{write('../profiles.json',profiles);write('../preview/catalog-metadata.json',metadata);write('./state.json',state);};
 const rotated=config.districts.map((_,i)=>config.districts[(start+i)%config.districts.length]);
 const order=[...new Set([...rotated.slice(0,3),...(state.retryDistricts||[]).slice(0,2),...rotated])].filter(d=>config.districts.includes(d));
 let attempted=0;
@@ -18,6 +20,7 @@ for(const district of order){
  await new Promise(resolve=>setTimeout(resolve,1500));
  try{
   const rows=await discoverDistrict(district);
+  const health=state.sourceHealth[district]||{attempts:0,failures:0,added:0}; health.attempts++; health.failures+=Number(!!rows.sourceFailures?.length); health.lastAttempt=new Date().toISOString(); state.sourceHealth[district]=health;
   const before=added;
   for(const row of rows){
    if(seen.has(row.username))continue;
@@ -30,8 +33,8 @@ for(const district of order){
   }
   districtResults.push({district,found:rows.length,added:added-before,sourceFailures:rows.sourceFailures||[]});
   if(rows.sourceFailures?.length)errors.push({district,error:rows.sourceFailures.join('; '),partial:true});
-  completed++;
- }catch(e){errors.push({district,error:String(e)});continue;}
+  completed++; health.added+=added-before; checkpoint();
+ }catch(e){errors.push({district,error:String(e)});const h=state.sourceHealth[district]||{attempts:0,failures:0,added:0};h.attempts++;h.failures++;h.lastAttempt=new Date().toISOString();state.sourceHealth[district]=h;checkpoint();continue;}
 }
 const attemptedSet=new Set(order.slice(0,attempted));
 const next=rotated.findIndex(d=>!attemptedSet.has(d));

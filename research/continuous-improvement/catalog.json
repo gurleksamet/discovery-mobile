@@ -1,67 +1,94 @@
 {
-  "date": "2026-12-17T09:49:23+03:00",
+  "date": "2026-12-17T10:41:04+03:00",
   "baseline": {
     "profiles": 357,
     "metadata": 338,
-    "duplicates": 0,
-    "invalid": 0,
-    "blockedActive": [],
-    "missingAudit": 0,
-    "orphanAudit": [
-      "sinemateksinemaevi",
-      "chris.guzellikk",
-      "neuguzellikesenyurtt"
+    "checked": 1,
+    "verified": 0,
+    "quarantine": 10,
+    "added": [
+      "ceralogy",
+      "chlorisceramic",
+      "luminart.seramik"
     ],
-    "checked": 3,
-    "verified": 0
+    "blockedActive": 0
   },
-  "experiment": "Full local structural audit and business-authored LinkedIn source rotation",
+  "experiment": "Compare business-owned contact pages against service directory for explicit handle and district; three direct profile attempts",
   "results": {
-    "structural_checked": 357,
+    "source_candidates": 3,
+    "new_pending": 3,
     "live_verified": 0,
     "active_added": 0,
-    "active_removed": 0,
-    "new_pending": 1
+    "active_removed": 0
   },
-  "blocker": "Search did not return direct festival profile results; source evidence is not live verification",
-  "next": "Use authorized direct profile access if available; reconcile audit orphan records without losing history",
-  "handoff": "Development: enforce exclusion archive at ingestion; quality: check metadata coverage and audit state",
+  "blocker": "Direct Instagram URLs inaccessible; no live verification; other motor files returned 404",
+  "next": "Try permitted profile access only when available; prioritize official contact pages and reconcile metadata with evidence",
+  "handoff": "Development: enforce exclusion archive; quality: distinguish attempted from verified and reconcile metadata",
   "previous": {
-    "date": "2026-12-17T06:42:07+03:00",
+    "date": "2026-12-17T09:49:23+03:00",
     "baseline": {
-      "profiles": 358,
-      "metadata": 339,
-      "duplicates": 0
+      "profiles": 357,
+      "metadata": 338,
+      "duplicates": 0,
+      "invalid": 0,
+      "blockedActive": [],
+      "missingAudit": 0,
+      "orphanAudit": [
+        "sinemateksinemaevi",
+        "chris.guzellikk",
+        "neuguzellikesenyurtt"
+      ],
+      "checked": 3,
+      "verified": 0
     },
-    "experiment": "Direct access plus independent recent content and official source; sports search rotation",
+    "experiment": "Full local structural audit and business-authored LinkedIn source rotation",
     "results": {
-      "active_attempted": 1,
-      "quarantine_attempted": 2,
+      "structural_checked": 357,
       "live_verified": 0,
       "active_added": 0,
-      "active_removed": 0
+      "active_removed": 0,
+      "new_pending": 1
     },
-    "blocker": "Three Instagram URLs inaccessible via web tool; sports directory result closed and no eligible handle",
-    "next": "Test another permitted direct access method; keep uncertain rather than delete",
-    "handoff": "Development: consume exclusion archive; quality: test uncertain handling",
+    "blocker": "Search did not return direct festival profile results; source evidence is not live verification",
+    "next": "Use authorized direct profile access if available; reconcile audit orphan records without losing history",
+    "handoff": "Development: enforce exclusion archive at ingestion; quality: check metadata coverage and audit state",
     "previous": {
-      "date": "2026-12-17T05:47:33+03:00",
+      "date": "2026-12-17T06:42:07+03:00",
       "baseline": {
         "profiles": 358,
-        "metadata": 341,
+        "metadata": 339,
         "duplicates": 0
       },
-      "experiment": "Business contact pages then direct Instagram access",
+      "experiment": "Direct access plus independent recent content and official source; sports search rotation",
       "results": {
-        "source_candidates": 6,
-        "new_pending": 6,
+        "active_attempted": 1,
+        "quarantine_attempted": 2,
         "live_verified": 0,
         "active_added": 0,
         "active_removed": 0
       },
-      "blocker": "Direct Instagram URLs inaccessible via web tool; cannot infer deletion or live status",
-      "next": "Rotate district/category and test direct profile access without bypassing restrictions",
-      "handoff": "Development should consume exclusion archive and quarantine; no active catalog edits this run"
+      "blocker": "Three Instagram URLs inaccessible via web tool; sports directory result closed and no eligible handle",
+      "next": "Test another permitted direct access method; keep uncertain rather than delete",
+      "handoff": "Development: consume exclusion archive; quality: test uncertain handling",
+      "previous": {
+        "date": "2026-12-17T05:47:33+03:00",
+        "baseline": {
+          "profiles": 358,
+          "metadata": 341,
+          "duplicates": 0
+        },
+        "experiment": "Business contact pages then direct Instagram access",
+        "results": {
+          "source_candidates": 6,
+          "new_pending": 6,
+          "live_verified": 0,
+          "active_added": 0,
+          "active_removed": 0
+        },
+        "blocker": "Direct Instagram URLs inaccessible via web tool; cannot infer deletion or live status",
+        "next": "Rotate district/category and test direct profile access without bypassing restrictions",
+        "handoff": "Development should consume exclusion archive and quarantine; no active catalog edits this run"
+      }
     }
   }
 }

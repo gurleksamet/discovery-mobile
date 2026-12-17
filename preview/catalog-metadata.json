@@ -262,20 +262,6 @@
       "category_assigned": true
     }
   },
-  "zezuworkshop": {
-    "district": null,
-    "categories": [
-      "Sanat"
-    ],
-    "status": "pending",
-    "link_verified": false,
-    "evidence": [],
-    "light_review": {
-      "format_valid": true,
-      "scope": "unknown",
-      "category_assigned": true
-    }
-  },
   "tirnakland": {
     "district": null,
     "categories": [

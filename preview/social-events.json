@@ -16,5 +16,22 @@
     "eventSourceVerified": true,
     "venue": "Make Me Joi, Yeşilköy",
     "price": "Açıklanmadı"
+  },
+  {
+    "id": "yabangee-nation-20261219",
+    "title": "Nation to Nation",
+    "organizer": "Yabangee",
+    "district": "Beyoğlu",
+    "venue": "Yabangee Base, Cihangir",
+    "start": "2026-12-19T20:00:00+03:00",
+    "category": "Uluslararası Buluşmalar",
+    "description": "Sohbet, kültür paylaşımı ve tanışma oyunları. 18+; girişte cinsiyet dengesi ve mekân onayı uygulanır.",
+    "price": "200 TL",
+    "solo": true,
+    "status": "source_supported",
+    "eventSourceVerified": true,
+    "checkedAt": "2026-12-17",
+    "source": "https://biletino.com/tr/e-1ea5/nation-to-nation-an-international-meetup-event/",
+    "registration": "https://biletino.com/tr/e-1ea5/nation-to-nation-an-international-meetup-event/"
   }
 ]

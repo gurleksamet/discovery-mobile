@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-17",
+  "baseline": {
+    "sha": "9a6c648ebdf00525b9e358d29d015d99902accc5",
+    "queue": 0,
+    "attempted": 25,
+    "sourceErrors": 25,
+    "added": 0,
+    "syntheticCorrect": 2
+  },
+  "experiment": "Distinguish empty results from source failure",
+  "results": {
+    "syntheticCorrect": 5,
+    "syntheticTotal": 5,
+    "outageDetected": 25,
+    "liveYield": null
+  },
+  "blocker": "Both Overpass endpoints failed; cooldown; source success timestamp misleading; live fallback untested",
+  "next": "Test licensed CKAN source adapter independently; no live promotion",
+  "handoff": "Development: classify district outcomes separately from loop completion; do not advance lastSourceSuccess on all-failed runs; retain retry state. Quality: test all-failed and partial outcomes.",
+  "previous": "research/evolution/2026-12-17-ckan-response-contract.md",
+  "sources": [
+    "https://docs.ckan.org/en/latest/api/",
+    "https://github.com/gurleksamet/discovery-mobile/actions/runs/50009661278"
+  ]
+}

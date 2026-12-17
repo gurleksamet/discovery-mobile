@@ -9,7 +9,7 @@ function retryDelay(value, now=Date.now()){
   const delay=Number.isFinite(seconds)?seconds*1000:Date.parse(value)-now;
   return Number.isFinite(delay)?Math.max(60000,delay):60000;
 }
-let wikidataUntil=0;
+const wikidataKey='https://query.wikidata.org/sparql';
 
 async function discoverOverpass(district) {
   if (!/^[\p{L}]+$/u.test(district)) throw new Error('Invalid district');
@@ -47,8 +47,8 @@ async function discoverOverpass(district) {
   });
 }
 
-async function discoverWikidata(district){
-  if(Date.now()<wikidataUntil)throw new Error('Wikidata temporary cooldown');
+async function queryWikidata(district){
+  if(Date.now()<(cooldown.get(wikidataKey)||0))throw new Error('Wikidata temporary cooldown');
   const literal=JSON.stringify(district);
   const query=`SELECT DISTINCT ?item ?name ?handle ?kind WHERE {
     ?district rdfs:label ${literal}@tr; wdt:P131* wd:Q406.
@@ -60,7 +60,7 @@ async function discoverWikidata(district){
   } LIMIT 250`;
   const response=await fetch('https://query.wikidata.org/sparql?'+new URLSearchParams({query,format:'json'}),{headers:{Accept:'application/sparql-results+json','User-Agent':'DiscoveryCatalog/1.0 (github.com/gurleksamet/discovery-mobile)'},signal:AbortSignal.timeout(20000)});
   if(!response.ok){
-    wikidataUntil=Date.now()+(response.status===403?24*60*60*1000:retryDelay(response.headers.get('Retry-After')));
+    cooldown.set(wikidataKey,Date.now()+(response.status===403?24*60*60*1000:retryDelay(response.headers.get('Retry-After'))));
     throw new Error('Wikidata HTTP '+response.status);
   }
   const data=await response.json();
@@ -70,6 +70,10 @@ async function discoverWikidata(district){
     if(!username || !/^[a-z0-9._]{1,30}$/.test(username) || !b.name?.value || !b.item?.value) return [];
     return [{name:b.name.value,username,district,tags:{office:'organization',kind:b.kind?.value||'',name:b.name.value},source:b.item.value}];
   });
+}
+async function discoverWikidata(district){
+ if(Date.now()<(cooldown.get(wikidataKey)||0))throw new Error('Wikidata temporary cooldown');
+ try{const rows=await queryWikidata(district);cooldown.delete(wikidataKey);failuresByEndpoint.delete(wikidataKey);return rows;}catch(e){const n=(failuresByEndpoint.get(wikidataKey)||0)+1;failuresByEndpoint.set(wikidataKey,n);cooldown.set(wikidataKey,Math.max(cooldown.get(wikidataKey)||0,Date.now()+Math.min(3600000,60000*2**Math.min(n-1,6))));throw e;}
 }
 export async function discoverDistrict(district){
   if(!/^[\p{L}]+$/u.test(district))throw new Error('Invalid district');

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Zezu Workshop",
+    "username": "zezuworkshop",
+    "district": "Üsküdar",
+    "evidence": [
+      "https://zezuworkshop.com/iletisim/"
+    ],
+    "metadata": {
+      "district": null,
+      "categories": [
+        "Sanat"
+      ],
+      "status": "pending",
+      "link_verified": false,
+      "evidence": [],
+      "light_review": {
+        "format_valid": true,
+        "scope": "unknown",
+        "category_assigned": true
+      }
+    },
+    "reason": "Confirmed Anatolian location, not deletion",
+    "date": "2026-12-17"
+  }
+]

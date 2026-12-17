@@ -3,10 +3,13 @@
   "accounts": {
     "iksv_istanbul": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-17T06:42:07+03:00",
+      "evidence": [
+        "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin",
+        "https://www.pixnoy.com/profile/iksv_istanbul/"
+      ],
+      "next_check": "2026-12-18",
+      "reason": "Direct Instagram URL inaccessible via web tool; independent recent content and official handle support existence but not live accessibility"
     },
     "saloniksv": {
       "status": "uncertain",

@@ -88,17 +88,25 @@
     },
     "istkitapcisi": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-17T16:46:55+03:00",
+      "evidence": [
+        "https://www.instagram.com/istkitapcisi/",
+        "https://kultur.istanbul/gorsel/2021/04/2023-KULTUR-AS-FAALIYET-RAPORU.pdf#page=10",
+        "https://kultur.istanbul/istanbul-kitapcisi-ve-taksim-sanat-base-istanbulda/"
+      ],
+      "next_check": "2026-12-18",
+      "reason": "Direct URL inaccessible via web tool; institutional evidence not live verification"
     },
     "ibbtaksimsanat": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-17T16:46:55+03:00",
+      "evidence": [
+        "https://www.instagram.com/ibbtaksimsanat/",
+        "https://kultur.istanbul/gorsel/2021/04/2023-KULTUR-AS-FAALIYET-RAPORU.pdf#page=10",
+        "https://kultur.istanbul/istanbul-kitapcisi-ve-taksim-sanat-base-istanbulda/"
+      ],
+      "next_check": "2026-12-18",
+      "reason": "Direct URL inaccessible via web tool; institutional evidence not live verification"
     },
     "harbiyeacikhava": {
       "status": "uncertain",

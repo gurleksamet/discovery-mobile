@@ -4,7 +4,8 @@
     "European Istanbul only",
     "Adults, solo admission including men, no required companion",
     "Future dated, specific event, verify open registration and location before publishing",
-    "Remove expired or cancelled events; respect organizer rules"
+    "Remove expired or cancelled events; respect organizer rules",
+    "Prioritize free RSVP and no admission fee; distinguish required purchases and unknown prices."
   ],
   "sources": [
     {
@@ -40,6 +41,11 @@
     {
       "name": "Istanbul Community",
       "url": "https://www.meetup.com/istanbul-community-for-foreigners-english-speakers/",
+      "status": "monitor"
+    },
+    {
+      "name": "CityInEurope ücretsiz",
+      "url": "https://cityineurope.com/istanbul/free-events",
       "status": "monitor"
     }
   ]

@@ -143,5 +143,14 @@
     "source": "https://taksimsanat.com/iletisim/",
     "status": "uncertain",
     "reason": "Source lists handle and district; live Instagram not verified"
+  },
+  {
+    "name": "Doruk Kırtasiye / Hobi Atölyesi",
+    "username": "doruksanatatolye",
+    "district": "Çatalca",
+    "category": "Sanat",
+    "source": "https://www.atolyo.com/atolye/doruk-kirtasiye-hobi-atolyesi",
+    "status": "uncertain",
+    "reason": "Directory shows handle and district; live Instagram profile not verified"
   }
 ]

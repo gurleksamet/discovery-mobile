@@ -1,3 +1,4 @@
+export const normalizeInstagramHandle = raw=>{if(typeof raw!=="string")return null;const m=raw.trim().match(/^(?:https?:\/\/(?:www\.)?instagram\.com\/|@)?([a-z0-9._]{1,30})\/?(?:\?[^\s]*)?$/i);return m&&!/^(p|reel|reels|stories|explore|accounts|direct|tv|about|developer|legal|privacy|challenge|web|share)$/i.test(m[1])?m[1].toLowerCase():null;};
 const cooldown=new Map();
 const failuresByEndpoint=new Map();
 export function restoreSourceHealth(saved={}){for(const [key,value] of Object.entries(saved)){if(Number.isFinite(value.until)&&value.until>Date.now())cooldown.set(key,value.until);if(Number.isInteger(value.failures))failuresByEndpoint.set(key,value.failures);}}
@@ -41,9 +42,9 @@ async function discoverOverpass(district) {
     const t=e.tags || {};
     if (!t.name || !(t.shop || t.amenity || t.leisure || t.office || t.craft || t.sport || t.tourism || t.healthcare)) return [];
     const raw=(t['contact:instagram'] || t.instagram || '').trim();
-    const match=raw.match(/^(?:https?:\/\/(?:www\.)?instagram\.com\/|@)?([a-zA-Z0-9._]{1,30})\/?(?:\?[^ ]*)?$/i);
-    if (!match || /^(p|reel|stories|explore|accounts)$/i.test(match[1])) return [];
-    return [{name:t.name,username:match[1].toLowerCase(),district,tags:t,source:'https://www.openstreetmap.org/'+e.type+'/'+e.id}];
+    const username=normalizeInstagramHandle(raw);
+    if (!username) return [];
+    return [{name:t.name,username,district,tags:t,source:'https://www.openstreetmap.org/'+e.type+'/'+e.id}];
   });
 }
 
@@ -66,7 +67,7 @@ async function queryWikidata(district){
   const data=await response.json();
   if(!Array.isArray(data.results?.bindings))throw new Error('Invalid Wikidata response');
   return data.results.bindings.flatMap(b=>{
-    const username=b.handle?.value?.toLowerCase();
+    const username=normalizeInstagramHandle(b.handle?.value);
     if(!username || !/^[a-z0-9._]{1,30}$/.test(username) || !b.name?.value || !b.item?.value) return [];
     return [{name:b.name.value,username,district,tags:{office:'organization',kind:b.kind?.value||'',name:b.name.value},source:b.item.value}];
   });

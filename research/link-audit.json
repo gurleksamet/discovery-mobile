@@ -155,14 +155,14 @@
     },
     "salt_online": {
       "status": "uncertain",
-      "checked_at": "2026-12-17T19:45:23+03:00",
+      "checked_at": "2026-12-18T08:41:43+03:00",
       "evidence": [
         "https://www.instagram.com/salt_online/",
         "https://saltonline.org/tr/iletisim",
         "https://www.pixnoy.com/profile/salt_online/"
       ],
-      "next_check": "2026-12-18",
-      "reason": "Direct URL inaccessible via web tool; external source is not live proof"
+      "next_check": "2026-12-19",
+      "reason": "Direct URL inaccessible via web tool; no live proof or deletion proof"
     },
     "sinemateksinemaevi": {
       "status": "uncertain",
@@ -302,10 +302,12 @@
     },
     "istanbulmodern": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-18T08:41:43+03:00",
+      "evidence": [
+        "https://www.instagram.com/istanbulmodern/"
+      ],
+      "next_check": "2026-12-19",
+      "reason": "Direct URL inaccessible via web tool; no live proof or deletion proof"
     },
     "sakipsabancimuzesi": {
       "status": "uncertain",

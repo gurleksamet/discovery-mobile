@@ -5183,5 +5183,21 @@
     ],
     "district": "Bağcılar",
     "source": "https://applink.instagram.com/web/lite/"
+  },
+  "bigjohngolfs": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Bakırköy",
+    "source": "https://ziregolf.com/who-is-big-john/"
+  },
+  "bigjohnsjerky": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Bakırköy",
+    "source": "https://x.com/BigJohnsJerky"
   }
 }

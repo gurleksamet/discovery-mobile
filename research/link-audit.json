@@ -222,17 +222,21 @@
     },
     "su.beauty.nail": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-18T13:47:32+03:00",
+      "evidence": [
+        "https://www.instagram.com/su.beauty.nail/"
+      ],
+      "next_check": "2026-12-19",
+      "reason": "Direct public URL inaccessible via web tool; no deletion or live verification evidence."
     },
     "nailnissbar": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-18T13:47:32+03:00",
+      "evidence": [
+        "https://www.instagram.com/nailnissbar/"
+      ],
+      "next_check": "2026-12-19",
+      "reason": "Direct public URL inaccessible via web tool; no deletion or live verification evidence."
     },
     "deryabeautyyy": {
       "status": "uncertain",

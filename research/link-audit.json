@@ -137,19 +137,21 @@
     },
     "ibbfestivalpark": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-18T07:43:00+03:00",
+      "evidence": [
+        "https://www.instagram.com/ibbfestivalpark/"
+      ],
+      "next_check": "2026-12-19",
+      "reason": "Direct URL inaccessible via web tool; no live verification or deletion evidence"
     },
     "ibbsporistanbul": {
       "status": "uncertain",
-      "checked_at": "2026-12-17T18:40:16+03:00",
+      "checked_at": "2026-12-18T07:43:00+03:00",
       "evidence": [
         "https://www.instagram.com/ibbsporistanbul/"
       ],
-      "next_check": "2026-12-18",
-      "reason": "Direct URL inaccessible via web tool; no deletion or live verification inferred."
+      "next_check": "2026-12-19",
+      "reason": "Direct URL inaccessible via web tool; no live verification or deletion evidence"
     },
     "salt_online": {
       "status": "uncertain",

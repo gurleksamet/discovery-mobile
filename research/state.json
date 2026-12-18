@@ -3,7 +3,7 @@
   "completedQueries": 0,
   "lastSuccessfulRun": "2026-12-15T17:36:34.695Z",
   "totalAdded": 70,
-  "osmCursor": 6,
+  "osmCursor": 7,
   "lastRun": {
     "added": 0,
     "queued": 0,
@@ -13,27 +13,17 @@
     "targetMet": false,
     "errors": [
       {
-        "district": "Başakşehir",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: OSM3S Response The data included in this document is from www.openstreetmap.org. The data is made available under ODbL. Error : runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7",
-        "partial": true
-      },
-      {
-        "district": "Bayrampaşa",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
-        "partial": true
-      },
-      {
         "district": "Beşiktaş",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
-        "partial": true
-      },
-      {
-        "district": "Bakırköy",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "error": "overpass: Error: https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: OSM3S Response The data included in this document is from www.openstreetmap.org. The data is made available under ODbL. Error : runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7; https://overpass-api.de/api/interpreter: temporary cooldown",
         "partial": true
       },
       {
         "district": "Beylikdüzü",
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
+      },
+      {
+        "district": "Başakşehir",
         "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
         "partial": true
       },
@@ -136,35 +126,30 @@
         "district": "Bahçelievler",
         "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
         "partial": true
+      },
+      {
+        "district": "Bakırköy",
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       }
     ],
     "districtResults": [
       {
-        "district": "Başakşehir",
-        "found": 0,
-        "added": 0,
-        "sourceFailures": [
-          "overpass: Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: OSM3S Response The data included in this document is from www.openstreetmap.org. The data is made available under ODbL. Error : runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7"
-        ]
-      },
-      {
         "district": "Bayrampaşa",
-        "found": 0,
+        "found": 3,
         "added": 0,
-        "sourceFailures": [
-          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
-        ]
+        "sourceFailures": []
       },
       {
         "district": "Beşiktaş",
         "found": 0,
         "added": 0,
         "sourceFailures": [
-          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+          "overpass: Error: https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: OSM3S Response The data included in this document is from www.openstreetmap.org. The data is made available under ODbL. Error : runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7; https://overpass-api.de/api/interpreter: temporary cooldown"
         ]
       },
       {
-        "district": "Bakırköy",
+        "district": "Beylikdüzü",
         "found": 0,
         "added": 0,
         "sourceFailures": [
@@ -172,7 +157,7 @@
         ]
       },
       {
-        "district": "Beylikdüzü",
+        "district": "Başakşehir",
         "found": 0,
         "added": 0,
         "sourceFailures": [
@@ -338,17 +323,23 @@
         "sourceFailures": [
           "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
         ]
+      },
+      {
+        "district": "Bakırköy",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
       }
     ],
-    "at": "2026-12-18T18:52:58.611Z",
+    "at": "2026-12-18T22:46:19.177Z",
     "outcome": "partial_source_failure"
   },
   "retryDistricts": [
-    "Başakşehir",
-    "Bayrampaşa",
     "Beşiktaş",
-    "Bakırköy",
     "Beylikdüzü",
+    "Başakşehir",
     "Beyoğlu",
     "Büyükçekmece",
     "Çatalca",
@@ -368,170 +359,171 @@
     "Arnavutköy",
     "Avcılar",
     "Bağcılar",
-    "Bahçelievler"
+    "Bahçelievler",
+    "Bakırköy"
   ],
   "lastProductiveRun": "2026-12-15T17:36:34.695Z",
-  "lastSourceSuccess": "2026-12-18T18:52:58.611Z",
+  "lastSourceSuccess": "2026-12-18T22:46:19.177Z",
   "sourceHealth": {
     "Şişli": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:46.537Z"
+      "lastAttempt": "2026-12-18T22:46:05.348Z"
     },
     "Zeytinburnu": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:48.720Z"
+      "lastAttempt": "2026-12-18T22:46:07.131Z"
     },
     "Arnavutköy": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:50.857Z"
+      "lastAttempt": "2026-12-18T22:46:10.036Z"
     },
     "Sultangazi": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:44.769Z"
+      "lastAttempt": "2026-12-18T22:46:02.800Z"
     },
     "Avcılar": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:52.768Z"
+      "lastAttempt": "2026-12-18T22:46:12.839Z"
     },
     "Bağcılar": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:54.749Z"
+      "lastAttempt": "2026-12-18T22:46:14.691Z"
     },
     "Bahçelievler": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:58.610Z"
+      "lastAttempt": "2026-12-18T22:46:17.287Z"
     },
     "Bakırköy": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:12.552Z"
+      "lastAttempt": "2026-12-18T22:46:19.176Z"
     },
     "Başakşehir": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:06.317Z"
+      "lastAttempt": "2026-12-18T22:45:34.967Z"
     },
     "Bayrampaşa": {
-      "attempts": 8,
+      "attempts": 9,
       "failures": 8,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:08.513Z"
+      "lastAttempt": "2026-12-18T22:45:26.807Z"
     },
     "Beşiktaş": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:10.552Z"
+      "lastAttempt": "2026-12-18T22:45:29.473Z"
     },
     "Beylikdüzü": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:14.601Z"
+      "lastAttempt": "2026-12-18T22:45:31.433Z"
     },
     "Beyoğlu": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:16.507Z"
+      "lastAttempt": "2026-12-18T22:45:36.712Z"
     },
     "Büyükçekmece": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:18.453Z"
+      "lastAttempt": "2026-12-18T22:45:38.889Z"
     },
     "Çatalca": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:20.382Z"
+      "lastAttempt": "2026-12-18T22:45:40.862Z"
     },
     "Esenler": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:22.455Z"
+      "lastAttempt": "2026-12-18T22:45:42.820Z"
     },
     "Esenyurt": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:24.444Z"
+      "lastAttempt": "2026-12-18T22:45:44.676Z"
     },
     "Eyüpsultan": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:26.402Z"
+      "lastAttempt": "2026-12-18T22:45:46.462Z"
     },
     "Fatih": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:30.496Z"
+      "lastAttempt": "2026-12-18T22:45:49.470Z"
     },
     "Gaziosmanpaşa": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:32.536Z"
+      "lastAttempt": "2026-12-18T22:45:51.560Z"
     },
     "Güngören": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:34.566Z"
+      "lastAttempt": "2026-12-18T22:45:53.427Z"
     },
     "Kağıthane": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:36.424Z"
+      "lastAttempt": "2026-12-18T22:45:55.180Z"
     },
     "Küçükçekmece": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:38.272Z"
+      "lastAttempt": "2026-12-18T22:45:57.041Z"
     },
     "Sarıyer": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:40.662Z"
+      "lastAttempt": "2026-12-18T22:45:58.844Z"
     },
     "Silivri": {
-      "attempts": 8,
-      "failures": 8,
+      "attempts": 9,
+      "failures": 9,
       "added": 0,
-      "lastAttempt": "2026-12-18T18:52:42.707Z"
+      "lastAttempt": "2026-12-18T22:46:00.651Z"
     }
   },
   "endpointHealth": {
     "https://overpass-api.de/api/interpreter": {
-      "until": 1797623523570,
-      "failures": 8
+      "until": 1797637522814,
+      "failures": 9
     },
     "https://overpass.private.coffee/api/interpreter": {
-      "until": 1797623525315,
-      "failures": 8
+      "until": 1797633988473,
+      "failures": 1
     }
   },
   "totalQueued": 0

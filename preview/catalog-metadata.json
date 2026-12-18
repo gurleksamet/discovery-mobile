@@ -4983,14 +4983,6 @@
     ],
     "checked_at": "2026-12-17"
   },
-  "409847499070242": {
-    "status": "candidate",
-    "categories": [
-      "Moda"
-    ],
-    "district": "Bağcılar",
-    "source": "https://help.instagram.com/409847499070242"
-  },
   "alternativebrewing": {
     "status": "candidate",
     "categories": [
@@ -5117,14 +5109,6 @@
     "district": "Beyoğlu",
     "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
   },
-  "search": {
-    "status": "candidate",
-    "categories": [
-      "Moda"
-    ],
-    "district": "Bağcılar",
-    "source": "https://privacycenter.instagram.com/search/"
-  },
   "specialtycoffeeassociation": {
     "status": "candidate",
     "categories": [
@@ -5133,22 +5117,6 @@
     ],
     "district": "Beyoğlu",
     "source": "https://www.peramuzesi.org.tr/blog/buram-buram-kahve-kokan-17-instagram-hesabi/1561"
-  },
-  "termsofuse": {
-    "status": "candidate",
-    "categories": [
-      "Moda"
-    ],
-    "district": "Bağcılar",
-    "source": "https://help.instagram.com/termsofuse"
-  },
-  "web": {
-    "status": "candidate",
-    "categories": [
-      "Moda"
-    ],
-    "district": "Bağcılar",
-    "source": "https://applink.instagram.com/web/lite/"
   },
   "worldofcoffeeofficial": {
     "status": "candidate",

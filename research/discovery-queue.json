@@ -54,5 +54,19 @@
     "kind": "organization",
     "status": "pending",
     "link_verified": false
+  },
+  {
+    "name": "B.BALANCE Pilates/Studio",
+    "handle": "b.balance_studio",
+    "district": "Silivri",
+    "categories": [
+      "Pilates"
+    ],
+    "evidence": [
+      "https://firmarehberim.com/b-balance-pilates-studio-silivri"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
   }
 ]

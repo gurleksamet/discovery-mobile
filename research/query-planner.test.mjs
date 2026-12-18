@@ -25,3 +25,8 @@ test('invalid inputs rejected',()=>{
  assert.throws(()=>plan(-1,50));
  assert.throws(()=>plan(0,0));
 });
+
+import {normalizeInstagramHandle} from './osm-source.mjs';
+test('production adapter rejects non-profile routes',()=>{
+ for(const [input,expected] of [["@Studio.Example","studio.example"],["https://www.instagram.com/Studio.Example/?hl=tr","studio.example"],["https://instagram.com/p/abc/",null],["reels",null],["accounts",null],["https://instagram.com.evil.example/studio",null],["direct",null],["",null],[null,null]]) assert.equal(normalizeInstagramHandle(input),expected,String(input));
+});

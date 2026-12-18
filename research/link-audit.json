@@ -75,17 +75,25 @@
     },
     "filmekimi": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-18T03:41:09+03:00",
+      "evidence": [
+        "https://www.instagram.com/filmekimi/",
+        "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin",
+        "https://filmekimi.iksv.org/"
+      ],
+      "next_check": "2026-12-19",
+      "reason": "Direct URL inaccessible via web tool; institutional evidence is not live verification"
     },
     "kopru_bridge": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-18T03:41:09+03:00",
+      "evidence": [
+        "https://www.instagram.com/kopru_bridge/",
+        "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin",
+        "https://film.iksv.org/tr/haberler/koprude-bulusmalar-work-in-progress-platformu-icin-basvurular-acildi-2"
+      ],
+      "next_check": "2026-12-19",
+      "reason": "Direct URL inaccessible via web tool; institutional evidence is not live verification"
     },
     "kultur_istanbul": {
       "status": "uncertain",

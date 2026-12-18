@@ -28,5 +28,11 @@
     "checked_at": "2026-12-18T08:09:59.179197+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "istanbultiyatrofestivali": {
+    "status": "blocked",
+    "checked_at": "2026-12-18T15:03:17.855011+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

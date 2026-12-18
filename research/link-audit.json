@@ -183,10 +183,12 @@
     },
     "tirnakland": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-18T09:47:40+03:00",
+      "evidence": [
+        "https://www.instagram.com/tirnakland/"
+      ],
+      "next_check": "2026-12-19",
+      "reason": "Direct URL inaccessible via web tool; no evidence of deletion or live profile."
     },
     "mozaikstudioistanbul": {
       "status": "uncertain",
@@ -197,10 +199,12 @@
     },
     "zenhobisanat": {
       "status": "uncertain",
-      "checked_at": null,
-      "evidence": [],
-      "next_check": "pending",
-      "reason": "Live check not performed"
+      "checked_at": "2026-12-18T09:47:40+03:00",
+      "evidence": [
+        "https://www.instagram.com/zenhobisanat/"
+      ],
+      "next_check": "2026-12-19",
+      "reason": "Direct URL inaccessible via web tool; no evidence of deletion or live profile."
     },
     "tirnaksanatibesiktas": {
       "status": "uncertain",

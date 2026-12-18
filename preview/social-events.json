@@ -114,5 +114,41 @@
     "instagram": "https://www.instagram.com/rebornclubb/",
     "registrationStatus": "listed_open",
     "image": "https://svpqhrzdkrmzobbfwwji.supabase.co/storage/v1/object/public/media/photos/168be5a6-8534-4285-9c6e-a7973388c1e0.webp"
+  },
+  {
+    "id": "atelier-di-arte-resim-20261223",
+    "title": "Resim Atölyesi",
+    "organizer": "Atelier Di Arte",
+    "district": "Beşiktaş",
+    "venue": "Metehan Sokak, Kır Apartmanı No: 5, Ulus",
+    "start": "2026-12-23T19:00:00+03:00",
+    "category": "Resim",
+    "description": "Eğitmen eşliğinde iki saatlik resim atölyesi; en çok 8 kişi. Deneyim gerekmiyor, malzemeler ve ikram dahil. 7 yaş ve üzeri, yetişkinlere de açık.",
+    "price": "1.500 TL",
+    "solo": true,
+    "status": "source_supported",
+    "eventSourceVerified": true,
+    "checkedAt": "2026-12-18",
+    "source": "https://workshopie.com/resim-atolyesi/atelier-di-arte",
+    "registration": "https://workshopie.com/resim-atolyesi/atelier-di-arte",
+    "registrationStatus": "listed_open"
+  },
+  {
+    "id": "atelier-di-arte-resim-20261230",
+    "title": "Resim Atölyesi",
+    "organizer": "Atelier Di Arte",
+    "district": "Beşiktaş",
+    "venue": "Metehan Sokak, Kır Apartmanı No: 5, Ulus",
+    "start": "2026-12-30T19:00:00+03:00",
+    "category": "Resim",
+    "description": "Eğitmen eşliğinde iki saatlik resim atölyesi; en çok 8 kişi. Deneyim gerekmiyor, malzemeler ve ikram dahil. 7 yaş ve üzeri, yetişkinlere de açık.",
+    "price": "1.500 TL",
+    "solo": true,
+    "status": "source_supported",
+    "eventSourceVerified": true,
+    "checkedAt": "2026-12-18",
+    "source": "https://workshopie.com/resim-atolyesi/atelier-di-arte",
+    "registration": "https://workshopie.com/resim-atolyesi/atelier-di-arte",
+    "registrationStatus": "listed_open"
   }
 ]

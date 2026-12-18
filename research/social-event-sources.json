@@ -235,6 +235,18 @@
       "name": "Zinde Yaşam",
       "url": "https://zinde.org.tr/",
       "status": "monitor"
+    },
+    {
+      "name": "Adresim Doğa",
+      "url": "https://adresimdoga.tr/",
+      "status": "monitor",
+      "notes": "Etkinlik tarihini ve açık kontenjanı organizatör sayfasından doğrula."
+    },
+    {
+      "name": "Runawayzone",
+      "url": "https://www.runawayzone.com/",
+      "status": "monitor",
+      "notes": "Etkinlik tarihini ve açık kontenjanı organizatör sayfasından doğrula."
     }
   ]
 }

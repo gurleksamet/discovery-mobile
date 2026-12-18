@@ -293,6 +293,12 @@
       "url": "https://issanat.com.tr/etkinlik-takvimi/",
       "status": "monitor",
       "notes": "Etkinlik bazında yetişkin, bireysel katılım ve açık kayıt doğrulanmalı."
+    },
+    {
+      "name": "GLASS Padel turnuva takvimi",
+      "url": "https://glasspadelapp.com/tournament?status=recruiting",
+      "status": "monitor",
+      "notes": "Americano ve Mexicano dahil; Avrupa Yakası konumu, yetişkin ve partnersiz kayıt koşulları ile gerçek kontenjanı doğrula."
     }
   ]
 }

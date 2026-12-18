@@ -1,114 +1,99 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-18T09:47:40+03:00",
   "baseline": {
-    "profiles": 379,
-    "archived_reentries": 4,
-    "checked": 14
+    "checked": 16,
+    "queue": 5
   },
-  "experiment": "Case-insensitive archive reconciliation against entire catalog and metadata",
+  "experiment": "Rotate to null checked_at records; dance school contact pages; count actual checks not placeholder entries",
   "results": {
+    "checked": 18,
     "active_profiles": 375,
-    "archived_reentries": 0,
     "live_attempts": 2,
-    "live_verified": 0
+    "live_verified": 0,
+    "queue": 7,
+    "new_pending": 2
   },
-  "blocker": "Direct Instagram access unavailable; development learning file 404; upstream writer may reintroduce archived routes",
-  "next": "Enforce archive exclusion at writer boundary; rotate unattempted profiles",
-  "handoff": "Development: apply archive gate before every catalog write; quality: regression test four archived routes",
+  "blocker": "Instagram direct URLs inaccessible; development learning path 404; independent cross-check for audited handles not completed",
+  "next": "Rotate never-attempted accounts; independently cross-check sources; retain pending candidates",
+  "handoff": "Development: enforce archive and live gate; quality: count non-null checked_at only",
   "previous": {
-    "date": "2026-12-17T22:43:51+03:00",
+    "date": "2026-12-18",
     "baseline": {
-      "profiles": 377
+      "profiles": 379,
+      "archived_reentries": 4,
+      "checked": 14
     },
-    "experiment": "Reconcile blog imports by source provenance, separate non-profile routes from unverified geography",
+    "experiment": "Case-insensitive archive reconciliation against entire catalog and metadata",
     "results": {
-      "active_profiles": 356,
-      "invalid_routes": 4,
-      "quarantined": 17,
+      "active_profiles": 375,
+      "archived_reentries": 0,
+      "live_attempts": 2,
       "live_verified": 0
     },
-    "blocker": "Live access not established; development learning path 404",
-    "next": "Research independent business contact pages and require explicit district and live evidence",
-    "handoff": "Development: reject non-profile routes and inherited source district; require live gate before promotion. Quality: regression fixture for these 21 records.",
+    "blocker": "Direct Instagram access unavailable; development learning file 404; upstream writer may reintroduce archived routes",
+    "next": "Enforce archive exclusion at writer boundary; rotate unattempted profiles",
+    "handoff": "Development: apply archive gate before every catalog write; quality: regression test four archived routes",
     "previous": {
-      "date": "2026-12-17T19:45:23+03:00",
+      "date": "2026-12-17T22:43:51+03:00",
       "baseline": {
-        "profiles": 357,
-        "metadata": 338,
-        "checked": 8,
-        "quarantine": 17
+        "profiles": 377
       },
-      "experiment": "District directory rotation and official address reconciliation, independent of Instagram access",
+      "experiment": "Reconcile blog imports by source provenance, separate non-profile routes from unverified geography",
       "results": {
-        "source_candidates": 4,
-        "new_quarantine": 2,
-        "duplicate_candidates": 2,
-        "live_attempts": 2,
-        "verified": 0,
-        "active_added": 0,
-        "geographic_moves": 1,
         "active_profiles": 356,
-        "metadata": 337,
-        "active_checked": 9,
-        "quarantine": 19
+        "invalid_routes": 4,
+        "quarantined": 17,
+        "live_verified": 0
       },
-      "blocker": "Direct Instagram URLs inaccessible; development learning file 404; 27 missing metadata",
-      "next": "Rotate to unattempted active accounts; use official addresses to resolve geographic mismatches; preserve live gate",
-      "handoff": "Development: separate geographic eligibility from live status and preserve archive exclusions; quality: test active/metadata consistency after geographic moves",
+      "blocker": "Live access not established; development learning path 404",
+      "next": "Research independent business contact pages and require explicit district and live evidence",
+      "handoff": "Development: reject non-profile routes and inherited source district; require live gate before promotion. Quality: regression fixture for these 21 records.",
       "previous": {
-        "date": "2026-12-17T18:40:16+03:00",
+        "date": "2026-12-17T19:45:23+03:00",
         "baseline": {
           "profiles": 357,
           "metadata": 338,
-          "checked": 6,
-          "quarantine": 16
-        },
-        "experiment": "District-specific workshop directory, compare handle against active, metadata, queue, archive and quarantine",
-        "results": {
           "checked": 8,
-          "verified": 0,
-          "new_quarantine": 1,
-          "active_added": 0,
-          "active_removed": 0
+          "quarantine": 17
         },
-        "blocker": "Instagram direct access unavailable; development learning file 404",
-        "next": "Use source directory for candidate discovery independently of live access; prioritize unattempted handles when permitted access is available",
-        "handoff": "Development: independent verification adapter and explicit unavailable-tool state; quality: test exclusion and deduplication",
+        "experiment": "District directory rotation and official address reconciliation, independent of Instagram access",
+        "results": {
+          "source_candidates": 4,
+          "new_quarantine": 2,
+          "duplicate_candidates": 2,
+          "live_attempts": 2,
+          "verified": 0,
+          "active_added": 0,
+          "geographic_moves": 1,
+          "active_profiles": 356,
+          "metadata": 337,
+          "active_checked": 9,
+          "quarantine": 19
+        },
+        "blocker": "Direct Instagram URLs inaccessible; development learning file 404; 27 missing metadata",
+        "next": "Rotate to unattempted active accounts; use official addresses to resolve geographic mismatches; preserve live gate",
+        "handoff": "Development: separate geographic eligibility from live status and preserve archive exclusions; quality: test active/metadata consistency after geographic moves",
         "previous": {
-          "date": "2026-12-17T13:49:11+03:00",
+          "date": "2026-12-17T18:40:16+03:00",
           "baseline": {
             "profiles": 357,
             "metadata": 338,
-            "checked": 1,
-            "verified": 0,
-            "quarantine": 10,
-            "added": [
-              "ceralogy",
-              "chlorisceramic",
-              "luminart.seramik"
-            ],
-            "blockedActive": 0
+            "checked": 6,
+            "quarantine": 16
           },
-          "experiment": "Recent official festival PDFs and independent profile snapshots; persist previously unsaved dance candidates and three actual access attempts",
+          "experiment": "District-specific workshop directory, compare handle against active, metadata, queue, archive and quarantine",
           "results": {
-            "profiles": 357,
-            "metadata": 338,
-            "checked": 4,
+            "checked": 8,
             "verified": 0,
-            "quarantine": 11,
-            "blockedActive": [],
-            "missingMetadata": 27,
-            "new_pending": 1,
-            "live_attempts": 3,
-            "live_verified": 0,
+            "new_quarantine": 1,
             "active_added": 0,
             "active_removed": 0
           },
-          "blocker": "Direct Instagram access unavailable; independent sources insufficient for live verification",
-          "next": "Rotate to unattempted accounts; use current institutional documents as corroboration only",
-          "handoff": "Development: enforce removed archive; quality: reconcile missing metadata without inventing districts",
+          "blocker": "Instagram direct access unavailable; development learning file 404",
+          "next": "Use source directory for candidate discovery independently of live access; prioritize unattempted handles when permitted access is available",
+          "handoff": "Development: independent verification adapter and explicit unavailable-tool state; quality: test exclusion and deduplication",
           "previous": {
-            "date": "2026-12-17T10:41:04+03:00",
+            "date": "2026-12-17T13:49:11+03:00",
             "baseline": {
               "profiles": 357,
               "metadata": 338,
@@ -122,81 +107,115 @@
               ],
               "blockedActive": 0
             },
-            "experiment": "Compare business-owned contact pages against service directory for explicit handle and district; three direct profile attempts",
+            "experiment": "Recent official festival PDFs and independent profile snapshots; persist previously unsaved dance candidates and three actual access attempts",
             "results": {
-              "source_candidates": 3,
-              "new_pending": 3,
+              "profiles": 357,
+              "metadata": 338,
+              "checked": 4,
+              "verified": 0,
+              "quarantine": 11,
+              "blockedActive": [],
+              "missingMetadata": 27,
+              "new_pending": 1,
+              "live_attempts": 3,
               "live_verified": 0,
               "active_added": 0,
               "active_removed": 0
             },
-            "blocker": "Direct Instagram URLs inaccessible; no live verification; other motor files returned 404",
-            "next": "Try permitted profile access only when available; prioritize official contact pages and reconcile metadata with evidence",
-            "handoff": "Development: enforce exclusion archive; quality: distinguish attempted from verified and reconcile metadata",
+            "blocker": "Direct Instagram access unavailable; independent sources insufficient for live verification",
+            "next": "Rotate to unattempted accounts; use current institutional documents as corroboration only",
+            "handoff": "Development: enforce removed archive; quality: reconcile missing metadata without inventing districts",
             "previous": {
-              "date": "2026-12-17T09:49:23+03:00",
+              "date": "2026-12-17T10:41:04+03:00",
               "baseline": {
                 "profiles": 357,
                 "metadata": 338,
-                "duplicates": 0,
-                "invalid": 0,
-                "blockedActive": [],
-                "missingAudit": 0,
-                "orphanAudit": [
-                  "sinemateksinemaevi",
-                  "chris.guzellikk",
-                  "neuguzellikesenyurtt"
+                "checked": 1,
+                "verified": 0,
+                "quarantine": 10,
+                "added": [
+                  "ceralogy",
+                  "chlorisceramic",
+                  "luminart.seramik"
                 ],
-                "checked": 3,
-                "verified": 0
+                "blockedActive": 0
               },
-              "experiment": "Full local structural audit and business-authored LinkedIn source rotation",
+              "experiment": "Compare business-owned contact pages against service directory for explicit handle and district; three direct profile attempts",
               "results": {
-                "structural_checked": 357,
+                "source_candidates": 3,
+                "new_pending": 3,
                 "live_verified": 0,
                 "active_added": 0,
-                "active_removed": 0,
-                "new_pending": 1
+                "active_removed": 0
               },
-              "blocker": "Search did not return direct festival profile results; source evidence is not live verification",
-              "next": "Use authorized direct profile access if available; reconcile audit orphan records without losing history",
-              "handoff": "Development: enforce exclusion archive at ingestion; quality: check metadata coverage and audit state",
+              "blocker": "Direct Instagram URLs inaccessible; no live verification; other motor files returned 404",
+              "next": "Try permitted profile access only when available; prioritize official contact pages and reconcile metadata with evidence",
+              "handoff": "Development: enforce exclusion archive; quality: distinguish attempted from verified and reconcile metadata",
               "previous": {
-                "date": "2026-12-17T06:42:07+03:00",
+                "date": "2026-12-17T09:49:23+03:00",
                 "baseline": {
-                  "profiles": 358,
-                  "metadata": 339,
-                  "duplicates": 0
+                  "profiles": 357,
+                  "metadata": 338,
+                  "duplicates": 0,
+                  "invalid": 0,
+                  "blockedActive": [],
+                  "missingAudit": 0,
+                  "orphanAudit": [
+                    "sinemateksinemaevi",
+                    "chris.guzellikk",
+                    "neuguzellikesenyurtt"
+                  ],
+                  "checked": 3,
+                  "verified": 0
                 },
-                "experiment": "Direct access plus independent recent content and official source; sports search rotation",
+                "experiment": "Full local structural audit and business-authored LinkedIn source rotation",
                 "results": {
-                  "active_attempted": 1,
-                  "quarantine_attempted": 2,
+                  "structural_checked": 357,
                   "live_verified": 0,
                   "active_added": 0,
-                  "active_removed": 0
+                  "active_removed": 0,
+                  "new_pending": 1
                 },
-                "blocker": "Three Instagram URLs inaccessible via web tool; sports directory result closed and no eligible handle",
-                "next": "Test another permitted direct access method; keep uncertain rather than delete",
-                "handoff": "Development: consume exclusion archive; quality: test uncertain handling",
+                "blocker": "Search did not return direct festival profile results; source evidence is not live verification",
+                "next": "Use authorized direct profile access if available; reconcile audit orphan records without losing history",
+                "handoff": "Development: enforce exclusion archive at ingestion; quality: check metadata coverage and audit state",
                 "previous": {
-                  "date": "2026-12-17T05:47:33+03:00",
+                  "date": "2026-12-17T06:42:07+03:00",
                   "baseline": {
                     "profiles": 358,
-                    "metadata": 341,
+                    "metadata": 339,
                     "duplicates": 0
                   },
-                  "experiment": "Business contact pages then direct Instagram access",
+                  "experiment": "Direct access plus independent recent content and official source; sports search rotation",
                   "results": {
-                    "source_candidates": 6,
-                    "new_pending": 6,
+                    "active_attempted": 1,
+                    "quarantine_attempted": 2,
                     "live_verified": 0,
                     "active_added": 0,
                     "active_removed": 0
                   },
-                  "blocker": "Direct Instagram URLs inaccessible via web tool; cannot infer deletion or live status",
-                  "next": "Rotate district/category and test direct profile access without bypassing restrictions",
-                  "handoff": "Development should consume exclusion archive and quarantine; no active catalog edits this run"
+                  "blocker": "Three Instagram URLs inaccessible via web tool; sports directory result closed and no eligible handle",
+                  "next": "Test another permitted direct access method; keep uncertain rather than delete",
+                  "handoff": "Development: consume exclusion archive; quality: test uncertain handling",
+                  "previous": {
+                    "date": "2026-12-17T05:47:33+03:00",
+                    "baseline": {
+                      "profiles": 358,
+                      "metadata": 341,
+                      "duplicates": 0
+                    },
+                    "experiment": "Business contact pages then direct Instagram access",
+                    "results": {
+                      "source_candidates": 6,
+                      "new_pending": 6,
+                      "live_verified": 0,
+                      "active_added": 0,
+                      "active_removed": 0
+                    },
+                    "blocker": "Direct Instagram URLs inaccessible via web tool; cannot infer deletion or live status",
+                    "next": "Rotate district/category and test direct profile access without bypassing restrictions",
+                    "handoff": "Development should consume exclusion archive and quarantine; no active catalog edits this run"
+                  }
                 }
               }
             }

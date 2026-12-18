@@ -247,6 +247,16 @@
       "url": "https://www.runawayzone.com/",
       "status": "monitor",
       "notes": "Etkinlik tarihini ve açık kontenjanı organizatör sayfasından doğrula."
+    },
+    {
+      "name": "Speak & Connect",
+      "url": "https://www.meetup.com/istanbul-friday-night-socials-meetup-group/",
+      "status": "monitor"
+    },
+    {
+      "name": "Istanbul Big Social and Activities",
+      "url": "https://www.meetup.com/it-it/istanbul-big-social-and-activities/",
+      "status": "monitor"
     }
   ]
 }

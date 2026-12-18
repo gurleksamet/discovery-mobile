@@ -115,23 +115,25 @@
     },
     "ibbtaksimsanat": {
       "status": "uncertain",
-      "checked_at": "2026-12-17T16:46:55+03:00",
+      "checked_at": "2026-12-18T06:46:28+03:00",
       "evidence": [
         "https://www.instagram.com/ibbtaksimsanat/",
         "https://kultur.istanbul/gorsel/2021/04/2023-KULTUR-AS-FAALIYET-RAPORU.pdf#page=10",
-        "https://kultur.istanbul/istanbul-kitapcisi-ve-taksim-sanat-base-istanbulda/"
+        "https://kultur.istanbul/istanbul-kitapcisi-ve-taksim-sanat-base-istanbulda/",
+        "https://kultur.istanbul/gorsel/2025/04/2024-YILI-FAALIYET-RAPORU.pdf#page=10"
       ],
-      "next_check": "2026-12-18",
-      "reason": "Direct URL inaccessible via web tool; institutional evidence not live verification"
+      "next_check": "2026-12-19",
+      "reason": "Direct Instagram URL inaccessible via web tool; no live verification or deletion evidence"
     },
     "harbiyeacikhava": {
       "status": "uncertain",
-      "checked_at": "2026-12-17T18:40:16+03:00",
+      "checked_at": "2026-12-18T06:46:28+03:00",
       "evidence": [
-        "https://www.instagram.com/harbiyeacikhava/"
+        "https://www.instagram.com/harbiyeacikhava/",
+        "https://kultur.istanbul/gorsel/2025/04/2024-YILI-FAALIYET-RAPORU.pdf#page=10"
       ],
-      "next_check": "2026-12-18",
-      "reason": "Direct URL inaccessible via web tool; no deletion or live verification inferred."
+      "next_check": "2026-12-19",
+      "reason": "Direct Instagram URL inaccessible via web tool; no live verification or deletion evidence"
     },
     "ibbfestivalpark": {
       "status": "uncertain",
@@ -2761,6 +2763,24 @@
       ],
       "next_check": "pending",
       "reason": "Geographic eligibility and live status unverified"
+    },
+    "sirrseramik": {
+      "status": "uncertain",
+      "checked_at": "2026-12-18T06:46:28+03:00",
+      "next_check": "2026-12-19",
+      "evidence": [
+        "https://www.instagram.com/sirrseramik/"
+      ],
+      "reason": "Direct Instagram URL inaccessible via web tool; no live verification or deletion evidence"
+    },
+    "studiomohs": {
+      "status": "uncertain",
+      "checked_at": "2026-12-18T06:46:28+03:00",
+      "next_check": "2026-12-19",
+      "evidence": [
+        "https://www.instagram.com/studiomohs/"
+      ],
+      "reason": "Direct Instagram URL inaccessible via web tool; no live verification or deletion evidence"
     }
   }
 }

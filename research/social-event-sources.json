@@ -281,6 +281,18 @@
       "url": "https://www.beylikduzu.istanbul/duyurular",
       "status": "monitor",
       "notes": "Etkinlik bazında açık kayıt, bireysel katılım ve ilçe doğrulanmalı."
+    },
+    {
+      "name": "Atelier Di Arte",
+      "url": "https://workshopie.com/atelier-di-arte",
+      "status": "monitor",
+      "notes": "Etkinlik bazında yetişkin, bireysel katılım ve açık kayıt doğrulanmalı."
+    },
+    {
+      "name": "İş Sanat etkinlik takvimi",
+      "url": "https://issanat.com.tr/etkinlik-takvimi/",
+      "status": "monitor",
+      "notes": "Etkinlik bazında yetişkin, bireysel katılım ve açık kayıt doğrulanmalı."
     }
   ]
 }

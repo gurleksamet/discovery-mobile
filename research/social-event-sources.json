@@ -257,6 +257,30 @@
       "name": "Istanbul Big Social and Activities",
       "url": "https://www.meetup.com/it-it/istanbul-big-social-and-activities/",
       "status": "monitor"
+    },
+    {
+      "name": "Sekiz Art House",
+      "url": "https://sekizarthouse.com/event/",
+      "status": "monitor",
+      "notes": "Etkinlik bazında açık kayıt, bireysel katılım ve ilçe doğrulanmalı."
+    },
+    {
+      "name": "İstanbul Tükenmeden",
+      "url": "https://istanbultukenmeden.com/",
+      "status": "monitor",
+      "notes": "Etkinlik bazında açık kayıt, bireysel katılım ve ilçe doğrulanmalı."
+    },
+    {
+      "name": "Biletinial Avrupa eğitim",
+      "url": "https://biletinial.com/tr-tr/egitim/istanbul-avrupa",
+      "status": "monitor",
+      "notes": "Etkinlik bazında açık kayıt, bireysel katılım ve ilçe doğrulanmalı."
+    },
+    {
+      "name": "Beylikdüzü Belediyesi duyuruları",
+      "url": "https://www.beylikduzu.istanbul/duyurular",
+      "status": "monitor",
+      "notes": "Etkinlik bazında açık kayıt, bireysel katılım ve ilçe doğrulanmalı."
     }
   ]
 }

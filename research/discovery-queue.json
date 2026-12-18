@@ -68,5 +68,34 @@
     "kind": "organization",
     "status": "pending",
     "link_verified": false
+  },
+  {
+    "name": "Büyükçekmece Dans Akademi",
+    "handle": "bda_dans_okullari_",
+    "district": "Büyükçekmece",
+    "categories": [
+      "Dans"
+    ],
+    "evidence": [
+      "https://www.schoolandcollegelistings.com/TR/B%C3%BCy%C3%BCk%C3%A7ekmece/755526711174452/BDA",
+      "https://yandex.com.tr/maps/org/buyukcekmece_dans_akademi/41935100210/"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Hep Dans",
+    "handle": "hepdans",
+    "district": "Kağıthane",
+    "categories": [
+      "Dans"
+    ],
+    "evidence": [
+      "https://www.hepdans.com/iletisim/"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
   }
 ]

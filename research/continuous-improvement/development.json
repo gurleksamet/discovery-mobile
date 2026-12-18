@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-18",
+  "baseline": {
+    "queue": 7,
+    "pending": 7,
+    "liveVerified": 0,
+    "runBlob": "56608a522dc54624781aa919a0de02c9870a2f62",
+    "applyBlob": "08e929992947094d9f567c09b276b58f5eaf7763"
+  },
+  "experiment": "Read actual workflow paths and compare queue producer with consumer",
+  "findings": [
+    "discovery-research.yml runs planner tests and producer but not apply-discovery-queue.py",
+    "discovery-hourly.yml publishes from discovery-v2 independently of main queue",
+    "GitHub workflow run query rejected with HTTP 400; local git DNS unavailable"
+  ],
+  "verifiedGains": [],
+  "priority": [
+    "Persist production adapter and queue consumer regression tests",
+    "Integrate reviewed queue consumer without weakening verification",
+    "Inspect independent hourly publication gate"
+  ],
+  "handoff": "Quality: browser navigation and theme tests remain unverified. Catalog: preserve pending candidates; no live verification inferred."
+}

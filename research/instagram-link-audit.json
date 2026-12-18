@@ -16,5 +16,11 @@
     "checked_at": "2026-12-17T21:11:30.382647+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "istanbulcazfestivali": {
+    "status": "blocked",
+    "checked_at": "2026-12-18T01:28:52.621607+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

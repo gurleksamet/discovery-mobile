@@ -3,23 +3,18 @@
   "completedQueries": 0,
   "lastSuccessfulRun": "2026-12-15T17:36:34.695Z",
   "totalAdded": 70,
-  "osmCursor": 13,
+  "osmCursor": 14,
   "lastRun": {
     "added": 0,
     "queued": 0,
-    "completed": 4,
+    "completed": 25,
     "attempted": 25,
     "target": 50,
     "targetMet": false,
     "errors": [
       {
-        "district": "Esenler",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: TimeoutError: The operation was aborted due to timeout; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: OSM3S Response The data included in this document is from www.openstreetmap.org. The data is made available under ODbL. Error : runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7",
-        "partial": true
-      },
-      {
         "district": "Esenyurt",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: TimeoutError: The operation was aborted due to timeout; https://overpass.private.coffee/api/interpreter: Error: Non-JSON response: OSM3S Response The data included in this document is from www.openstreetmap.org. The data is made available under ODbL. Error : runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7",
         "partial": true
       },
       {
@@ -28,98 +23,124 @@
         "partial": true
       },
       {
-        "district": "Çatalca",
+        "district": "Fatih",
         "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
         "partial": true
       },
       {
-        "district": "Fatih",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: TimeoutError: The operation was aborted due to timeout"
+        "district": "Esenler",
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Gaziosmanpaşa",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Güngören",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Kağıthane",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Küçükçekmece",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Sarıyer",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Silivri",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Sultangazi",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Şişli",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Zeytinburnu",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Arnavutköy",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Avcılar",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Bağcılar",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Bahçelievler",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Bakırköy",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Başakşehir",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Bayrampaşa",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Beşiktaş",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Beylikdüzü",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Beyoğlu",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       },
       {
         "district": "Büyükçekmece",
-        "error": "Error: overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown; wikidata: Error: Wikidata temporary cooldown"
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
+      },
+      {
+        "district": "Çatalca",
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       }
     ],
     "districtResults": [
       {
-        "district": "Esenler",
+        "district": "Esenyurt",
         "found": 0,
         "added": 0,
         "sourceFailures": [
@@ -127,7 +148,7 @@
         ]
       },
       {
-        "district": "Esenyurt",
+        "district": "Eyüpsultan",
         "found": 0,
         "added": 0,
         "sourceFailures": [
@@ -135,7 +156,175 @@
         ]
       },
       {
-        "district": "Eyüpsultan",
+        "district": "Fatih",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Esenler",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Gaziosmanpaşa",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Güngören",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Kağıthane",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Küçükçekmece",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Sarıyer",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Silivri",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Sultangazi",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Şişli",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Zeytinburnu",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Arnavutköy",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Avcılar",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Bağcılar",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Bahçelievler",
+        "found": 4,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Bakırköy",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Başakşehir",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Bayrampaşa",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Beşiktaş",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Beylikdüzü",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Beyoğlu",
+        "found": 0,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Büyükçekmece",
         "found": 0,
         "added": 0,
         "sourceFailures": [
@@ -151,15 +340,14 @@
         ]
       }
     ],
-    "at": "2026-12-20T00:56:21.389Z",
+    "at": "2026-12-20T06:16:53.147Z",
     "outcome": "partial_source_failure"
   },
   "retryDistricts": [
-    "Esenler",
     "Esenyurt",
     "Eyüpsultan",
-    "Çatalca",
     "Fatih",
+    "Esenler",
     "Gaziosmanpaşa",
     "Güngören",
     "Kağıthane",
@@ -179,174 +367,171 @@
     "Beşiktaş",
     "Beylikdüzü",
     "Beyoğlu",
-    "Büyükçekmece"
+    "Büyükçekmece",
+    "Çatalca"
   ],
   "lastProductiveRun": "2026-12-15T17:36:34.695Z",
-  "lastSourceSuccess": "2026-12-20T00:56:21.389Z",
+  "lastSourceSuccess": "2026-12-20T06:16:53.147Z",
   "sourceHealth": {
     "Şişli": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:56:03.350Z"
+      "lastAttempt": "2026-12-20T06:16:28.162Z"
     },
     "Zeytinburnu": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:56:04.855Z"
+      "lastAttempt": "2026-12-20T06:16:30.110Z"
     },
     "Arnavutköy": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:56:06.358Z"
+      "lastAttempt": "2026-12-20T06:16:31.866Z"
     },
     "Sultangazi": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:56:01.847Z"
+      "lastAttempt": "2026-12-20T06:16:26.119Z"
     },
     "Avcılar": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:56:07.861Z"
+      "lastAttempt": "2026-12-20T06:16:34.332Z"
     },
     "Bağcılar": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:56:09.363Z"
+      "lastAttempt": "2026-12-20T06:16:36.085Z"
     },
     "Bahçelievler": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:56:10.866Z"
+      "lastAttempt": "2026-12-20T06:16:38.527Z"
     },
     "Bakırköy": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:56:12.369Z"
+      "lastAttempt": "2026-12-20T06:16:40.433Z"
     },
     "Başakşehir": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:56:13.871Z"
+      "lastAttempt": "2026-12-20T06:16:42.258Z"
     },
     "Bayrampaşa": {
-      "attempts": 15,
-      "failures": 14,
+      "attempts": 16,
+      "failures": 15,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:56:15.374Z"
+      "lastAttempt": "2026-12-20T06:16:44.041Z"
     },
     "Beşiktaş": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:56:16.877Z"
+      "lastAttempt": "2026-12-20T06:16:45.811Z"
     },
     "Beylikdüzü": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:56:18.380Z"
+      "lastAttempt": "2026-12-20T06:16:47.580Z"
     },
     "Beyoğlu": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:56:19.882Z"
+      "lastAttempt": "2026-12-20T06:16:49.580Z"
     },
     "Büyükçekmece": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:56:21.388Z"
+      "lastAttempt": "2026-12-20T06:16:51.351Z"
     },
     "Çatalca": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:55:29.827Z"
+      "lastAttempt": "2026-12-20T06:16:53.145Z"
     },
     "Esenler": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:55:14.453Z"
+      "lastAttempt": "2026-12-20T06:16:13.104Z"
     },
     "Esenyurt": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:55:25.054Z"
+      "lastAttempt": "2026-12-20T06:16:04.755Z"
     },
     "Eyüpsultan": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:55:27.267Z"
+      "lastAttempt": "2026-12-20T06:16:06.768Z"
     },
     "Fatih": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:55:51.329Z"
+      "lastAttempt": "2026-12-20T06:16:11.271Z"
     },
     "Gaziosmanpaşa": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:55:52.831Z"
+      "lastAttempt": "2026-12-20T06:16:15.010Z"
     },
     "Güngören": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:55:54.334Z"
+      "lastAttempt": "2026-12-20T06:16:17.113Z"
     },
     "Kağıthane": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:55:55.836Z"
+      "lastAttempt": "2026-12-20T06:16:18.879Z"
     },
     "Küçükçekmece": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:55:57.339Z"
+      "lastAttempt": "2026-12-20T06:16:20.770Z"
     },
     "Sarıyer": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:55:58.842Z"
+      "lastAttempt": "2026-12-20T06:16:22.579Z"
     },
     "Silivri": {
-      "attempts": 15,
-      "failures": 15,
+      "attempts": 16,
+      "failures": 16,
       "added": 0,
-      "lastAttempt": "2026-12-20T00:56:00.345Z"
+      "lastAttempt": "2026-12-20T06:16:24.347Z"
     }
   },
   "endpointHealth": {
     "https://overpass-api.de/api/interpreter": {
-      "until": 1797731711653,
-      "failures": 15
+      "until": 1797750961654,
+      "failures": 16
     },
     "https://overpass.private.coffee/api/interpreter": {
-      "until": 1797731713452,
-      "failures": 7
-    },
-    "https://query.wikidata.org/sparql": {
-      "until": 1797728211329,
-      "failures": 1
+      "until": 1797750963754,
+      "failures": 8
     }
   },
   "totalQueued": 0

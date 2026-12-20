@@ -94,5 +94,11 @@
     "checked_at": "2026-12-20T14:29:14.060660+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "tirnakland": {
+    "status": "blocked",
+    "checked_at": "2026-12-20T19:18:18.424236+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

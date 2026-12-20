@@ -5327,5 +5327,21 @@
     ],
     "district": "Başakşehir",
     "source": "https://www.instagram.com/static/images/ico/favicon.ico/36b3ee2d91ed.ico"
+  },
+  "arianagrande": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Beşiktaş",
+    "source": "https://www.instagram.com/arianagrande/"
+  },
+  "instagram": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Silivri",
+    "source": "https://x.com/instagram"
   }
 }

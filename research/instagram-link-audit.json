@@ -76,5 +76,11 @@
     "checked_at": "2026-12-19T22:59:29.094512+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "ibbfestivalpark": {
+    "status": "blocked",
+    "checked_at": "2026-12-20T01:53:17.401787+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

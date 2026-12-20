@@ -5343,5 +5343,21 @@
     ],
     "district": "Silivri",
     "source": "https://x.com/instagram"
+  },
+  "ibfk2014e": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Başakşehir",
+    "source": "https://ibfk.com.tr/istanbul-basaksehir-espor"
+  },
+  "ryleymcmurtry": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Küçükçekmece",
+    "source": "https://www.instagram.com/ryleymcmurtry/"
   }
 }

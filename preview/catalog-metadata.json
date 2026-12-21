@@ -5359,5 +5359,21 @@
     ],
     "district": "Küçükçekmece",
     "source": "https://www.instagram.com/ryleymcmurtry/"
+  },
+  "arnavutkoybelediyesi": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Arnavutköy",
+    "source": "https://arnavutkoy.bel.tr/en/pages/about-arnavutkoy"
+  },
+  "mcandaroglutr": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Arnavutköy",
+    "source": "https://arnavutkoy.bel.tr/en/pages/about-arnavutkoy"
   }
 }

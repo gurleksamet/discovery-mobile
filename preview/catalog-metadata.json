@@ -5375,5 +5375,22 @@
     ],
     "district": "Arnavutköy",
     "source": "https://arnavutkoy.bel.tr/en/pages/about-arnavutkoy"
+  },
+  "j.f.lpilatesstudio": {
+    "status": "candidate",
+    "categories": [
+      "Spor",
+      "Dans"
+    ],
+    "district": "Büyükçekmece",
+    "source": "https://www.instagram.com/j.f.lpilatesstudio/"
+  },
+  "mj_hair_extensions": {
+    "status": "candidate",
+    "categories": [
+      "Dans"
+    ],
+    "district": "Büyükçekmece",
+    "source": "https://www.instagram.com/j.f.lpilatesstudio/"
   }
 }

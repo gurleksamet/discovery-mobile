@@ -37,6 +37,7 @@ async function next(){
  const choices=[...selected];let picked;if(choices.length>1){for(let i=0;i<choices.length;i++){const category=choices[categoryCursor++%choices.length];const indexes=pool.map((row,index)=>inCategory(row,category)?index:-1).filter(index=>index>=0);if(indexes.length){const index=indexes[Math.floor(Math.random()*indexes.length)];picked=pool.splice(index,1)[0];break}}}const [name,handle]=picked||take(pool);current=[name,handle];seen.add(handle.toLowerCase());store('seen','readwrite',s=>s.put(true,handle.toLowerCase())).catch(()=>{});
  $('name').textContent=name;$('handle').textContent='@'+handle;const m=metadata[handle.toLowerCase()];$('card-context').textContent=[...[...selected].filter(name=>inCategory(current,name)),...(m?.district?[m.district]:[])].join(' · ');
  $('profile').href='https://www.instagram.com/'+encodeURIComponent(handle)+'/';
+ $('profile-search').href='https://www.google.com/search?q='+encodeURIComponent(name+' @'+handle+' Instagram');
  $('card').hidden=false;await syncSaveButton();
  }catch(e){$('status').textContent='Hesaplar yüklenemedi. Tekrar dene.'}
  finally{busy=false;$('search').disabled=false;if(pendingReset){pendingReset=false;reset()}else if(manifest)counts();else $('next').disabled=false}

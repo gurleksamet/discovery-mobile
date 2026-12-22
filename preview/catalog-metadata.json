@@ -5535,5 +5535,29 @@
       "scope": "district_candidate",
       "category_assigned": true
     }
+  },
+  "edevletkapisi": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Güngören",
+    "source": "https://www.turkiye.gov.tr/gungoren-belediyesi"
+  },
+  "gungorenbld": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Güngören",
+    "source": "https://ebelediye.gungoren.bel.tr/"
+  },
+  "rewindbarbrighouse": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Esenyurt",
+    "source": "https://www.instagram.com/rewindbarbrighouse/"
   }
 }

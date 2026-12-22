@@ -130,5 +130,11 @@
     "checked_at": "2026-12-22T03:54:18.291300+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "nailnissbar": {
+    "status": "blocked",
+    "checked_at": "2026-12-22T11:29:49.393963+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

@@ -47,16 +47,16 @@ function* directory(html){
    extra:alt?['https://www.iksv.org/tr/iksv-alt-kat/bize-ulasin']:[]};
  }
 }
-async function get(url){
+export async function get(url){
  const response=await fetch(url,{redirect:'error',signal:AbortSignal.timeout(9000),headers:{'User-Agent':'DiscoveryOrganizationReview/1.0'}});
- if(!response.ok||!response.headers.get('content-type')?.includes('text/html'))throw Error('Unavailable');
+ if(response.status!==200||!response.headers.get('content-type')?.includes('text/html'))throw Error('HTTP '+response.status);
  let size=0;const parts=[];
  for await(const chunk of response.body){
   size+=chunk.length;if(size>3000000)throw Error('Too large');parts.push(chunk);
  }
  return Buffer.concat(parts).toString('utf8');
 }
-export async function discover({profiles,metadata,queue,load=get}){
+export async function discover({profiles,metadata,queue,load=get,proofs=new Map()}){
  const active=new Set(profiles.map(x=>key(x[1])));
  const excluded=[...read('./removed-links.json'),...read('./catalog-quarantine.json')];
  const seen=new Set([...active,...Object.keys(metadata).map(key),...queue.map(x=>key(x.handle)),...excluded.map(x=>key(x.username||x.handle))]);
@@ -70,7 +70,9 @@ export async function discover({profiles,metadata,queue,load=get}){
    const page=url===root?html:await visit(url);
    const rows=[...organizations(page),...(seed==='iksv_istanbul'?directory(page):[])];
    for(const {handle:h,name,district,categories,extra=[]} of rows){
-    if(!h||seen.has(h)||!categories.length)continue;
+    if(!h||!categories.length)continue;
+    proofs.set(h,{name,url,district,categories});
+    if(seen.has(h))continue;
     queue.push({name,handle:h,district,categories,evidence:[...new Set([root,url,...extra])],seed,kind:'organization',status:'pending',link_verified:false});
     seen.add(h);stats.queued++;
    }

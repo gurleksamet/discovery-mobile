@@ -1,0 +1,35 @@
+name: Daily organization review
+on:
+  schedule:
+    - cron: '37 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/organization-review.yml']
+permissions:
+  contents: write
+concurrency:
+  group: discovery-research
+  cancel-in-progress: false
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node --test research/organization-sources.test.mjs
+      - run: node research/organization-review.mjs
+      - name: Save pending organizations only
+        run: |
+          git add -- research/discovery-queue.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Queue public organizations for review" -- research/discovery-queue.json
+          git pull --rebase origin main
+          git push origin HEAD:main

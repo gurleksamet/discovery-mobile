@@ -97,5 +97,22 @@
     "kind": "organization",
     "status": "pending",
     "link_verified": false
+  },
+  {
+    "name": "İKSV Alt Kat",
+    "handle": "iksvaltkat",
+    "district": "Beyoğlu",
+    "categories": [
+      "Sanat",
+      "Eğitim"
+    ],
+    "evidence": [
+      "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin",
+      "https://www.iksv.org/tr/iksv-alt-kat/bize-ulasin"
+    ],
+    "seed": "iksv_istanbul",
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
   }
 ]

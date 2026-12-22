@@ -34,3 +34,11 @@ test('excluded and existing handles stay out, unavailable sources fail closed',a
  assert.equal(result.failed,1);
  assert.deepEqual(queue,[]);
 });
+test('only an organization describing itself on its own page provides direct evidence',()=>{
+ const url='https://example.org/';
+ const record={...org,url};
+ assert.equal([...organizations(ld(record),url)][0].firstParty,true);
+ assert.equal([...organizations(ld({organizer:record}),url)][0].firstParty,false);
+ assert.equal([...organizations(ld(record),url+'partner')][0].firstParty,false);
+ assert.equal([...organizations(ld({...record,sameAs:[org.sameAs,'https://instagram.com/other']}),url)][0].firstParty,false);
+});

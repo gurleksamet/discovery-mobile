@@ -15,7 +15,7 @@
     "last_attempt": "2026-12-22T02:05:13.657Z",
     "review": {
       "date": "2026-12-22",
-      "reason": "request_failed"
+      "reason": "quarantine"
     }
   },
   {
@@ -69,7 +69,7 @@
     "link_verified": false,
     "review": {
       "date": "2026-12-22",
-      "reason": "deferred_after_block"
+      "reason": "uncertain_prior_audit"
     }
   },
   {
@@ -120,12 +120,13 @@
       "https://www.hepdans.com/iletisim/"
     ],
     "kind": "organization",
-    "status": "pending",
+    "status": "applied",
     "link_verified": false,
     "review": {
       "date": "2026-12-22",
-      "reason": "deferred_after_block"
-    }
+      "reason": "official_only"
+    },
+    "verification_method": "official_site_only"
   },
   {
     "name": "İKSV Alt Kat",
@@ -141,11 +142,12 @@
     ],
     "seed": "iksv_istanbul",
     "kind": "organization",
-    "status": "pending",
+    "status": "applied",
     "link_verified": false,
     "review": {
       "date": "2026-12-22",
-      "reason": "deferred_after_block"
-    }
+      "reason": "official_only"
+    },
+    "verification_method": "official_site_only"
   }
 ]

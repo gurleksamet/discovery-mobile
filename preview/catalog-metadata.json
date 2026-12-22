@@ -5498,5 +5498,42 @@
     ],
     "district": "Kağıthane",
     "source": "https://www.instagram.com/theshaderoom/"
+  },
+  "hepdans": {
+    "district": "Kağıthane",
+    "categories": [
+      "Dans"
+    ],
+    "status": "official_handle_confirmed",
+    "verification_method": "official_site_only",
+    "link_verified": false,
+    "evidence": [
+      "https://www.hepdans.com/iletisim/"
+    ],
+    "checked_at": "2026-12-22",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
+  },
+  "iksvaltkat": {
+    "district": "Beyoğlu",
+    "categories": [
+      "Sanat",
+      "Eğitim"
+    ],
+    "status": "official_handle_confirmed",
+    "verification_method": "official_site_only",
+    "link_verified": false,
+    "evidence": [
+      "https://www.iksv.org/tr/haber/bizi-sosyal-medyadan-takip-edin"
+    ],
+    "checked_at": "2026-12-22",
+    "light_review": {
+      "format_valid": true,
+      "scope": "district_candidate",
+      "category_assigned": true
+    }
   }
 }

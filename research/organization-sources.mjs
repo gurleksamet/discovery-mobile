@@ -21,7 +21,7 @@ const handle=url=>{
  return h&&!/^\.|\.$|\.\.|^(?:p|tv|reels?|accounts|stories|explore|direct|share|challenge|about|legal|web|developer|privacy)$/.test(h)?h:null;
 };
 const orgTypes=/^(?:Organization|LocalBusiness|Corporation|Museum|SportsOrganization|SportsClub|ExerciseGym|PerformingGroup|DanceGroup|MusicGroup|EducationalOrganization|School|BeautySalon|NailSalon|HairSalon|CafeOrCoffeeShop|ClothingStore|ArtGallery|EventVenue)$/;
-export function* organizations(html){
+export function* organizations(html,pageUrl){
  for(const [,raw] of html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)){
   let doc;
   try{doc=JSON.parse(raw)}catch{continue}
@@ -30,9 +30,13 @@ export function* organizations(html){
     for(const org of [node,...['organizer','sponsor','subOrganization','memberOf'].flatMap(k=>[node?.[k]].flat())]){
      if(typeof org?.['@type']!=='string'||!orgTypes.test(org['@type'])||typeof org.name!=='string'||!org.name.trim())continue;
      const district=districtNames.find(d=>[org.address?.addressLocality,org.address?.addressRegion].includes(d))||null;
-     for(const url of [org.sameAs].flat()){
+     const sameAs=[org.sameAs].flat();
+     // An organizer or a sponsor on another site's page is not first-party evidence.
+     const firstParty=org===node && typeof pageUrl==='string' && org.url===pageUrl &&
+       new Set(sameAs.map(handle).filter(Boolean)).size===1;
+     for(const url of sameAs){
       const h=handle(url);
-      if(h)yield {handle:h,name:org.name.trim(),district,categories:classify(org.name+' '+org['@type'])};
+      if(h)yield {firstParty,handle:h,name:org.name.trim(),district,categories:classify(org.name+' '+org['@type'])};
      }
     }
    }
@@ -48,8 +52,19 @@ function* directory(html){
  }
 }
 export async function get(url){
- const response=await fetch(url,{redirect:'error',signal:AbortSignal.timeout(9000),headers:{'User-Agent':'DiscoveryOrganizationReview/1.0'}});
- if(response.status!==200||!response.headers.get('content-type')?.includes('text/html'))throw Error('HTTP '+response.status);
+ const response=await fetch(url,{redirect:'manual',signal:AbortSignal.timeout(9000),headers:{'User-Agent':'DiscoveryOrganizationReview/1.0'}});
+ // Inspect only the redirect type. Never follow it or log its target.
+ if(response.status!==200){
+  const status=response.status;
+  const location=response.headers.get('location')||'';
+  await response.body?.cancel().catch(()=>{});
+  if(status>=300&&status<400){
+   if(/accounts\/login|challenge|checkpoint/i.test(location))throw Error('Access redirect');
+   throw Error('HTTP '+status);
+  }
+  throw Error('HTTP '+status);
+ }
+ if(!response.headers.get('content-type')?.includes('text/html'))throw Error('Unexpected content');
  let size=0;const parts=[];
  for await(const chunk of response.body){
   size+=chunk.length;if(size>3000000)throw Error('Too large');parts.push(chunk);
@@ -68,10 +83,11 @@ export async function discover({profiles,metadata,queue,load=get,proofs=new Map(
   const links=new Set(Array.from(html.matchAll(/<a\b[^>]*?\shref=["']([^"']+)["']/gi),m=>m[1]));
   for(const url of [root,...partners.filter(p=>links.has(p))]){
    const page=url===root?html:await visit(url);
-   const rows=[...organizations(page),...(seed==='iksv_istanbul'?directory(page):[])];
-   for(const {handle:h,name,district,categories,extra=[]} of rows){
+   const rows=[...organizations(page,url),...(seed==='iksv_istanbul'?directory(page):[])];
+   for(const {handle:h,name,district,categories,extra=[],firstParty=false} of rows){
     if(!h||!categories.length)continue;
-    proofs.set(h,{name,url,district,categories});
+    const owned=firstParty||seed==='iksv_istanbul'&&name==='İKSV Alt Kat'&&h==='iksvaltkat'&&extra.length>0;
+    proofs.set(h,{name,url,district,categories,owned});
     if(seen.has(h))continue;
     queue.push({name,handle:h,district,categories,evidence:[...new Set([root,url,...extra])],seed,kind:'organization',status:'pending',link_verified:false});
     seen.add(h);stats.queued++;

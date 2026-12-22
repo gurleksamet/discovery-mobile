@@ -24,12 +24,12 @@ jobs:
           node-version: '22'
       - run: node --test research/organization-sources.test.mjs research/verify-organizations.test.mjs
       - run: node research/organization-review.mjs
-      - name: Save reviews and verified organizations
+      - name: Save reviews with separate official-site and live evidence
         run: |
-          git add -- research/discovery-queue.json profiles.json preview/catalog-metadata.json research/catalog-quarantine.json
+          git add -- research/discovery-queue.json profiles.json preview/catalog-metadata.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Review organizations and apply verified profiles"
+          git commit -m "Record organization reviews and catalog evidence"
           git pull --rebase origin main
           git push origin HEAD:main

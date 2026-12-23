@@ -5559,5 +5559,109 @@
     ],
     "district": "Esenyurt",
     "source": "https://www.instagram.com/rewindbarbrighouse/"
+  },
+  "gmail.com": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Kağıthane",
+    "source": "https://www.instagram.com/kolektiftasarim/"
+  },
+  "gowan_ki": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Sarıyer",
+    "source": "https://www.instagram.com/p/CsXNbm1ulid/"
+  },
+  "kolektiftasarim": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Kağıthane",
+    "source": "https://www.instagram.com/kolektiftasarim/"
+  },
+  "mxmmyavaa": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Sarıyer",
+    "source": "https://www.instagram.com/p/CjRJYD9jdZ0/"
+  },
+  "ry.tasarimatolyesi": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Kağıthane",
+    "source": "https://www.instagram.com/ry.tasarimatolyesi/"
+  },
+  "susanfbryn____": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Sarıyer",
+    "source": "https://www.instagram.com/p/DfIxlBoEhGC/"
+  },
+  "tabitasarim": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Kağıthane",
+    "source": "https://www.instagram.com/tabitasarim/"
+  },
+  "tasarim": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Kağıthane",
+    "source": "https://www.instagram.com/tasarim/"
+  },
+  "tasarim.ve.hobi": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Kağıthane",
+    "source": "https://www.instagram.com/tasarim.ve.hobi/"
+  },
+  "tasarimsiya": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Kağıthane",
+    "source": "https://www.instagram.com/tasarimsiya/"
+  },
+  "tektasarimtablo": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Kağıthane",
+    "source": "https://www.instagram.com/tektasarimtablo/"
+  },
+  "temu": {
+    "status": "candidate",
+    "categories": [
+      "Moda"
+    ],
+    "district": "Başakşehir",
+    "source": "https://www.instagram.com/temu/"
+  },
+  "vanessamarcilmlovesk": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Sarıyer",
+    "source": "https://www.instagram.com/p/DeZ6oTXD7st/"
   }
 }

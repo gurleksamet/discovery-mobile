@@ -402,5 +402,47 @@
     "kind": "organization",
     "status": "pending",
     "link_verified": false
+  },
+  {
+    "name": "Foto Bakırköy",
+    "handle": "foto.bakirkoy",
+    "district": "Bakırköy",
+    "categories": [
+      "Sanat"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/9134550811"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "International Clinics",
+    "handle": "internationalclinics",
+    "district": "Bakırköy",
+    "categories": [
+      "Sanat"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/14365829868"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Kickboks Kursu",
+    "handle": "harungun1",
+    "district": "Beşiktaş",
+    "categories": [
+      "Spor"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/13179542881"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
   }
 ]

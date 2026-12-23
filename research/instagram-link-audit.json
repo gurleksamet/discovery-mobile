@@ -148,5 +148,11 @@
     "checked_at": "2026-12-23T00:26:57.114345+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "senailstudio_": {
+    "status": "blocked",
+    "checked_at": "2026-12-23T07:12:25.418979+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

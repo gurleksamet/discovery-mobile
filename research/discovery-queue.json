@@ -149,5 +149,258 @@
       "reason": "official_only"
     },
     "verification_method": "official_site_only"
+  },
+  {
+    "name": "Lalezar Meyhanesi",
+    "handle": "lalezarmeyhanesi",
+    "district": "Şişli",
+    "categories": [
+      "Sanat",
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/5562016951"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Dubb Indian Bosphorus Restaurant",
+    "handle": "dubbindianbosphorus",
+    "district": "Şişli",
+    "categories": [
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/5734092305"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Dragon Restaurant",
+    "handle": "dragonrestaurant",
+    "district": "Şişli",
+    "categories": [
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/5953958065"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Pray Tiyatro - ADT Sahne",
+    "handle": "praytiyatro",
+    "district": "Şişli",
+    "categories": [
+      "Sanat"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/11968975869"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Orange Cafe",
+    "handle": "orange_cafe_lounge",
+    "district": "Şişli",
+    "categories": [
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/12365653025"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Lapanna Cookies & More",
+    "handle": "lapannacookies",
+    "district": "Şişli",
+    "categories": [
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/13058032677"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Adanalı Kebapçı Mehmet",
+    "handle": "adanalikebapcimehmet",
+    "district": "Şişli",
+    "categories": [
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/13065493914"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Gasto Nişantaşı",
+    "handle": "gasto_local",
+    "district": "Şişli",
+    "categories": [
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/13398593583"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Tatilciniz Turizm",
+    "handle": "tatilcinizturizm",
+    "district": "Şişli",
+    "categories": [
+      "Sanat"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/13748624773"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Bambi Cafe",
+    "handle": "cafe_bambi",
+    "district": "Şişli",
+    "categories": [
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/14165536101"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Glamour VaV",
+    "handle": "glamour.vav",
+    "district": "Şişli",
+    "categories": [
+      "Moda"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/14216205393"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Coşkun Büfe since 1954",
+    "handle": "bomonticoskunbufe",
+    "district": "Şişli",
+    "categories": [
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/14366913394"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Estetica Kuaför Nişantaşı",
+    "handle": "esteticakuafor1984",
+    "district": "Şişli",
+    "categories": [
+      "Güzellik"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/14421175211"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Caffè Soske",
+    "handle": "caffesoske",
+    "district": "Şişli",
+    "categories": [
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/14460119026"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Hilton Istanbul Bomonti Hotel & Conference Center",
+    "handle": "hiltonistanbulbomonti",
+    "district": "Şişli",
+    "categories": [
+      "Etkinlik"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/way/268876124"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Milord Hotel",
+    "handle": "milord.hotel",
+    "district": "Şişli",
+    "categories": [
+      "Sanat"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/way/1460845064"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "The Hill Cafe",
+    "handle": "thehillcafesisli",
+    "district": "Şişli",
+    "categories": [
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/way/1465114007"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "LOTUS LOUNGE BATIŞEHİR",
+    "handle": "lotusloungebatisehir",
+    "district": "Bağcılar",
+    "categories": [
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/14512767101"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
   }
 ]

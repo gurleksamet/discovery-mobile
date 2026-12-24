@@ -5663,5 +5663,78 @@
     ],
     "district": "Sarıyer",
     "source": "https://www.instagram.com/p/DeZ6oTXD7st/"
+  },
+  "1441productions": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Bahçelievler",
+    "source": "https://www.instagram.com/cocuk.dizisi/"
+  },
+  "besiktascocukkorosu": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Bahçelievler",
+    "source": "https://www.instagram.com/besiktascocukkorosu/"
+  },
+  "cocuk.dizisi": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Bahçelievler",
+    "source": "https://www.instagram.com/cocuk.dizisi/"
+  },
+  "cocukakademi": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Bahçelievler",
+    "source": "https://www.instagram.com/cocukakademi/"
+  },
+  "fbcocukgenclik": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Bahçelievler",
+    "source": "https://www.instagram.com/fbcocukgenclik/"
+  },
+  "fbsparc5665": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Bahçelievler",
+    "source": "https://www.instagram.com/fbcocukgenclik/"
+  },
+  "istanbulcocukajansi": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Bahçelievler",
+    "source": "https://www.instagram.com/istanbulcocukajansi/"
+  },
+  "startv": {
+    "status": "candidate",
+    "categories": [
+      "Sanat",
+      "Eğitim"
+    ],
+    "district": "Bahçelievler",
+    "source": "https://www.instagram.com/cocuk.dizisi/"
+  },
+  "trtcocuk": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Bahçelievler",
+    "source": "https://www.instagram.com/trtcocuk/"
   }
 }

@@ -178,5 +178,11 @@
     "checked_at": "2026-12-24T10:13:59.929340+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "ottorunclub": {
+    "status": "blocked",
+    "checked_at": "2026-12-24T17:42:35.013762+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

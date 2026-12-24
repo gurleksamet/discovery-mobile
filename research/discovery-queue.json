@@ -528,5 +528,19 @@
       "date": "2026-12-24",
       "reason": "missing_current_official_proof"
     }
+  },
+  {
+    "name": "ElegantGaraj Oto Deri Döşeme",
+    "handle": "elegantgaraj",
+    "district": "Büyükçekmece",
+    "categories": [
+      "Sanat"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/14208153526"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
   }
 ]

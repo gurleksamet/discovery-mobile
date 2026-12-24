@@ -184,5 +184,11 @@
     "checked_at": "2026-12-24T17:42:35.013762+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "creafitsportscenter": {
+    "status": "blocked",
+    "checked_at": "2026-12-24T22:49:18.061287+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

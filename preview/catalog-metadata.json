@@ -5800,5 +5800,69 @@
     ],
     "district": "Silivri",
     "source": "https://www.instagram.com/silivriprofil/"
+  },
+  "avbimavcilar": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Avcılar",
+    "source": "https://www.instagram.com/avbimavcilar/"
+  },
+  "avcilar.bel.tr": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Avcılar",
+    "source": "https://www.instagram.com/avbimavcilar/"
+  },
+  "avcilarbelediyesi": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Avcılar",
+    "source": "https://www.instagram.com/avcilarbelediyesi/"
+  },
+  "avcilarilcemem": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Avcılar",
+    "source": "https://www.instagram.com/avcilarilcemem/"
+  },
+  "avcilarinsaat": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Avcılar",
+    "source": "https://www.instagram.com/avcilarinsaat/"
+  },
+  "avcilarlimit": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Avcılar",
+    "source": "https://www.instagram.com/avcilarlimit/"
+  },
+  "desktop": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Avcılar",
+    "source": "https://edits.instagram.com/desktop/"
+  },
+  "soner.avcilar": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Avcılar",
+    "source": "https://www.instagram.com/soner.avcilar/"
   }
 }

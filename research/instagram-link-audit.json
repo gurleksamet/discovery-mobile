@@ -202,5 +202,11 @@
     "checked_at": "2026-12-25T10:23:32.794783+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "sakipsabancimuzesi": {
+    "status": "blocked",
+    "checked_at": "2026-12-25T17:42:31.013349+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

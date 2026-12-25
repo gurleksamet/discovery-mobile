@@ -190,5 +190,11 @@
     "checked_at": "2026-12-24T22:49:18.061287+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "buntrainingclub": {
+    "status": "blocked",
+    "checked_at": "2026-12-25T03:03:16.732163+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

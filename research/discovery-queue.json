@@ -546,5 +546,316 @@
       "date": "2026-12-25",
       "reason": "missing_current_official_proof"
     }
+  },
+  {
+    "name": "Ad-Er Otomotiv",
+    "handle": "ad.er.otomotiv",
+    "district": "Esenyurt",
+    "categories": [
+      "Sanat"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/14077128088"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Mate LightFrame",
+    "handle": "matelightframe",
+    "district": "Eyüpsultan",
+    "categories": [
+      "Sanat"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/14500958954"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Rotapark Akademi",
+    "handle": "rotaparkakademi",
+    "district": "Eyüpsultan",
+    "categories": [
+      "Eğitim"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/way/1364587302"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Muscle Up Club",
+    "handle": "muscle.upclub",
+    "district": "Küçükçekmece",
+    "categories": [
+      "Spor",
+      "Sanat"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/14509449903"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Köprüaltı",
+    "handle": "koprualtirumelihisari",
+    "district": "Sarıyer",
+    "categories": [
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/7537127785"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Küçük Ev",
+    "handle": "kucukev1962",
+    "district": "Sarıyer",
+    "categories": [
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/10568782449"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Cansu TEKİN Photography",
+    "handle": "cansutekinphotography",
+    "district": "Sarıyer",
+    "categories": [
+      "Sanat"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/12227984201"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "MOC Coffee Roastery",
+    "handle": "moc_coffeeofficial",
+    "district": "Sarıyer",
+    "categories": [
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/13326145826"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Coffy",
+    "handle": "coffy_tr",
+    "district": "Sarıyer",
+    "categories": [
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/13328470114"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Seyr-i Restaurant",
+    "handle": "seyri.restoran",
+    "district": "Sarıyer",
+    "categories": [
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/13336870732"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Kireçburnu Fırını",
+    "handle": "kirecburnu",
+    "district": "Sarıyer",
+    "categories": [
+      "Sanat",
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/13598186745"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Eventime",
+    "handle": "eventimezone",
+    "district": "Sarıyer",
+    "categories": [
+      "Etkinlik"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/13858320648"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Behçet Kemal Çağlar Anadou Lisesi",
+    "handle": "bkcal_1969",
+    "district": "Sarıyer",
+    "categories": [
+      "Eğitim"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/13892498402"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Türkiye Turing ve Otomobil Kurumu",
+    "handle": "turing1923",
+    "district": "Sarıyer",
+    "categories": [
+      "Eğitim"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/14067554902"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Next Geo",
+    "handle": "next.geo",
+    "district": "Sarıyer",
+    "categories": [
+      "Güzellik"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/14449424101"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Japon Bahçesi",
+    "handle": "baltalimanijaponbahcesi",
+    "district": "Sarıyer",
+    "categories": [
+      "Sanat"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/way/175773495"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Havacılık ve Uzay Teknolojileri Uygulama ve Araştırma Merkezi",
+    "handle": "ituarclab",
+    "district": "Sarıyer",
+    "categories": [
+      "Güzellik"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/way/249573687"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Big Slice Pizza",
+    "handle": "itubigslice24",
+    "district": "Sarıyer",
+    "categories": [
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/way/249578236"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "İstanbul Teknik Üniversitesi Anaokulu",
+    "handle": "ituanaokulum",
+    "district": "Sarıyer",
+    "categories": [
+      "Sanat",
+      "Eğitim"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/way/249586713"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "İTÜ Genç Ofis",
+    "handle": "itugencofis",
+    "district": "Sarıyer",
+    "categories": [
+      "Etkinlik"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/way/387069949"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Turgut Akan İlkokulu",
+    "handle": "turgut_akan_",
+    "district": "Sarıyer",
+    "categories": [
+      "Eğitim"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/way/1319801560"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
+  },
+  {
+    "name": "Tost Akademisi",
+    "handle": "tostakademisi",
+    "district": "Sarıyer",
+    "categories": [
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/way/1456006525"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
   }
 ]

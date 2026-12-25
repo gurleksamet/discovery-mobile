@@ -3,7 +3,7 @@
   "completedQueries": 0,
   "lastSuccessfulRun": "2026-12-24T18:43:26.856Z",
   "totalAdded": 70,
-  "osmCursor": 7,
+  "osmCursor": 8,
   "lastRun": {
     "added": 0,
     "queued": 0,
@@ -13,43 +13,8 @@
     "targetMet": false,
     "errors": [
       {
-        "district": "Bayrampaşa",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: HTTP 504 The server is currently overloaded. Please try again later.\n",
-        "partial": true
-      },
-      {
-        "district": "Beşiktaş",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
-        "partial": true
-      },
-      {
-        "district": "Beylikdüzü",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
-        "partial": true
-      },
-      {
-        "district": "Çatalca",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
-        "partial": true
-      },
-      {
-        "district": "Esenler",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
-        "partial": true
-      },
-      {
-        "district": "Beyoğlu",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
-        "partial": true
-      },
-      {
-        "district": "Büyükçekmece",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
-        "partial": true
-      },
-      {
         "district": "Esenyurt",
-        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: Error: HTTP 429 # 429 Too Many Requests\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait; https://overpass.private.coffee/api/interpreter: Error: HTTP 504 The server is currently overloaded. Please try again later.\n",
         "partial": true
       },
       {
@@ -140,67 +105,53 @@
     ],
     "districtResults": [
       {
-        "district": "Bayrampaşa",
-        "found": 0,
-        "added": 0,
-        "sourceFailures": [
-          "overpass: Error: https://overpass-api.de/api/interpreter: TypeError: fetch failed; https://overpass.private.coffee/api/interpreter: Error: HTTP 504 The server is currently overloaded. Please try again later.\n"
-        ]
-      },
-      {
         "district": "Beşiktaş",
-        "found": 0,
+        "found": 20,
         "added": 0,
-        "sourceFailures": [
-          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
-        ]
+        "sourceFailures": []
       },
       {
         "district": "Beylikdüzü",
-        "found": 0,
+        "found": 2,
         "added": 0,
-        "sourceFailures": [
-          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
-        ]
+        "sourceFailures": []
+      },
+      {
+        "district": "Beyoğlu",
+        "found": 37,
+        "added": 0,
+        "sourceFailures": []
+      },
+      {
+        "district": "Bayrampaşa",
+        "found": 4,
+        "added": 0,
+        "sourceFailures": []
+      },
+      {
+        "district": "Büyükçekmece",
+        "found": 2,
+        "added": 0,
+        "sourceFailures": []
       },
       {
         "district": "Çatalca",
-        "found": 0,
+        "found": 2,
         "added": 0,
-        "sourceFailures": [
-          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
-        ]
+        "sourceFailures": []
       },
       {
         "district": "Esenler",
         "found": 0,
         "added": 0,
-        "sourceFailures": [
-          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
-        ]
-      },
-      {
-        "district": "Beyoğlu",
-        "found": 0,
-        "added": 0,
-        "sourceFailures": [
-          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
-        ]
-      },
-      {
-        "district": "Büyükçekmece",
-        "found": 0,
-        "added": 0,
-        "sourceFailures": [
-          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
-        ]
+        "sourceFailures": []
       },
       {
         "district": "Esenyurt",
         "found": 0,
         "added": 0,
         "sourceFailures": [
-          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+          "overpass: Error: https://overpass-api.de/api/interpreter: Error: HTTP 429 # 429 Too Many Requests\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait; https://overpass.private.coffee/api/interpreter: Error: HTTP 504 The server is currently overloaded. Please try again later.\n"
         ]
       },
       {
@@ -340,17 +291,10 @@
         ]
       }
     ],
-    "at": "2026-12-24T23:28:08.046Z",
+    "at": "2026-12-25T05:56:18.627Z",
     "outcome": "partial_source_failure"
   },
   "retryDistricts": [
-    "Bayrampaşa",
-    "Beşiktaş",
-    "Beylikdüzü",
-    "Çatalca",
-    "Esenler",
-    "Beyoğlu",
-    "Büyükçekmece",
     "Esenyurt",
     "Eyüpsultan",
     "Fatih",
@@ -371,167 +315,167 @@
     "Başakşehir"
   ],
   "lastProductiveRun": "2026-12-24T18:43:26.856Z",
-  "lastSourceSuccess": "2026-12-24T23:28:08.046Z",
+  "lastSourceSuccess": "2026-12-25T05:56:18.627Z",
   "sourceHealth": {
     "Şişli": {
-      "attempts": 34,
-      "failures": 33,
+      "attempts": 35,
+      "failures": 34,
       "added": 17,
-      "lastAttempt": "2026-12-24T23:27:52.881Z"
+      "lastAttempt": "2026-12-25T05:56:01.433Z"
     },
     "Zeytinburnu": {
-      "attempts": 34,
-      "failures": 33,
+      "attempts": 35,
+      "failures": 34,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:27:54.839Z"
+      "lastAttempt": "2026-12-25T05:56:03.712Z"
     },
     "Arnavutköy": {
-      "attempts": 34,
-      "failures": 32,
+      "attempts": 35,
+      "failures": 33,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:27:57.156Z"
+      "lastAttempt": "2026-12-25T05:56:05.653Z"
     },
     "Sultangazi": {
-      "attempts": 34,
-      "failures": 34,
+      "attempts": 35,
+      "failures": 35,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:27:51.064Z"
+      "lastAttempt": "2026-12-25T05:55:59.381Z"
     },
     "Avcılar": {
-      "attempts": 34,
-      "failures": 31,
+      "attempts": 35,
+      "failures": 32,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:27:59.014Z"
+      "lastAttempt": "2026-12-25T05:56:08.337Z"
     },
     "Bağcılar": {
-      "attempts": 34,
-      "failures": 30,
+      "attempts": 35,
+      "failures": 31,
       "added": 1,
-      "lastAttempt": "2026-12-24T23:28:01.094Z"
+      "lastAttempt": "2026-12-25T05:56:10.826Z"
     },
     "Bahçelievler": {
-      "attempts": 34,
-      "failures": 30,
+      "attempts": 35,
+      "failures": 31,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:28:04.442Z"
+      "lastAttempt": "2026-12-25T05:56:14.487Z"
     },
     "Bakırköy": {
-      "attempts": 34,
-      "failures": 31,
+      "attempts": 35,
+      "failures": 32,
       "added": 2,
-      "lastAttempt": "2026-12-24T23:28:06.244Z"
+      "lastAttempt": "2026-12-25T05:56:16.607Z"
     },
     "Başakşehir": {
-      "attempts": 34,
-      "failures": 31,
+      "attempts": 35,
+      "failures": 32,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:28:08.046Z"
+      "lastAttempt": "2026-12-25T05:56:18.626Z"
     },
     "Bayrampaşa": {
-      "attempts": 34,
+      "attempts": 35,
       "failures": 30,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:27:15.339Z"
+      "lastAttempt": "2026-12-25T05:55:26.417Z"
     },
     "Beşiktaş": {
-      "attempts": 34,
+      "attempts": 35,
       "failures": 32,
       "added": 1,
-      "lastAttempt": "2026-12-24T23:27:17.296Z"
+      "lastAttempt": "2026-12-25T05:55:20.409Z"
     },
     "Beylikdüzü": {
-      "attempts": 34,
+      "attempts": 35,
       "failures": 32,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:27:19.120Z"
+      "lastAttempt": "2026-12-25T05:55:22.608Z"
     },
     "Beyoğlu": {
-      "attempts": 34,
+      "attempts": 35,
       "failures": 32,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:27:25.191Z"
+      "lastAttempt": "2026-12-25T05:55:24.636Z"
     },
     "Büyükçekmece": {
-      "attempts": 34,
+      "attempts": 35,
       "failures": 33,
       "added": 1,
-      "lastAttempt": "2026-12-24T23:27:27.013Z"
+      "lastAttempt": "2026-12-25T05:55:28.351Z"
     },
     "Çatalca": {
-      "attempts": 34,
+      "attempts": 35,
       "failures": 34,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:27:20.901Z"
+      "lastAttempt": "2026-12-25T05:55:30.568Z"
     },
     "Esenler": {
-      "attempts": 34,
+      "attempts": 35,
       "failures": 34,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:27:22.700Z"
+      "lastAttempt": "2026-12-25T05:55:33.411Z"
     },
     "Esenyurt": {
-      "attempts": 34,
-      "failures": 34,
+      "attempts": 35,
+      "failures": 35,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:27:29.230Z"
+      "lastAttempt": "2026-12-25T05:55:40.265Z"
     },
     "Eyüpsultan": {
-      "attempts": 34,
-      "failures": 34,
+      "attempts": 35,
+      "failures": 35,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:27:31.003Z"
+      "lastAttempt": "2026-12-25T05:55:42.132Z"
     },
     "Fatih": {
-      "attempts": 34,
-      "failures": 34,
+      "attempts": 35,
+      "failures": 35,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:27:36.930Z"
+      "lastAttempt": "2026-12-25T05:55:45.491Z"
     },
     "Gaziosmanpaşa": {
-      "attempts": 34,
-      "failures": 34,
+      "attempts": 35,
+      "failures": 35,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:27:38.709Z"
+      "lastAttempt": "2026-12-25T05:55:47.318Z"
     },
     "Güngören": {
-      "attempts": 34,
-      "failures": 34,
+      "attempts": 35,
+      "failures": 35,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:27:40.782Z"
+      "lastAttempt": "2026-12-25T05:55:49.556Z"
     },
     "Kağıthane": {
-      "attempts": 34,
-      "failures": 34,
+      "attempts": 35,
+      "failures": 35,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:27:42.522Z"
+      "lastAttempt": "2026-12-25T05:55:51.279Z"
     },
     "Küçükçekmece": {
-      "attempts": 34,
-      "failures": 34,
+      "attempts": 35,
+      "failures": 35,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:27:45.033Z"
+      "lastAttempt": "2026-12-25T05:55:53.211Z"
     },
     "Sarıyer": {
-      "attempts": 34,
-      "failures": 34,
+      "attempts": 35,
+      "failures": 35,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:27:47.105Z"
+      "lastAttempt": "2026-12-25T05:55:55.848Z"
     },
     "Silivri": {
-      "attempts": 34,
-      "failures": 34,
+      "attempts": 35,
+      "failures": 35,
       "added": 0,
-      "lastAttempt": "2026-12-24T23:27:48.842Z"
+      "lastAttempt": "2026-12-25T05:55:57.604Z"
     }
   },
   "endpointHealth": {
     "https://overpass-api.de/api/interpreter": {
-      "until": 1798154952793,
-      "failures": 2
+      "until": 1798178195050,
+      "failures": 1
     },
     "https://overpass.private.coffee/api/interpreter": {
-      "until": 1798158434338,
-      "failures": 11
+      "until": 1798181739264,
+      "failures": 12
     }
   },
   "totalQueued": 22

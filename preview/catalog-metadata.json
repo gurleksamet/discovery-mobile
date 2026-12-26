@@ -5872,5 +5872,13 @@
     ],
     "district": "Sarıyer",
     "source": "https://www.instagram.com/kristinoem/"
+  },
+  "flyfishfood": {
+    "status": "candidate",
+    "categories": [
+      "Dans"
+    ],
+    "district": "Büyükçekmece",
+    "source": "https://www.instagram.com/flyfishfood/"
   }
 }

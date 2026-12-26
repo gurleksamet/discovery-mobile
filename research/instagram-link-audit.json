@@ -214,5 +214,11 @@
     "checked_at": "2026-12-25T22:49:21.477751+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "peramuzesi": {
+    "status": "blocked",
+    "checked_at": "2026-12-26T02:57:09.771978+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

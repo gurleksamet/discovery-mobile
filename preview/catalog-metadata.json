@@ -5880,5 +5880,13 @@
     ],
     "district": "Büyükçekmece",
     "source": "https://www.instagram.com/flyfishfood/"
+  },
+  "francescaeastwood": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Küçükçekmece",
+    "source": "https://www.instagram.com/francescaeastwood/"
   }
 }

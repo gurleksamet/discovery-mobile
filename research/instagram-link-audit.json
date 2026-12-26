@@ -226,5 +226,17 @@
     "checked_at": "2026-12-26T09:50:31.995375+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "miniaturkmuzesi": {
+    "status": "profile_evidence",
+    "checked_at": "2026-12-26T16:19:26.668027+00:00",
+    "attempts": 1,
+    "previous_status": null
+  },
+  "serefiyesarnici": {
+    "status": "blocked",
+    "checked_at": "2026-12-26T16:19:32.444394+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

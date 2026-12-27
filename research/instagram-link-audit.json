@@ -250,5 +250,11 @@
     "checked_at": "2026-12-27T00:42:01.891574+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "topkapiturkdunyasi": {
+    "status": "blocked",
+    "checked_at": "2026-12-27T07:08:37.563666+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

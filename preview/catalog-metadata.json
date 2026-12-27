@@ -6016,5 +6016,86 @@
     ],
     "district": "Güngören",
     "source": "https://www.instagram.com/kafe/"
+  },
+  "curusu.kurs": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Gaziosmanpaşa",
+    "source": "https://www.instagram.com/curusu.kurs/"
+  },
+  "cyber_tattoo": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Gaziosmanpaşa",
+    "source": "https://www.instagram.com/sagi_kurs/"
+  },
+  "dtodo_pr": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Gaziosmanpaşa",
+    "source": "https://www.instagram.com/kurs_pr/"
+  },
+  "kulturarecordstore": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Gaziosmanpaşa",
+    "source": "https://www.instagram.com/kurs.radio/"
+  },
+  "kurs.radio": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Gaziosmanpaşa",
+    "source": "https://www.instagram.com/kurs.radio/"
+  },
+  "kurs_music": {
+    "status": "candidate",
+    "categories": [
+      "Müzik",
+      "Eğitim"
+    ],
+    "district": "Gaziosmanpaşa",
+    "source": "https://www.instagram.com/kurs_music/"
+  },
+  "kurs_pr": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Gaziosmanpaşa",
+    "source": "https://www.instagram.com/kurs_pr/"
+  },
+  "kursugur": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Gaziosmanpaşa",
+    "source": "https://www.instagram.com/kursugur/"
+  },
+  "piercingdeluxepr": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Gaziosmanpaşa",
+    "source": "https://www.instagram.com/kurs_pr/"
+  },
+  "sagi_kurs": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Gaziosmanpaşa",
+    "source": "https://www.instagram.com/sagi_kurs/"
   }
 }

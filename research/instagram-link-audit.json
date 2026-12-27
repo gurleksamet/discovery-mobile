@@ -268,5 +268,11 @@
     "checked_at": "2026-12-27T19:42:05.793814+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "kokluseramik": {
+    "status": "blocked",
+    "checked_at": "2026-12-27T23:48:22.511641+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

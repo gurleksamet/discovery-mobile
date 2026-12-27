@@ -5896,5 +5896,125 @@
     ],
     "district": "Gaziosmanpaşa",
     "source": "https://www.emlakplatform.com.tr/en/articles/gaziosmanpasa-area-istanbul"
+  },
+  "customizedmoments": {
+    "status": "candidate",
+    "categories": [
+      "Moda"
+    ],
+    "district": "Küçükçekmece",
+    "source": "https://www.instagram.com/customizedmoments/"
+  },
+  "kafe": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Güngören",
+    "source": "https://www.instagram.com/kafe/"
+  },
+  "kafe.nyc": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Güngören",
+    "source": "https://www.instagram.com/kafe.nyc/"
+  },
+  "kafe.sound": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Güngören",
+    "source": "https://www.instagram.com/kafe/"
+  },
+  "kafe.visual": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Güngören",
+    "source": "https://www.instagram.com/kafe/"
+  },
+  "kafecoffeeinc": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Güngören",
+    "source": "https://www.instagram.com/kafecoffeeinc/"
+  },
+  "kafeinakafe": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Güngören",
+    "source": "https://www.instagram.com/kafeinakafe/"
+  },
+  "kaffekoffee": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Güngören",
+    "source": "https://www.instagram.com/kaffekoffee/"
+  },
+  "kaffekoffeearusha": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Güngören",
+    "source": "https://www.instagram.com/kaffekoffee/"
+  },
+  "kaffekoffeereserve": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Güngören",
+    "source": "https://www.instagram.com/kaffekoffee/"
+  },
+  "kaffekoffeezanzibar": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Güngören",
+    "source": "https://www.instagram.com/kaffekoffee/"
+  },
+  "kopikafe.aor": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Güngören",
+    "source": "https://www.instagram.com/kopikafe.aor/"
+  },
+  "pinkvilla": {
+    "status": "candidate",
+    "categories": [
+      "Güzellik"
+    ],
+    "district": "Silivri",
+    "source": "https://www.instagram.com/pinkvilla/"
+  },
+  "thekafevn": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Güngören",
+    "source": "https://www.instagram.com/thekafevn/"
+  },
+  "zambastudiobr": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Güngören",
+    "source": "https://www.instagram.com/kafe/"
   }
 }

@@ -6097,5 +6097,143 @@
     ],
     "district": "Gaziosmanpaşa",
     "source": "https://www.instagram.com/sagi_kurs/"
+  },
+  "beylikduzu45lik": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Beylikdüzü",
+    "source": "https://www.instagram.com/beylikduzu45lik/"
+  },
+  "beylikduzuaci": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Beylikdüzü",
+    "source": "https://www.instagram.com/beylikduzuaci/"
+  },
+  "beylikduzubelediye": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Beylikdüzü",
+    "source": "https://www.instagram.com/beylikduzubelediye/"
+  },
+  "beylikduzusmart": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Beylikdüzü",
+    "source": "https://www.instagram.com/beylikduzusmart/"
+  },
+  "cocukdizii": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Silivri",
+    "source": "https://www.instagram.com/cocukdizii/"
+  },
+  "gua.beylikduzu": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Beylikdüzü",
+    "source": "https://www.instagram.com/gua.beylikduzu/"
+  },
+  "honeynail": {
+    "status": "candidate",
+    "categories": [
+      "Güzellik"
+    ],
+    "district": "Fatih",
+    "source": "https://www.instagram.com/honeynail_bar/"
+  },
+  "honeynail_bar": {
+    "status": "candidate",
+    "categories": [
+      "Güzellik"
+    ],
+    "district": "Fatih",
+    "source": "https://www.instagram.com/honeynail_bar/"
+  },
+  "ibb_cocuk": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Silivri",
+    "source": "https://www.instagram.com/ibb_cocuk/"
+  },
+  "loncamedya": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Beylikdüzü",
+    "source": "https://www.instagram.com/loncamedya/"
+  },
+  "nesrinnailss": {
+    "status": "candidate",
+    "categories": [
+      "Güzellik"
+    ],
+    "district": "Fatih",
+    "source": "https://www.instagram.com/reel/DgFpQzrI3nN/"
+  },
+  "sanatlabeylikduzu": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Beylikdüzü",
+    "source": "https://www.instagram.com/sanatlabeylikduzu/"
+  },
+  "tirnakbutik": {
+    "status": "candidate",
+    "categories": [
+      "Güzellik",
+      "Moda"
+    ],
+    "district": "Fatih",
+    "source": "https://www.instagram.com/tirnakbutik/"
+  },
+  "tirnakbutikcadde": {
+    "status": "candidate",
+    "categories": [
+      "Güzellik",
+      "Moda"
+    ],
+    "district": "Fatih",
+    "source": "https://www.instagram.com/tirnakbutikcadde/"
+  },
+  "tirnakmarketi": {
+    "status": "candidate",
+    "categories": [
+      "Güzellik"
+    ],
+    "district": "Fatih",
+    "source": "https://www.instagram.com/tirnakmarketitoptan/"
+  },
+  "tirnakmarketitoptan": {
+    "status": "candidate",
+    "categories": [
+      "Güzellik"
+    ],
+    "district": "Fatih",
+    "source": "https://www.instagram.com/tirnakmarketitoptan/"
+  },
+  "tmccocuk": {
+    "status": "candidate",
+    "categories": [
+      "Eğitim"
+    ],
+    "district": "Silivri",
+    "source": "https://www.instagram.com/tmccocuk/"
   }
 }

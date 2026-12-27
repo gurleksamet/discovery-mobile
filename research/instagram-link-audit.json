@@ -244,5 +244,11 @@
     "checked_at": "2026-12-26T20:50:03.182717+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "dijitaldeneyimmuzesi": {
+    "status": "blocked",
+    "checked_at": "2026-12-27T00:42:01.891574+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

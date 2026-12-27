@@ -256,5 +256,11 @@
     "checked_at": "2026-12-27T07:08:37.563666+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "avrasyagexpocenter": {
+    "status": "blocked",
+    "checked_at": "2026-12-27T14:36:01.975940+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

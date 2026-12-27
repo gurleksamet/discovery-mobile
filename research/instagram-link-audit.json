@@ -262,5 +262,11 @@
     "checked_at": "2026-12-27T14:36:01.975940+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "artia_atelier": {
+    "status": "blocked",
+    "checked_at": "2026-12-27T19:42:05.793814+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

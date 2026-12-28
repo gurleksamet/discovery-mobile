@@ -6235,5 +6235,13 @@
     ],
     "district": "Silivri",
     "source": "https://www.instagram.com/tmccocuk/"
+  },
+  "ortaklasa_iksv": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Beyoğlu",
+    "source": "https://www.iksv.org/tr/kultur-politikalari-calismalari/bize-ulasin"
   }
 }

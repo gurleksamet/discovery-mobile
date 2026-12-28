@@ -280,5 +280,11 @@
     "checked_at": "2026-12-28T06:16:24.582869+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "ressam.anne": {
+    "status": "blocked",
+    "checked_at": "2026-12-28T17:43:35.429037+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

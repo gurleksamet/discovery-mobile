@@ -292,5 +292,11 @@
     "checked_at": "2026-12-29T01:49:11.221356+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "dag.org.tr": {
+    "status": "blocked",
+    "checked_at": "2026-12-29T09:28:53.194552+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

@@ -286,5 +286,11 @@
     "checked_at": "2026-12-28T17:43:35.429037+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "kitkaatelier": {
+    "status": "blocked",
+    "checked_at": "2026-12-29T01:49:11.221356+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

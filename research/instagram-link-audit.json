@@ -298,5 +298,11 @@
     "checked_at": "2026-12-29T09:28:53.194552+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "bilgidanskulubu": {
+    "status": "blocked",
+    "checked_at": "2026-12-29T17:56:43.812104+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

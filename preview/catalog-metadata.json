@@ -6243,5 +6243,21 @@
     ],
     "district": "Beyoğlu",
     "source": "https://www.iksv.org/tr/kultur-politikalari-calismalari/bize-ulasin"
+  },
+  "julie_theory": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Bayrampaşa",
+    "source": "https://linktr.ee/julie_theory"
+  },
+  "julracine": {
+    "status": "candidate",
+    "categories": [
+      "Sanat"
+    ],
+    "district": "Bayrampaşa",
+    "source": "https://www.instagram.com/julracine/"
   }
 }

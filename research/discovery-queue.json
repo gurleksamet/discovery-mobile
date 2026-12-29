@@ -945,5 +945,19 @@
       "date": "2026-12-29",
       "reason": "missing_current_official_proof"
     }
+  },
+  {
+    "name": "Moss Lounge Bahçelievler",
+    "handle": "mossloungebahcelievler",
+    "district": "Bahçelievler",
+    "categories": [
+      "Kahve"
+    ],
+    "evidence": [
+      "https://www.openstreetmap.org/node/14532244168"
+    ],
+    "kind": "organization",
+    "status": "pending",
+    "link_verified": false
   }
 ]

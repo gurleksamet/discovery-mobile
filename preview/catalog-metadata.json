@@ -6275,5 +6275,37 @@
     ],
     "district": "Küçükçekmece",
     "source": "https://www.instagram.com/margomartin/"
+  },
+  "fotomac": {
+    "status": "candidate",
+    "categories": [
+      "Spor"
+    ],
+    "district": "Beşiktaş",
+    "source": "https://www.fotomac.com.tr/"
+  },
+  "kkneed_": {
+    "status": "candidate",
+    "categories": [
+      "Dans"
+    ],
+    "district": "Bakırköy",
+    "source": "https://www.youtube.com/watch?v=hrNPMzIwbxA"
+  },
+  "thugwtchinstagram": {
+    "status": "candidate",
+    "categories": [
+      "Dans"
+    ],
+    "district": "Bakırköy",
+    "source": "https://www.youtube.com/watch?v=hrNPMzIwbxA"
+  },
+  "ttethaa": {
+    "status": "candidate",
+    "categories": [
+      "Dans"
+    ],
+    "district": "Bakırköy",
+    "source": "https://www.youtube.com/watch?v=hrNPMzIwbxA"
   }
 }

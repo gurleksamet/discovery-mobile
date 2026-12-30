@@ -310,5 +310,11 @@
     "checked_at": "2026-12-29T23:31:39.091393+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "bilgiunifitness": {
+    "status": "blocked",
+    "checked_at": "2026-12-30T06:12:34.857981+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

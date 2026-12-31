@@ -340,5 +340,11 @@
     "checked_at": "2026-12-31T10:45:05.036535+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "ikudanskulubu": {
+    "status": "blocked",
+    "checked_at": "2026-12-31T18:40:33.668933+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

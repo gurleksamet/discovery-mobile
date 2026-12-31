@@ -3,7 +3,7 @@
   "completedQueries": 0,
   "lastSuccessfulRun": "2026-12-29T18:49:46.912Z",
   "totalAdded": 70,
-  "osmCursor": 4,
+  "osmCursor": 5,
   "lastRun": {
     "added": 0,
     "queued": 0,
@@ -13,12 +13,12 @@
     "targetMet": false,
     "errors": [
       {
-        "district": "Esenyurt",
+        "district": "Çatalca",
         "error": "overpass: Error: https://overpass.private.coffee/api/interpreter: Error: HTTP 504 <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:; https://overpass-api.de/api/interpreter: temporary cooldown",
         "partial": true
       },
       {
-        "district": "Eyüpsultan",
+        "district": "Esenler",
         "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
         "partial": true
       },
@@ -81,15 +81,19 @@
         "district": "Avcılar",
         "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
         "partial": true
+      },
+      {
+        "district": "Bağcılar",
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
+      },
+      {
+        "district": "Bahçelievler",
+        "error": "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown",
+        "partial": true
       }
     ],
     "districtResults": [
-      {
-        "district": "Bahçelievler",
-        "found": 12,
-        "added": 0,
-        "sourceFailures": []
-      },
       {
         "district": "Bakırköy",
         "found": 12,
@@ -103,26 +107,32 @@
         "sourceFailures": []
       },
       {
-        "district": "Beylikdüzü",
-        "found": 2,
-        "added": 0,
-        "sourceFailures": []
-      },
-      {
-        "district": "Çatalca",
-        "found": 2,
-        "added": 0,
-        "sourceFailures": []
-      },
-      {
         "district": "Bayrampaşa",
         "found": 5,
         "added": 0,
         "sourceFailures": []
       },
       {
+        "district": "Esenyurt",
+        "found": 9,
+        "added": 0,
+        "sourceFailures": []
+      },
+      {
+        "district": "Eyüpsultan",
+        "found": 3,
+        "added": 0,
+        "sourceFailures": []
+      },
+      {
         "district": "Beşiktaş",
         "found": 20,
+        "added": 0,
+        "sourceFailures": []
+      },
+      {
+        "district": "Beylikdüzü",
+        "found": 2,
         "added": 0,
         "sourceFailures": []
       },
@@ -139,13 +149,7 @@
         "sourceFailures": []
       },
       {
-        "district": "Esenler",
-        "found": 0,
-        "added": 0,
-        "sourceFailures": []
-      },
-      {
-        "district": "Esenyurt",
+        "district": "Çatalca",
         "found": 0,
         "added": 0,
         "sourceFailures": [
@@ -153,7 +157,7 @@
         ]
       },
       {
-        "district": "Eyüpsultan",
+        "district": "Esenler",
         "found": 0,
         "added": 0,
         "sourceFailures": [
@@ -258,17 +262,27 @@
       },
       {
         "district": "Bağcılar",
-        "found": 5,
+        "found": 0,
         "added": 0,
-        "sourceFailures": []
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
+      },
+      {
+        "district": "Bahçelievler",
+        "found": 4,
+        "added": 0,
+        "sourceFailures": [
+          "overpass: Error: https://overpass-api.de/api/interpreter: temporary cooldown; https://overpass.private.coffee/api/interpreter: temporary cooldown"
+        ]
       }
     ],
-    "at": "2026-12-30T22:05:04.894Z",
+    "at": "2026-12-31T02:39:24.781Z",
     "outcome": "partial_source_failure"
   },
   "retryDistricts": [
-    "Esenyurt",
-    "Eyüpsultan",
+    "Çatalca",
+    "Esenler",
     "Fatih",
     "Gaziosmanpaşa",
     "Güngören",
@@ -280,165 +294,171 @@
     "Şişli",
     "Zeytinburnu",
     "Arnavutköy",
-    "Avcılar"
+    "Avcılar",
+    "Bağcılar",
+    "Bahçelievler"
   ],
   "lastProductiveRun": "2026-12-29T18:49:46.912Z",
-  "lastSourceSuccess": "2026-12-30T22:05:04.894Z",
+  "lastSourceSuccess": "2026-12-31T02:39:24.781Z",
   "sourceHealth": {
     "Şişli": {
-      "attempts": 56,
-      "failures": 48,
+      "attempts": 57,
+      "failures": 49,
       "added": 17,
-      "lastAttempt": "2026-12-30T22:04:52.149Z"
+      "lastAttempt": "2026-12-31T02:39:11.687Z"
     },
     "Zeytinburnu": {
-      "attempts": 56,
-      "failures": 48,
+      "attempts": 57,
+      "failures": 49,
       "added": 0,
-      "lastAttempt": "2026-12-30T22:04:57.664Z"
+      "lastAttempt": "2026-12-31T02:39:13.767Z"
     },
     "Arnavutköy": {
-      "attempts": 56,
-      "failures": 47,
+      "attempts": 57,
+      "failures": 48,
       "added": 0,
-      "lastAttempt": "2026-12-30T22:04:59.634Z"
+      "lastAttempt": "2026-12-31T02:39:15.662Z"
     },
     "Sultangazi": {
-      "attempts": 56,
-      "failures": 47,
+      "attempts": 57,
+      "failures": 48,
       "added": 0,
-      "lastAttempt": "2026-12-30T22:04:47.252Z"
+      "lastAttempt": "2026-12-31T02:39:09.744Z"
     },
     "Avcılar": {
-      "attempts": 56,
-      "failures": 48,
+      "attempts": 57,
+      "failures": 49,
       "added": 0,
-      "lastAttempt": "2026-12-30T22:05:02.497Z"
+      "lastAttempt": "2026-12-31T02:39:17.668Z"
     },
     "Bağcılar": {
-      "attempts": 56,
-      "failures": 45,
+      "attempts": 57,
+      "failures": 46,
       "added": 1,
-      "lastAttempt": "2026-12-30T22:05:04.893Z"
+      "lastAttempt": "2026-12-31T02:39:19.806Z"
     },
     "Bahçelievler": {
-      "attempts": 56,
-      "failures": 45,
+      "attempts": 57,
+      "failures": 46,
       "added": 1,
-      "lastAttempt": "2026-12-30T22:03:41.670Z"
+      "lastAttempt": "2026-12-31T02:39:24.780Z"
     },
     "Bakırköy": {
-      "attempts": 56,
+      "attempts": 57,
       "failures": 47,
       "added": 2,
-      "lastAttempt": "2026-12-30T22:03:44.137Z"
+      "lastAttempt": "2026-12-31T02:38:23.597Z"
     },
     "Başakşehir": {
-      "attempts": 56,
+      "attempts": 57,
       "failures": 48,
       "added": 0,
-      "lastAttempt": "2026-12-30T22:03:46.493Z"
+      "lastAttempt": "2026-12-31T02:38:25.788Z"
     },
     "Bayrampaşa": {
-      "attempts": 56,
+      "attempts": 57,
       "failures": 46,
       "added": 0,
-      "lastAttempt": "2026-12-30T22:03:52.453Z"
+      "lastAttempt": "2026-12-31T02:38:27.603Z"
     },
     "Beşiktaş": {
-      "attempts": 56,
+      "attempts": 57,
       "failures": 48,
       "added": 1,
-      "lastAttempt": "2026-12-30T22:03:54.642Z"
+      "lastAttempt": "2026-12-31T02:38:34.307Z"
     },
     "Beylikdüzü": {
-      "attempts": 56,
+      "attempts": 57,
       "failures": 49,
       "added": 0,
-      "lastAttempt": "2026-12-30T22:03:48.440Z"
+      "lastAttempt": "2026-12-31T02:38:36.844Z"
     },
     "Beyoğlu": {
-      "attempts": 56,
+      "attempts": 57,
       "failures": 49,
       "added": 0,
-      "lastAttempt": "2026-12-30T22:03:57.789Z"
+      "lastAttempt": "2026-12-31T02:38:38.748Z"
     },
     "Büyükçekmece": {
-      "attempts": 56,
+      "attempts": 57,
       "failures": 50,
       "added": 1,
-      "lastAttempt": "2026-12-30T22:03:59.868Z"
+      "lastAttempt": "2026-12-31T02:38:44.738Z"
     },
     "Çatalca": {
-      "attempts": 56,
-      "failures": 51,
+      "attempts": 57,
+      "failures": 52,
       "added": 0,
-      "lastAttempt": "2026-12-30T22:03:50.641Z"
+      "lastAttempt": "2026-12-31T02:38:47.406Z"
     },
     "Esenler": {
-      "attempts": 56,
-      "failures": 51,
+      "attempts": 57,
+      "failures": 52,
       "added": 0,
-      "lastAttempt": "2026-12-30T22:04:06.169Z"
+      "lastAttempt": "2026-12-31T02:38:49.337Z"
     },
     "Esenyurt": {
-      "attempts": 56,
+      "attempts": 57,
       "failures": 52,
       "added": 1,
-      "lastAttempt": "2026-12-30T22:04:08.778Z"
+      "lastAttempt": "2026-12-31T02:38:30.299Z"
     },
     "Eyüpsultan": {
-      "attempts": 56,
+      "attempts": 57,
       "failures": 51,
       "added": 2,
-      "lastAttempt": "2026-12-30T22:04:16.915Z"
+      "lastAttempt": "2026-12-31T02:38:32.228Z"
     },
     "Fatih": {
-      "attempts": 56,
-      "failures": 50,
+      "attempts": 57,
+      "failures": 51,
       "added": 0,
-      "lastAttempt": "2026-12-30T22:04:25.115Z"
+      "lastAttempt": "2026-12-31T02:38:53.684Z"
     },
     "Gaziosmanpaşa": {
-      "attempts": 56,
-      "failures": 49,
+      "attempts": 57,
+      "failures": 50,
       "added": 0,
-      "lastAttempt": "2026-12-30T22:04:27.440Z"
+      "lastAttempt": "2026-12-31T02:38:55.761Z"
     },
     "Güngören": {
-      "attempts": 56,
-      "failures": 49,
+      "attempts": 57,
+      "failures": 50,
       "added": 0,
-      "lastAttempt": "2026-12-30T22:04:30.071Z"
+      "lastAttempt": "2026-12-31T02:38:58.636Z"
     },
     "Kağıthane": {
-      "attempts": 56,
-      "failures": 48,
+      "attempts": 57,
+      "failures": 49,
       "added": 0,
-      "lastAttempt": "2026-12-30T22:04:32.106Z"
+      "lastAttempt": "2026-12-31T02:39:00.427Z"
     },
     "Küçükçekmece": {
-      "attempts": 56,
-      "failures": 49,
+      "attempts": 57,
+      "failures": 50,
       "added": 1,
-      "lastAttempt": "2026-12-30T22:04:33.983Z"
+      "lastAttempt": "2026-12-31T02:39:02.299Z"
     },
     "Sarıyer": {
-      "attempts": 56,
-      "failures": 48,
+      "attempts": 57,
+      "failures": 49,
       "added": 18,
-      "lastAttempt": "2026-12-30T22:04:42.867Z"
+      "lastAttempt": "2026-12-31T02:39:05.417Z"
     },
     "Silivri": {
-      "attempts": 56,
-      "failures": 47,
+      "attempts": 57,
+      "failures": 48,
       "added": 0,
-      "lastAttempt": "2026-12-30T22:04:45.082Z"
+      "lastAttempt": "2026-12-31T02:39:07.982Z"
     }
   },
   "endpointHealth": {
+    "https://overpass-api.de/api/interpreter": {
+      "until": 1798684780432,
+      "failures": 1
+    },
     "https://overpass.private.coffee/api/interpreter": {
-      "until": 1798668307777,
+      "until": 1798684786406,
       "failures": 1
     }
   },

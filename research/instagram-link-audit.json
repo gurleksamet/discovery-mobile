@@ -346,5 +346,11 @@
     "checked_at": "2026-12-31T18:40:33.668933+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "kentsailing": {
+    "status": "blocked",
+    "checked_at": "2027-01-01T00:27:50.740373+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

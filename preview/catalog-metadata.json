@@ -6315,5 +6315,21 @@
     ],
     "district": "Esenler",
     "source": "https://www.instagram.com/annabellpeaksxx/reels/"
+  },
+  "433": {
+    "status": "candidate",
+    "categories": [
+      "Kahve"
+    ],
+    "district": "Sultangazi",
+    "source": "https://www.instagram.com/433/"
+  },
+  "catalcabld": {
+    "status": "candidate",
+    "categories": [
+      "Müzik"
+    ],
+    "district": "Çatalca",
+    "source": "https://www.catalca.bel.tr/catalca"
   }
 }

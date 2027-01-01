@@ -358,5 +358,11 @@
     "checked_at": "2027-01-01T08:11:26.084172+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "kent.diplomasi": {
+    "status": "blocked",
+    "checked_at": "2027-01-01T17:20:26.074661+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }

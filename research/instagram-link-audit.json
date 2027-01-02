@@ -370,5 +370,11 @@
     "checked_at": "2027-01-01T23:32:44.579604+00:00",
     "attempts": 1,
     "previous_status": null
+  },
+  "bilgimeditationclub": {
+    "status": "blocked",
+    "checked_at": "2027-01-02T06:00:39.834476+00:00",
+    "attempts": 1,
+    "previous_status": null
   }
 }
